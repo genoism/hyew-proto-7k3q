@@ -86,7 +86,9 @@
         '<aside class="single-side" aria-label="About this sheet">' +
           '<div class="meta-block"><h2 class="sc">Parsha</h2><p><a href="' + H.parshaUrl(ps.slug) + '">' + esc(ps.en) + ' <span lang="he" dir="rtl">' + esc(ps.he) + "</span></a></p>" +
             '<h2 class="sc">Date</h2><p>Shabbos, ' + esc(H.fmtSheetDate(s)) + "<br>No. " + s.number + "</p>" +
-            '<h2 class="sc">Topics</h2><div class="topic-chips">' + H.chips(s.topics, false) + "</div></div>" +
+            '<h2 class="sc">Topics</h2><div class="topic-chips">' + H.chips(s.topics, false) + "</div>" +
+            (s.source ? '<h2 class="sc">Original</h2><p><a class="u" href="' + esc(s.source) + '" target="_blank" rel="noopener">PDF on the Kollel website</a></p>' : "") +
+            "</div>" +
           H.shareBoxHtml("Share this sheet", shareText, url) +
         "</aside>" +
       "</div>" +

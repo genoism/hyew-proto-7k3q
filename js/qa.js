@@ -69,13 +69,23 @@
     }
 
     var list = H.qaForTopic(t.id);
+    var topicSheets = (H.sortedSheets() || []).filter(function (s) {
+      return (s.topics || []).indexOf(t.id) !== -1;
+    });
+    var sheetsHtml = topicSheets.length
+      ? '<section class="topic-sheets"><h2 class="tg-h sc">Halacha sheets on this topic</h2><ul class="sheet-list">' +
+        topicSheets.map(function (s) {
+          return '<li><a href="' + H.sheetUrl(s) + '"><span class="t">' + esc(s.title) + '</span><span class="meta sc">' + esc(H.sheetMeta(s)) + "</span></a></li>";
+        }).join("") + "</ul></section>"
+      : "";
     document.title = t.en + " — Have You Ever Wondered";
     main.innerHTML =
       '<nav class="crumbs sc" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span aria-current="page">' + esc(t.en) + "</span></nav>" +
       '<header class="page-head parsha-head"><h1>' + esc(t.en) + '</h1><div class="he-big" lang="he" dir="rtl">' + esc(t.he) + "</div></header>" +
       (list.length
         ? '<ul class="result-list qa-list">' + list.map(qaRow).join("") + "</ul>"
-        : '<p class="empty">No questions in this topic yet.</p>');
+        : '<p class="empty">No questions in this topic yet.</p>') +
+      sheetsHtml;
     return;
   }
 

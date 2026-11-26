@@ -436,6 +436,42 @@ var FEATURED_BODY = [
   '<div class="fn"><p><sup>1</sup>Chullin 105a.</p><p><sup>2</sup>Rashi, ibid., s.v. l’seudasa.</p><p><sup>3</sup>Rambam, Hil. Ma’achalos Asuros 9:28.</p><p><sup>4</sup>Shulchan Aruch, Y.D. 89:1.</p><p><sup>5</sup>See Pri Megadim, Sifsei Da’as 89:1.</p><p><sup>6</sup>Shach, Y.D. 89:2.</p><p><sup>7</sup>Rema, ibid.; Darchei Moshe 89:2.</p></div>'
 ].join("");
 
+var SHEET_139_BODY = [
+  '<p class="q">Q: If the principle of <span lang="he" dir="rtl">זריזין מקדימין למצוות</span> dictates that a <span lang="he" dir="rtl">ברית מילה</span> should be performed first thing in the morning, why is it customary to hold a <i>Pidyon Haben</i> later in the day and not perform a <span lang="he" dir="rtl">פדיון הבן</span> at the earliest possible opportunity? Furthermore, why wait until the daytime? Why not perform the <span lang="he" dir="rtl">פדיון הבן</span> the preceding night, as soon as the 31st day begins?</p>',
+  '<p>A: The basic source for <i>Pidyon Haben</i> is the <i>pasuk</i> in Bamidbar (18:16):</p>',
+  '<p class="he-quote" lang="he" dir="rtl">וּפְדוּיָו מִבֶּן חֹדֶשׁ תִּפְדֶּה בְּעֶרְכְּךָ כֶּסֶף חֲמֵשֶׁת שְׁקָלִים בְּשֶׁקֶל הַקֹּדֶשׁ<br>עֶשְׂרִים גֵּרָה הוּא.</p>',
+  '<p>“And its redemption, from the age of one month you shall redeem, according to your valuation, five silver shekels, according to the holy shekel, which is twenty gera.”</p>',
+  '<p>As I once heard someone comment, “The firstborn gets 30 days of free room and board, and then comes the bill!”</p>',
+  '<p>There are at least two approaches discussed by the <span lang="he" dir="rtl">פוסקים</span> regarding when the obligation of <span lang="he" dir="rtl">פדיון הבן</span> begins:</p>',
+  '<p><b>1. Thirty complete days</b> (<span lang="he" dir="rtl">ל׳ יום שלמים</span>)</p>',
+  '<p>According to this approach, the obligation begins once the child has completed 30 full days from the moment of birth. Therefore, depending on the time of birth, the obligation may begin during the night of the 31st day (<span lang="he" dir="rtl">מגן אברהם, או״ח סימן של״ט ס״ק ח</span>).</p>',
+  '<p><b>2. 29 days, 12 hours, and 793 <i>chalakim</i></b> (<span lang="he" dir="rtl">כ״ט יום, י״ב שעות ותשצ״ג חלקים</span>)</p>',
+  '<p>According to the calculation of a lunar month, a month consists of 29 days, 12 hours and 793 <i>chalakim</i>, which is approximately 29½ days. According to this opinion, once this precise amount of time has elapsed from birth, the child is eligible for <span lang="he" dir="rtl">פדיון הבן</span>, even if it is still the 30th calendar day (<span lang="he" dir="rtl">שיטת הב״ח שם</span>).</p>',
+  '<p><i>Shulchan Aruch</i> (Y.D. 305:11) rules that:</p>',
+  '<p class="he-quote" lang="he" dir="rtl">אין הבכור ראוי לפדיון עד שיעברו עליו שלשים יום ואחר שלשים יום יפדנו מיד שלא ישהה המצוה.</p>',
+  '<p>A firstborn son is not eligible for <i>Pidyon Haben</i> until thirty days have passed from his birth. Once thirty days have passed, he should be redeemed immediately, so that one does not delay the <i>mitzvah</i>.</p>',
+  '<p>The <i>Shach</i> (Y.D. 305:12) however writes:</p>',
+  '<p class="he-quote" lang="he" dir="rtl">נראה דפודין נמי בלילה וכן משמע בפ״ק דקדושין דף כ״ט סוף ע״א וברש״י ותוספות שם מיהו נוהגין לפדות ביום.</p>',
+  '<p><i>Pidyon Haben</i> strictly speaking may be performed at night. However, the accepted Ashkenazic custom is to perform it during the daytime. Sephardic <i>minhag</i> is to generally perform it at the first opportunity, including the preceding night.</p>',
+  '<p>None of the <span lang="he" dir="rtl">נושא כלים</span> seem to have explained the reason behind this <span lang="he" dir="rtl">מנהג</span> of waiting.</p>',
+  '<p>-The <i>Noda B’Yehuda</i> (<span lang="he" dir="rtl">תניינא, יו״ד סימן קפ״ז</span>) quoted by Rav Akiva Eiger suggests that there is a concern that one must wait until a complete lunar month has passed, 29 days, 12 hours, and 793 <i>chalakim</i>.</p>',
+  '<p>Although the 31st day begins at nightfall, the complete lunar month may not yet have elapsed, especially for a baby that was born right before <span lang="he" dir="rtl">שקיעה</span> during the long summer days. Waiting until daytime helps satisfy this opinion.</p>',
+  '<p>-The <i>Shaarei Teshuvah</i> (<span lang="he" dir="rtl">או״ח סימן תקס״ח ס״ק ח׳</span>) explains that the reason for performing the <i>Pidyon</i> during the daytime is to allow for greater <span lang="he" dir="rtl">פרסום המצוה</span>.</p>',
+  '<p>A daytime celebration makes it easier for more people to participate. Often people wait until supper time (after work) or <span lang="he" dir="rtl">בין הסדרים</span> (after first <i>seder</i>) in order for more people to share in the <span lang="he" dir="rtl">מצוה</span>.</p>',
+  '<p>The <i>Sdei Chemed</i> (<span lang="he" dir="rtl">מערכת פדיון הבן, כלל ל״ט</span>) seems to be unsatisfied with this last answer. He wonders why <span lang="he" dir="rtl">זריזין מקדימין</span> does not take precedence over <span lang="he" dir="rtl">ברוב עם הדרת מלך</span>, which is common practice by <i>Bris Milah</i> (Y.D. 262:1).</p>',
+  '<p>The <i>Maharsham</i> offers an explanation based on the wording of the <i>pasuk</i>:</p>',
+  '<p class="he-quote he-quote-mix" dir="ltr">“<span lang="he" dir="rtl">ביום הכותי כל בכור</span>” (<span lang="he" dir="rtl">במדבר ג:יג</span>).</p>',
+  '<p>Although <span lang="he" dir="rtl">מכת בכורות</span> began at <span lang="he" dir="rtl">חצות הלילה</span>, the actual deaths were not completed until the morning. The <i>Maharsham</i> explains that since the miracle of saving the Jewish firstborn was completed during the daytime, we commemorate that miracle by performing <span lang="he" dir="rtl">פדיון הבן</span> during the daytime rather than the preceding night.</p>',
+  '<p>A <span lang="he" dir="rtl">נפקא מינא</span> between the various <span lang="he" dir="rtl">פשטים</span> would be if day 31 falls out on <span lang="he" dir="rtl">שבת</span> and the <i>Pidyon Haben</i> needs to be postponed to day 32. In this situation, some would do the <span lang="he" dir="rtl">פדיון</span> on <span lang="he" dir="rtl">מוציא שבת</span> (<i>Kitzur Shulchan Aruch</i> 164:3) while others would still prefer to wait for the next morning (<i>Maharsham</i> 2:43).</p>',
+  '<p>This came up at least twice in my life that I can remember. In Eretz Yisroel they performed the <i>mitzvah</i> right after Shabbos, and in Cincinnati it was scheduled for Sunday morning. I asked Rav Moshe Heinemann, shlit”a, at that time and he said that either option is fine.</p>',
+  '<p>When dealing with families who are less affiliated, I often try to determine whether a <i>Pidyon Haben</i> is applicable, particularly since it is a much less familiar <i>mitzvah</i> than <i>Bris Milah</i>. The challenge is that determining whether a family is obligated in <i>Pidyon Haben</i> often requires asking some rather personal questions. These may include the circumstances surrounding the birth, whether there were any previous miscarriages, and whether either parent has any known Kohen or Levi lineage in the family, all assuming, of course, that they are even familiar with these terms to begin with.</p>',
+  '<p>Talking about doing a <i>Pidyon Haben</i> <span lang="he" dir="rtl">שלא בזמנו</span>, Rabbi Aryeh Lebowitz relates (<i>Daf Hayomi Bechoros</i> 49) a fascinating story about a <span lang="he" dir="rtl">שאלה</span> that was brought to him by someone who was learning <i>Chumash</i> with a <span lang="he" dir="rtl">בעלת תשובה</span>. As they were learning, they reached the <span lang="he" dir="rtl">פסוקים</span> discussing the <i>mitzvah</i> of <span lang="he" dir="rtl">פדיון הבן</span>. The woman suddenly exclaimed, “I’m expecting our first child! I had no idea there was such a <i>mitzvah</i>. I’m so excited that we’ll be able to make a <span lang="he" dir="rtl">פדיון הבן</span> for our baby!”</p>',
+  '<p>She went home and enthusiastically shared what she had learned with her husband. His response was unexpected: “You know, I’m also a <span lang="he" dir="rtl">בכור</span>. I wonder if my father ever made a <span lang="he" dir="rtl">פדיון הבן</span> for me!”</p>',
+  '<p>He went to ask his father, who confirmed that he had never redeemed him. But then the grandfather suddenly realized something else: “Come to think of it, I’m also a <span lang="he" dir="rtl">בכור</span>! And I don’t believe my father ever made a <span lang="he" dir="rtl">פדיון הבן</span> for me either!”</p>',
+  '<p>And so, in a most remarkable turn of events, three generations gathered for one extraordinary occasion: the grandfather, the father, and the newborn grandson all had their <span lang="he" dir="rtl">פדיון הבן</span>!</p>',
+  '<p>Baruch Hashem, the Gemara’s entire discussion (ibid.) regarding who takes precedence, the grandfather, father, or son, when there isn’t enough money to redeem all three, was fortunately not relevant in this case. There was plenty to go around, and all three were able to be redeemed!</p>'
+].join("");
+
 /* Sheets: id, issue number, parsha slug, Hebrew year, Shabbos date (ISO).
  * Dates are the real Shabbos of that parsha in that year. Content is SAMPLE. */
 HYEW.sheets = [
@@ -447,6 +483,14 @@ HYEW.sheets = [
     excerpt: "Most of us learned the rule as small children: after a fleishig meal, we wait six hours before eating anything milchig. Yet the Torah says nothing of a wait, and the Gemara records only the practice of Mar Ukva, who waited “from one meal to the next.” How did that become six hours — and why do some families wait one, or three?",
     body: FEATURED_BODY,
     featured: true
+  },
+  {
+    id: "139", number: 139, parsha: "vayeitzei", year: "5787", date: "2026-11-21",
+    title: "…why a Pidyon Haben is held later in the day?",
+    topics: ["life-cycle", "commandments"],
+    excerpt: "If the principle of zerizin makdimin dictates that a bris milah should be performed first thing in the morning, why is it customary to hold a Pidyon Haben later in the day?",
+    body: SHEET_139_BODY,
+    source: "https://www.cincykollel.org/wp-content/uploads/2026/11/have-you-wondered139_2.pdf"
   },
   {
     id: "146", number: 146, parsha: "toldos", year: "5787", date: "2026-11-14",

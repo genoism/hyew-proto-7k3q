@@ -1527,3 +1527,17 @@ fieldset.f { border: 0; padding: 0; min-width: 0; }
 .kollel-archive { max-width: 36rem; margin: 8px auto 80px; text-align: center; }
 .kollel-archive .btn { margin: 8px 0 16px; }
 .kollel-archive .note { margin-top: 8px; }
+
+/* Hebrew quotations inside a transcribed sheet body */
+.cols .he-quote {
+  font-family: "Frank Ruhl Libre", serif;
+  font-size: 1.05em;
+  line-height: 1.7;
+  text-align: right;
+  margin: 0.4em 0 0.9em;
+}
+.cols span[lang="he"] { font-family: "Frank Ruhl Libre", serif; unicode-bidi: isolate; }
+.cols .he-quote-mix { text-align: center; direction: ltr; }
+
+.topic-sheets { margin-top: 56px; }
+.topic-sheets .tg-h { margin-bottom: 0; }
