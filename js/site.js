@@ -143,9 +143,9 @@
     get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
     set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   };
-  var searchOpt = params.get("search") || store.get("hyew-search") || "below";
-  if (searchOpt !== "header") searchOpt = "below";
-  if (params.get("search")) store.set("hyew-search", searchOpt);
+  /* Locked: search stays below the header. Header placement can be re-enabled later. */
+  var searchOpt = "below";
+  store.set("hyew-search", "below");
   H.setSearchOpt = function (v) {
     searchOpt = v === "header" ? "header" : "below";
     store.set("hyew-search", searchOpt);
@@ -156,9 +156,9 @@
   body.setAttribute("data-search", searchOpt);
 
   /* Topics drilldown: "topic" = Topic → Q&As (default); "sub" = Topic → Subtopics → Q&As */
-  var drillOpt = params.get("drill") || store.get("hyew-drill") || "topic";
-  if (drillOpt !== "sub") drillOpt = "topic";
-  if (params.get("drill")) store.set("hyew-drill", drillOpt);
+  /* Locked: Topic → Q&As is the only shown mode. Subtopic data and helpers remain for later. */
+  var drillOpt = "topic";
+  store.set("hyew-drill", "topic");
   H.setDrillOpt = function (v) {
     drillOpt = v === "sub" ? "sub" : "topic";
     store.set("hyew-drill", drillOpt);
@@ -184,7 +184,7 @@
     return '<a href="' + base + href + '"' + (cls ? ' class="' + cls + '"' : "") +
       (cur === key ? ' aria-current="page"' : "") + ">" + label + "</a>";
   }
-  var brand = '<a class="brand" href="' + base + 'index.html"><b>Have You Ever Wondered</b></a>';
+  var brand = '<a class="brand" href="' + base + 'index.html"><b>HYEW</b><i>Have You Ever Wondered</i></a>';
   var headerHtml =
     '<a class="skip" href="#main">Skip to content</a>' +
     '<header class="site">' +
@@ -200,20 +200,20 @@
       "</nav>" + brand +
       '<div class="search search-in-header" data-search-root="header">' +
         '<form class="search-field" role="search" action="' + base + 'index.html">' +
-          '<label class="vh" for="q-header">Search questions and parsha sheets</label>' +
-          '<input id="q-header" type="search" name="q" placeholder="Search questions and parsha sheets…" autocomplete="off" aria-controls="drop-header">' +
+          '<label class="vh" for="q-header">Search questions and halacha sheets</label>' +
+          '<input id="q-header" type="search" name="q" placeholder="Search questions and halacha sheets…" autocomplete="off" aria-controls="drop-header">' +
           '<button type="submit" class="sc"><svg class="s-ic" viewBox="0 0 20 20" width="15" height="15" aria-hidden="true" focusable="false"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span></button>' +
         "</form>" +
         '<div class="search-drop" id="drop-header" hidden aria-label="Search suggestions"></div>' +
       "</div>" +
       '<nav class="nav-r sc" aria-label="Secondary">' +
-        nav("parsha-sheets.html", "Parsha Sheets", "parsha-sheets") + nav("pages/ask.html", "Ask a Question", "ask") +
+        nav("parsha-sheets.html", "Halacha Sheets", "parsha-sheets") + nav("pages/ask.html", "Ask a Question", "ask") +
         nav("pages/donate.html", "Donate", "donate", "don") +
       "</nav>" +
     "</header>" +
     '<div class="search-band"><div class="wrap"><div class="search" data-search-root="below">' +
       '<form class="search-field" role="search" action="' + base + 'index.html">' +
-        '<label class="vh" for="q-below">Search questions and parsha sheets</label>' +
+        '<label class="vh" for="q-below">Search questions and halacha sheets</label>' +
         '<input id="q-below" type="search" name="q" placeholder="Ask a word, a topic, a question…" autocomplete="off" aria-controls="drop-below">' +
         '<button type="submit" class="sc"><svg class="s-ic" viewBox="0 0 20 20" width="15" height="15" aria-hidden="true" focusable="false"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span></button>' +
       "</form>" +
@@ -224,7 +224,7 @@
     '<div class="mobile-menu" id="mobile-menu" hidden>' +
       '<div class="mm-top">' + brand + '<button type="button" class="mm-close" data-close-menu>Close</button></div>' +
       '<nav aria-label="Mobile">' +
-        nav("index.html", "Home", "home") + nav("parsha-sheets.html", "Parsha Sheets", "parsha-sheets") +
+        nav("index.html", "Home", "home") + nav("parsha-sheets.html", "Halacha Sheets", "parsha-sheets") +
         nav("pages/about.html", "About", "about") + nav("haskamos.html", "Haskamos", "haskamos") +
         nav("pages/ask.html", "Ask a Question", "ask") + nav("pages/subscribe.html", "Subscribe", "subscribe") +
         nav("pages/donate.html", "Donate", "donate") + nav("pages/sponsor.html", "Sponsor the next HYEW", "sponsor") +
@@ -234,9 +234,9 @@
   var footerHtml =
     '<footer class="site sc">' +
       '<div><span class="foot-brand">Have You Ever Wondered</span><span class="foot-sub">A weekly halacha paper.</span></div>' +
-      "<div>" + nav("index.html", "Home") + nav("pages/about.html", "About") + nav("haskamos.html", "Haskamos") + nav("parsha-sheets.html", "Parsha Sheets") + "</div>" +
+      "<div>" + nav("index.html", "Home") + nav("pages/about.html", "About") + nav("haskamos.html", "Haskamos") + nav("parsha-sheets.html", "Halacha Sheets") + "</div>" +
       "<div>" + nav("pages/ask.html", "Ask a Question") + nav("pages/subscribe.html", "Subscribe") + nav("pages/donate.html", "Donate") + nav("pages/sponsor.html", "Sponsor the next HYEW") + "</div>" +
-      '<div class="foot-ded"><p><span class="l">In the Zechus of a Refuah Shleima of my Rabbeim,</span><span class="l">Rav Shmuel Kamenetzky <i>shlita</i>,</span><span class="l" lang="he" dir="rtl">הגאון הרב שמואל בן איטא עטיל</span><span class="l">and Rav Moshe Heinemann <i>shlita</i>,</span><span class="l" lang="he" dir="rtl">הגאון הרב משה בן פנינה</span></p><p class="copy">© 2026 · HYEWhalacha.com</p></div>' +
+      '<div class="foot-ded"><p><span class="l">In the Zechus of a Refuah Shleima of my Rabbeim,</span><span class="l">Rav Shmuel Kamenetzky <i>shlita</i>,</span><span class="l" lang="he" dir="rtl">הגאון הרב שמואל בן איטא עטיל</span><span class="l">and Rav Moshe Heinemann <i>shlita</i>,</span><span class="l" lang="he" dir="rtl">הגאון הרב משה בן פיגלא</span></p><p class="copy">© 2026 · HYEWhalacha.com</p></div>' +
     "</footer>";
 
   var hSlot = document.getElementById("site-header");
@@ -268,7 +268,7 @@
     if (!q.trim()) { drop.hidden = true; drop.innerHTML = ""; return; }
     var html = "";
     if (!results.qa.length && !results.sheets.length) {
-      html = '<p class="drop-empty">No questions or parsha sheets matched “' + H.esc(q) + '.” Try another word, or browse by topic.</p>';
+      html = '<p class="drop-empty">No questions or halacha sheets matched “' + H.esc(q) + '.” Try another word, or browse by topic.</p>';
     } else {
       if (results.qa.length) {
         html += '<div class="drop-group"><h3>Questions &amp; Answers</h3>';
@@ -279,7 +279,7 @@
         html += "</div>";
       }
       if (results.sheets.length) {
-        html += '<div class="drop-group"><h3>Parsha Sheets</h3>';
+        html += '<div class="drop-group"><h3>Halacha Sheets</h3>';
         results.sheets.slice(0, 4).forEach(function (it) {
           html += '<a class="drop-item" href="' + H.sheetUrl(it) + '">' +
             "<span>" + H.highlight(it.title, q) + '</span><span class="meta">' + H.esc(H.sheetMeta(it)) + "</span></a>";

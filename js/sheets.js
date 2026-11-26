@@ -1,4 +1,4 @@
-/* Parsha sheet templates: archive (parsha-sheets.html = archive-parsha_sheet.php),
+/* Halacha sheet templates: archive (parsha-sheets.html = archive-parsha_sheet.php),
  * one parsha (parsha.html = taxonomy-parsha.php), one sheet (sheet.html = single-parsha_sheet.php). */
 (function () {
   "use strict";
@@ -23,26 +23,14 @@
       '<span class="meta sc">' + meta + "</span></a></li>";
   }
 
-  /* ---------- archive: five chumashim ---------- */
+  /* ---------- archive: previous issues live on the Kollel site ---------- */
   if (page === "parsha-sheets") {
-    var latest = H.sortedSheets().slice(0, 4);
-    var html = '<header class="page-head"><h1>Parsha Sheets</h1></header>' +
-      '<section class="latest"><h2 class="tg-h sc">Latest sheets</h2><ul class="sheet-list">' + latest.map(function (s) { return sheetRow(s, { hideTopics: true }); }).join("") + "</ul></section>" +
-      '<nav class="book-jump sc" aria-label="Chumashim">' + H.books.map(function (b) {
-        return '<a href="#' + b.id + '">' + esc(b.en) + "</a>";
-      }).join('<span aria-hidden="true">·</span>') + "</nav>" +
-      '<div class="books">' + H.books.map(function (b, i) {
-        return '<section class="book" id="' + b.id + '" aria-labelledby="bk-' + b.id + '">' +
-          '<header class="book-h"><h2 id="bk-' + b.id + '">' + esc(b.en) +
-          '</h2><span class="he" lang="he" dir="rtl">' + esc(b.he) + "</span></header>" +
-          '<ol class="parshiyos">' + b.parshiyos.map(function (p) {
-            var n = countFor(p.slug);
-            return '<li class="' + (n ? "has" : "none") + '"><a href="' + H.parshaUrl(p.slug) + '"' + (n === 0 ? ' aria-label="' + esc(p.en) + ', no sheets yet"' : ' aria-label="' + esc(p.en) + ", " + n + " sheet" + (n > 1 ? "s" : "") + '"') + ">" +
-              '<span class="en">' + esc(p.en) + '</span><span class="dots" aria-hidden="true"></span>' +
-              '<span class="he" lang="he" dir="rtl">' + esc(p.he) + "</span>" +
-              "</a></li>";
-          }).join("") + "</ol></section>";
-      }).join("") + "</div>";
+    var html = '<header class="page-head"><h1>Halacha Sheets</h1>' +
+      '<p class="lede">Previous issues of Have You Ever Wondered are collected on the Cincinnati Community Kollel website.</p></header>' +
+      '<div class="kollel-archive">' +
+        '<p><a class="btn sc" href="https://www.cincykollel.org/halacha-paper/" target="_blank" rel="noopener">View the halacha sheets on the Kollel website</a></p>' +
+        '<p class="note"><a class="u" href="https://www.cincykollel.org/halacha-paper/" target="_blank" rel="noopener">cincykollel.org/halacha-paper</a></p>' +
+      "</div>";
     main.innerHTML = html;
   }
 
@@ -51,7 +39,7 @@
     var slug = params.get("p") || "";
     var p = H.parshaBySlug[slug];
     if (!p) {
-      main.innerHTML = '<div class="soon"><h1>Parsha not found</h1><p>Choose a parsha from the list.</p><a class="btn sc" href="parsha-sheets.html">All parsha sheets</a></div>';
+      main.innerHTML = '<div class="soon"><h1>Parsha not found</h1><p>Choose a parsha from the list.</p><a class="btn sc" href="parsha-sheets.html">All halacha sheets</a></div>';
     } else {
       var book = H.books.filter(function (b) { return b.id === p.book; })[0];
       var flat = []; H.books.forEach(function (b) { flat = flat.concat(b.parshiyos); });
@@ -59,7 +47,7 @@
       var list = sheetsFor(slug);
       document.title = p.en + " — Have You Ever Wondered";
       main.innerHTML =
-        '<nav class="crumbs sc" aria-label="Breadcrumb"><a href="parsha-sheets.html">Parsha Sheets</a><span>/</span><a href="parsha-sheets.html#' + book.id + '">' + esc(book.en) + "</a><span>/</span><span aria-current=\"page\">" + esc(p.en) + "</span></nav>" +
+        '<nav class="crumbs sc" aria-label="Breadcrumb"><a href="parsha-sheets.html">Halacha Sheets</a><span>/</span><a href="parsha-sheets.html#' + book.id + '">' + esc(book.en) + "</a><span>/</span><span aria-current=\"page\">" + esc(p.en) + "</span></nav>" +
         '<header class="page-head parsha-head"><div class="kicker sc red">Sefer ' + esc(book.en) + ' · <span lang="he" dir="rtl">' + esc(book.he) + "</span></div>" +
         "<h1>" + esc(p.en) + '</h1><div class="he-big" lang="he" dir="rtl">פרשת ' + esc(p.he) + "</div>" +
         '<p class="lede">' + (list.length ? list.length + " sheet" + (list.length > 1 ? "s" : "") + " on this parsha, newest first." : "No sheets on this parsha yet.") + "</p></header>" +
@@ -86,7 +74,7 @@
     document.title = s.title.replace(/^…/, "Have You Ever Wondered ") + " — HYEW";
 
     main.innerHTML =
-      '<nav class="crumbs sc" aria-label="Breadcrumb"><a href="parsha-sheets.html">Parsha Sheets</a><span>/</span><a href="parsha-sheets.html#' + bk.id + '">' + esc(bk.en) +
+      '<nav class="crumbs sc" aria-label="Breadcrumb"><a href="parsha-sheets.html">Halacha Sheets</a><span>/</span><a href="parsha-sheets.html#' + bk.id + '">' + esc(bk.en) +
         '</a><span>/</span><a href="' + H.parshaUrl(ps.slug) + '">' + esc(ps.en) + "</a><span>/</span><span aria-current=\"page\">No. " + s.number + "</span></nav>" +
       '<div class="single">' +
         '<article class="paper full" aria-labelledby="sheet-title">' + H.mastHtml(s, "h1") +

@@ -35,7 +35,7 @@ for f in os.listdir('pages'):
     title=re.search(r'<title>(.*?)</title>',s).group(1)
     open('pages/'+f,'w').write(page(title,key,'../','    <div class="wrap">\n      '+soon+'\n    </div>',common))
 W='    <div class="wrap" id="page-body"></div>'
-open('parsha-sheets.html','w').write(page('Parsha Sheets — Have You Ever Wondered','parsha-sheets','',W,common+['sheets.js']))
+open('parsha-sheets.html','w').write(page('Halacha Sheets — Have You Ever Wondered','parsha-sheets','',W,common+['sheets.js']))
 open('parsha.html','w').write(page('Parsha — Have You Ever Wondered','parsha','',W,common+['sheets.js']))
-open('sheet.html','w').write(page('Parsha Sheet — Have You Ever Wondered','sheet','',W,common+['sheets.js','glossary-ui.js']))
+open('sheet.html','w').write(page('Halacha Sheet — Have You Ever Wondered','sheet','',W,common+['sheets.js','glossary-ui.js']))
 open('haskamos.html','w').write(page('Haskamos — Have You Ever Wondered','haskamos','',open('tools/haskamos.main.html').read(),common))

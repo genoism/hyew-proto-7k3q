@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Frank+Ruhl+Libre:wght@400;500;700;900&family=IBM+Plex+Sans+Condensed:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=20261117aa">
+  <link rel="stylesheet" href="css/styles.css?v=20261126a">
 </head>
 <body data-page="home" data-base="" data-search="below" data-paper="rail">
   <div id="site-header"></div>
@@ -18,7 +18,6 @@
       <div id="home-view" class="view">
         <div class="layout-main">
           <section class="topics-sec" id="topics">
-            <div class="kicker sc red">Mafte’ach</div>
             <h1>Topics</h1>
             <div class="topics-index" id="topics-grid"></div>
           </section>
@@ -31,7 +30,7 @@
           </div>
         </div>
 
-        <div class="ded"><span class="l">In the Zechus of a Refuah Shleima of my Rabbeim,</span> <span class="l">Rav Shmuel Kamenetzky <i>shlita</i>, <span lang="he" dir="rtl">הגאון הרב שמואל בן איטא עטיל</span>, and Rav Moshe Heinemann <i>shlita</i>, <span lang="he" dir="rtl">הגאון הרב משה בן פנינה</span>.</span></div>
+        <div class="ded"><span class="l">In the Zechus of a Refuah Shleima of my Rabbeim,</span> <span class="l">Rav Shmuel Kamenetzky <i>shlita</i>, <span lang="he" dir="rtl">הגאון הרב שמואל בן איטא עטיל</span>, and Rav Moshe Heinemann <i>shlita</i>, <span lang="he" dir="rtl">הגאון הרב משה בן פיגלא</span>.</span></div>
 
         <section class="sec">
           <div>
@@ -87,7 +86,8 @@
 
   <div id="site-footer"></div>
 
-  <aside class="proto" id="proto" aria-label="Prototype options">
+  <!-- Prototype layout/drill options are hidden: search stays below the header, the paper stays in the right rail, and topics go directly to Q&As. Subtopic data remains in js/data.js. To re-enable, remove the hidden attribute. -->
+  <aside class="proto" id="proto" hidden aria-label="Prototype options">
     <h2>Prototype options <button type="button" class="tog" id="proto-tog" aria-expanded="true">Hide</button></h2>
     <div class="proto-body">
       <fieldset>
@@ -108,10 +108,10 @@
     </div>
   </aside>
 
-  <script src="js/data.js?v=20261117aa"></script>
-  <script src="js/glossary.js?v=20261117aa"></script>
-  <script src="js/site.js?v=20261117aa"></script>
-  <script src="js/home.js?v=20261117aa"></script>
+  <script src="js/data.js?v=20261126a"></script>
+  <script src="js/glossary.js?v=20261126a"></script>
+  <script src="js/site.js?v=20261126a"></script>
+  <script src="js/home.js?v=20261126a"></script>
   <script src="js/glossary-ui.js"></script>
 </body>
 </html>

@@ -31,8 +31,8 @@ HYEW.topics = [
   { id: "brachos",         group: "daily",         en: "Brachos",                      he: "ברכות" },  /* placeholder */
   { id: "kashrus",         group: "daily",         en: "Kashrus",                      he: "כשרות" },
   { id: "life-cycle",      group: "family",        en: "Life Cycle Events",            he: "מעגל החיים" },
-  { id: "marital-family",  group: "family",        en: "Marital & Family Laws",        he: "הלכות אישות ומשפחה" },
-  { id: "mourning",        group: "family",        en: "Mourning & Burial",            he: "אבלות" },
+  { id: "marital-family",  group: "family",        en: "Marital & Family Laws",        he: "הלכות אישות וטהרת המשפחה" },
+  { id: "mourning",        group: "family",        en: "Mourning & Burial",            he: "הלכות אבילות וקבורה" },
   { id: "medical",         group: "family",        en: "Medical Halacha",              he: "הלכות רפואה" },  /* placeholder */
   { id: "monetary",        group: "people",        en: "Monetary Laws",                he: "הלכות ממונות" },
   { id: "tzedakah",        group: "people",        en: "Tzedakah",                     he: "צדקה" },  /* placeholder */

@@ -25,6 +25,7 @@
     name: function (v) { return v.trim().length > 0; },
     email: function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()); },
     subject: function (v) { return !!v; },
+    phone: function (v) { return v.trim().length > 0; },
     question: function (v) { return v.trim().length > 0; }
   };
   function check(name) {

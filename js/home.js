@@ -17,8 +17,9 @@
     return;
   }
 
-  var paperOpt = params.get("paper") || H.store.get("hyew-paper") || "rail";
-  if (paperOpt !== "below") paperOpt = "rail";
+  /* Locked: featured paper stays in the right rail. */
+  var paperOpt = "rail";
+  H.store.set("hyew-paper", "rail");
   var state = { q: (params.get("q") || "").trim() };
 
   var homeView = document.getElementById("home-view");
@@ -70,8 +71,8 @@
       });
       html += "</ul>";
     }
-    html += '</section><section class="result-group"><h2>Parsha Sheets</h2>';
-    if (!results.sheets.length) html += '<p class="empty">No matching parsha sheets.</p>';
+    html += '</section><section class="result-group"><h2>Halacha Sheets</h2>';
+    if (!results.sheets.length) html += '<p class="empty">No matching halacha sheets.</p>';
     else {
       html += '<ul class="result-list">';
       results.sheets.forEach(function (it) {
@@ -92,10 +93,10 @@
     setUrl();
     var sub = document.getElementById("results-sub");
     var bodyEl = document.getElementById("results-body");
-    if (!q) { sub.textContent = "Type a word to search questions and parsha sheets."; bodyEl.innerHTML = ""; return; }
+    if (!q) { sub.textContent = "Type a word to search questions and halacha sheets."; bodyEl.innerHTML = ""; return; }
     var results = H.searchItems(q);
     var total = results.qa.length + results.sheets.length;
-    sub.textContent = total ? total + " result" + (total === 1 ? "" : "s") + " for “" + q + ".”" : "No questions or parsha sheets matched “" + q + ".”";
+    sub.textContent = total ? total + " result" + (total === 1 ? "" : "s") + " for “" + q + ".”" : "No questions or halacha sheets matched “" + q + ".”";
     bodyEl.innerHTML = total ? renderGrouped(results, q)
       : '<p class="empty">Try another word, or <button type="button" class="u linkish" data-go-home>browse by topic</button>.</p>';
     window.scrollTo(0, 0);
@@ -137,7 +138,7 @@
       return '<li><span class="w sc">No. ' + s.number + " · " + esc(H.parsha(s.parsha).en) + " · " + esc(H.fmtSheetDate(s)) + "</span>" +
         '<a href="' + H.sheetUrl(s) + '"><span class="t">' + esc(s.title) + "</span>" +
         (lead ? '<span class="ex">' + esc(lead) + "</span>" : "") + "</a></li>";
-    }).join("") + '<li class="all"><a class="u sc" href="parsha-sheets.html">All parsha sheets →</a></li>';
+    }).join("") + '<li class="all"><a class="u sc" href="parsha-sheets.html">All halacha sheets →</a></li>';
   }
 
   H.onSearchSubmit = showResults;
