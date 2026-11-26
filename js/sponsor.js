@@ -9,8 +9,8 @@
   /* Upcoming weeks: the parshiyos after the latest sheet */
   var all = [];
   H.books.forEach(function (b) { all = all.concat(b.parshiyos); });
-  var latest = H.sortedSheets()[0];
-  var at = latest ? all.findIndex(function (p) { return p.slug === latest.parsha; }) : -1;
+  var latestWithParsha = H.sortedSheets().filter(function (s) { return H.sheetParsha(s); })[0];
+  var at = latestWithParsha ? all.findIndex(function (p) { return p.slug === latestWithParsha.parsha; }) : -1;
   var sel = form.elements.week;
   all.slice(at + 1, at + 11).forEach(function (p) {
     var o = document.createElement("option");

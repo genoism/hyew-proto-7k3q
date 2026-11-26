@@ -12,10 +12,8 @@
 
   function sheetRow(s, opts) {
     opts = opts || {};
-    var p = H.parsha(s.parsha);
     var lead = H.sheetLead(s);
-    var meta = "No. " + s.number + " · " + esc(p.en) +
-      " · " + esc(H.fmtSheetDate(s));
+    var meta = esc(H.sheetMeta(s));
     if (!opts.hideTopics) meta += " · " + esc(H.topicLabelList(s.topics));
     return '<li><a href="' + H.sheetUrl(s) + '">' +
       '<span class="t">' + esc(s.title) + "</span>" +
@@ -63,29 +61,59 @@
 
   /* ---------- single sheet ---------- */
   if (page === "sheet") {
-    var s = H.sheetById(params.get("id")) || H.sortedSheets()[0];
-    var ps = H.parsha(s.parsha);
-    var bk = H.books.filter(function (b) { return b.id === ps.book; })[0] || { en: "", id: "" };
+    var requested = params.get("id") || "";
+    if (H.sheetAliases[requested] && H.sheetAliases[requested] !== requested) {
+      location.replace("sheet.html?id=" + encodeURIComponent(H.sheetAliases[requested]));
+      return;
+    }
+    var s = H.sheetById(requested) || H.sortedSheets()[0];
+    var ps = H.sheetParsha(s);
+    var bk = ps ? (H.books.filter(function (b) { return b.id === ps.book; })[0] || { en: "", id: "" }) : null;
     var all = H.sortedSheets(), i = all.indexOf(s);
     var newer = all[i - 1], older = all[i + 1];
-    var more = sheetsFor(s.parsha).filter(function (x) { return x !== s; });
+    var more, moreHeading, moreEmpty;
+    if (ps) {
+      more = sheetsFor(s.parsha).filter(function (x) { return x !== s; });
+      moreHeading = "More on " + ps.en;
+      moreEmpty = "This is the only sheet on " + ps.en + ' so far. <a class="u" href="parsha-sheets.html">Browse all halacha sheets</a>.';
+    } else {
+      var tops = s.topics || [];
+      more = H.sortedSheets().filter(function (x) {
+        if (x === s) return false;
+        return (x.topics || []).some(function (tid) { return tops.indexOf(tid) !== -1; });
+      }).slice(0, 5);
+      moreHeading = tops.length ? "More on " + H.topicName(tops[0]) : "More sheets";
+      moreEmpty = 'More papers will appear here as they are imported. <a class="u" href="parsha-sheets.html">Halacha Sheets</a>.';
+    }
     var url = location.origin + location.pathname + "?id=" + encodeURIComponent(s.id);
     var shareText = "Have You Ever Wondered " + s.title;
     document.title = s.title.replace(/^…/, "Have You Ever Wondered ") + " — HYEW";
 
+    var crumbs = '<nav class="crumbs sc" aria-label="Breadcrumb"><a href="parsha-sheets.html">Halacha Sheets</a>';
+    if (ps) {
+      crumbs += "<span>/</span><a href=\"parsha-sheets.html#" + bk.id + '">' + esc(bk.en) +
+        '</a><span>/</span><a href="' + H.parshaUrl(ps.slug) + '">' + esc(ps.en) + "</a>";
+    }
+    crumbs += '<span>/</span><span aria-current="page">No. ' + s.number + "</span></nav>";
+
+    var byline = (ps ? esc(ps.en) + " · " : "") + esc(H.fmtSheetDate(s));
+    var dateLine = (ps ? "Shabbos, " : "") + esc(H.fmtSheetDate(s)) + "<br>No. " + s.number;
+    var parshaBlock = ps
+      ? '<h2 class="sc">Parsha</h2><p><a href="' + H.parshaUrl(ps.slug) + '">' + esc(ps.en) + ' <span lang="he" dir="rtl">' + esc(ps.he) + "</span></a></p>"
+      : "";
+
     main.innerHTML =
-      '<nav class="crumbs sc" aria-label="Breadcrumb"><a href="parsha-sheets.html">Halacha Sheets</a><span>/</span><a href="parsha-sheets.html#' + bk.id + '">' + esc(bk.en) +
-        '</a><span>/</span><a href="' + H.parshaUrl(ps.slug) + '">' + esc(ps.en) + "</a><span>/</span><span aria-current=\"page\">No. " + s.number + "</span></nav>" +
+      crumbs +
       '<div class="single">' +
         '<article class="paper full" aria-labelledby="sheet-title">' + H.mastHtml(s, "h1") +
-          '<div class="byline sc">' + esc(ps.en) + " · " + esc(H.fmtSheetDate(s)) + "</div>" +
+          '<div class="byline sc">' + byline + "</div>" +
           (s.sponsored ? '<div class="spline">' + esc(s.sponsored) + ' · <a class="u" href="pages/sponsor.html">Sponsor the next one</a></div>' : "") +
           '<div class="cols gl-scope">' + H.sheetBody(s) + "</div>" +
           (s.body ? "" : '<p class="disclaimer">Sample sheet (placeholder). The full paper will appear here once the Word document is converted.</p>') +
         "</article>" +
         '<aside class="single-side" aria-label="About this sheet">' +
-          '<div class="meta-block"><h2 class="sc">Parsha</h2><p><a href="' + H.parshaUrl(ps.slug) + '">' + esc(ps.en) + ' <span lang="he" dir="rtl">' + esc(ps.he) + "</span></a></p>" +
-            '<h2 class="sc">Date</h2><p>Shabbos, ' + esc(H.fmtSheetDate(s)) + "<br>No. " + s.number + "</p>" +
+          '<div class="meta-block">' + parshaBlock +
+            '<h2 class="sc">Date</h2><p>' + dateLine + "</p>" +
             '<h2 class="sc">Topics</h2><div class="topic-chips">' + H.chips(s.topics, false) + "</div>" +
             (s.source ? '<h2 class="sc">Original</h2><p><a class="u" href="' + esc(s.source) + '" target="_blank" rel="noopener">PDF on the Kollel website</a></p>' : "") +
             "</div>" +
@@ -96,9 +124,9 @@
         (older ? '<a href="' + H.sheetUrl(older) + '"><span class="sc">← Previous sheet</span><span class="t">' + esc(older.title) + "</span></a>" : "<span></span>") +
         (newer ? '<a class="nx" href="' + H.sheetUrl(newer) + '"><span class="sc">Next sheet →</span><span class="t">' + esc(newer.title) + "</span></a>" : "<span></span>") +
       "</nav>" +
-      '<section class="more-on"><h2 class="tg-h sc">More on ' + esc(ps.en) + "</h2>" +
+      '<section class="more-on"><h2 class="tg-h sc">' + esc(moreHeading) + "</h2>" +
         (more.length ? '<ul class="sheet-list">' + more.map(sheetRow).join("") + "</ul>"
-          : '<p class="empty">This is the only sheet on ' + esc(ps.en) + ' so far. <a class="u" href="parsha-sheets.html">Browse all parshiyos</a>.</p>') +
+          : '<p class="empty">' + moreEmpty + "</p>") +
       "</section>";
 
     H.bindShare(main, shareText, url);

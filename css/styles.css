@@ -114,11 +114,12 @@ body[data-search="header"] .search-band { display: none; }
 }
 .brand i {
   display: block;
-  font: italic 400 15px/1.2 "Cormorant Garamond", serif;
+  font: 400 20px/1.2 "Cormorant Garamond", serif;
   color: var(--red);
-  margin-top: 3px;
-  letter-spacing: .03em;
-  font-style: italic;
+  margin-top: 4px;
+  letter-spacing: .02em;
+  font-style: normal;
+  font-weight: 400;
   white-space: nowrap;
 }
 body[data-search="header"] .brand b { font-size: 26px; }
@@ -911,7 +912,7 @@ footer.site a:hover, footer.site a:focus-visible { color: var(--red); }
     letter-spacing: .12em;
     line-height: 1.05;
   }
-  .brand i { font-size: 13px; margin-top: 2px; white-space: normal; }
+  .brand i { font-size: 17px; margin-top: 3px; font-style: normal; white-space: normal; }
   body[data-search="header"] .brand b { font-size: 22px; }
   body.menu-open { overflow: hidden; }
   body.menu-open .mobile-menu .mm-top { display: none; }
@@ -968,7 +969,7 @@ footer.site a:hover, footer.site a:focus-visible { color: var(--red); }
 @media (max-width: 560px) {
   footer.site { grid-template-columns: 1fr; }
   .brand b { font-size: 20px; letter-spacing: .12em; }
-  .brand i { font-size: 12px; }
+  .brand i { font-size: 16px; font-style: normal; }
   .search-band .search-field input { font-size: 18px; }
   .layout-main { margin-top: 28px; }
   body[data-paper="below"] .topics-index,

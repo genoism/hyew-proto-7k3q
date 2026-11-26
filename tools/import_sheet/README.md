@@ -1,6 +1,6 @@
 # Kollel sheet import
 
-Repeatable two-pass pipeline for transcribing a [Cincinnati Community Kollel](https://www.cincykollel.org/halacha-paper/) “Have You Ever Wondered” PDF into this prototype, in the same structure and styling as `sheet.html?id=147`.
+Repeatable two-pass pipeline for transcribing a [Cincinnati Community Kollel](https://www.cincykollel.org/halacha-paper/) “Have You Ever Wondered” PDF into this prototype, in the same structure and styling as `sheet.html?id=139`.
 
 Full instructions: [PROCESS.md](PROCESS.md).
 

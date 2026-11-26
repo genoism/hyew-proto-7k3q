@@ -421,21 +421,9 @@ HYEW.books.forEach(function (b) {
   });
 });
 
-/* Full sample body of the featured paper (No. 147). Other sheets get a
- * clearly-labelled placeholder body built from their excerpt (see site.js). */
-var FEATURED_BODY = [
-  '<p class="dc">Most of us learned the rule as small children: after a fleishig meal, we wait six hours before eating anything milchig. Yet the Torah says nothing of a wait, and the Gemara records only the practice of Mar Ukva, who waited “from one meal to the next.”<sup>1</sup> How did that become six hours — and why do some families wait one, or three?</p>',
-  '<h3>Two reasons, two approaches</h3>',
-  '<p>Rashi understands the wait as a measure of time: the span that separated the morning and evening meals of the Talmudic era.<sup>2</sup> The Rambam offers a physical reason — meat lodged between the teeth retains its taste for roughly six hours.<sup>3</sup> The Shulchan Aruch rules six hours, citing both explanations, and this is the prevalent practice today.<sup>4</sup></p>',
-  '<p class="q">Q: If I only chewed meat for a baby, and didn’t swallow, must I wait?</p>',
-  '<p>Here the two reasons diverge. According to the Rambam, meat in the mouth is the concern, so chewing alone would require a wait; according to Rashi, one who did not eat a meal has nothing to wait for.<sup>5</sup> The Shach rules stringently, in deference to both.<sup>6</sup></p>',
-  '<div class="bl"><b>Bottom line</b><ul><li>Wait six hours after meat before dairy.</li><li>Chewing without swallowing — also wait.</li><li>Follow an established family minhag of one or three hours.</li><li>Ask your rav about children and illness.</li></ul></div>',
-  '<h3>Where the one-hour minhag comes from</h3>',
-  '<p>The Rema records a custom to wait one hour, recite a berachah acharonah, and clean the mouth — a practice preserved in many Dutch and German communities.<sup>7</sup> Those who keep it are following a legitimate opinion, not a leniency.</p>',
-  '<p>Sample text (placeholder): the full paper would go on to discuss what counts as a fleishig meal, whether pareve food cooked in a fleishig pot requires a wait, whether the bracha achrona must be said before the wait begins, and how a safek is treated l’chatchilah and b’dieved.</p>',
-  '<div class="fn"><p><sup>1</sup>Chullin 105a.</p><p><sup>2</sup>Rashi, ibid., s.v. l’seudasa.</p><p><sup>3</sup>Rambam, Hil. Ma’achalos Asuros 9:28.</p><p><sup>4</sup>Shulchan Aruch, Y.D. 89:1.</p><p><sup>5</sup>See Pri Megadim, Sifsei Da’as 89:1.</p><p><sup>6</sup>Shach, Y.D. 89:2.</p><p><sup>7</sup>Rema, ibid.; Darchei Moshe 89:2.</p></div>'
-].join("");
-
+/* Imported papers have a full `body`. Remaining entries without a body
+ * are placeholders and get a clearly-labelled stand-in from site.js.
+ * Each real import retires one placeholder (see tools/import_sheet/PROCESS.md). */
 var SHEET_139_BODY = [
   '<p class="q">Q: If the principle of <span lang="he" dir="rtl">זריזין מקדימין למצוות</span> dictates that a <span lang="he" dir="rtl">ברית מילה</span> should be performed first thing in the morning, why is it customary to hold a <i>Pidyon Haben</i> later in the day and not perform a <span lang="he" dir="rtl">פדיון הבן</span> at the earliest possible opportunity? Furthermore, why wait until the daytime? Why not perform the <span lang="he" dir="rtl">פדיון הבן</span> the preceding night, as soon as the 31st day begins?</p>',
   '<p>A: The basic source for <i>Pidyon Haben</i> is the <i>pasuk</i> in Bamidbar (18:16):</p>',
@@ -472,25 +460,18 @@ var SHEET_139_BODY = [
   '<p>Baruch Hashem, the Gemara’s entire discussion (ibid.) regarding who takes precedence, the grandfather, father, or son, when there isn’t enough money to redeem all three, was fortunately not relevant in this case. There was plenty to go around, and all three were able to be redeemed!</p>'
 ].join("");
 
-/* Sheets: id, issue number, parsha slug, Hebrew year, Shabbos date (ISO).
- * Dates are the real Shabbos of that parsha in that year. Content is SAMPLE. */
+/* Sheets: id, issue number, Hebrew year, date (ISO).
+ * Imported papers use the Kollel listing date and have no parsha (PDFs do not name one).
+ * Placeholder entries may still carry a parsha until they are retired. */
 HYEW.sheets = [
   {
-    id: "147", number: 147, parsha: "vayeitzei", year: "5787", date: "2026-11-21",
-    title: "…why we wait six hours between meat and milk?",
-    topics: ["kashrus"],
-    sponsored: "This week’s paper is sponsored l’iluy nishmas [Name]",
-    excerpt: "Most of us learned the rule as small children: after a fleishig meal, we wait six hours before eating anything milchig. Yet the Torah says nothing of a wait, and the Gemara records only the practice of Mar Ukva, who waited “from one meal to the next.” How did that become six hours — and why do some families wait one, or three?",
-    body: FEATURED_BODY,
-    featured: true
-  },
-  {
-    id: "139", number: 139, parsha: "vayeitzei", year: "5787", date: "2026-11-21",
+    id: "139", number: 139, year: "5787", date: "2026-11-19",
     title: "…why a Pidyon Haben is held later in the day?",
     topics: ["life-cycle", "commandments"],
     excerpt: "If the principle of zerizin makdimin dictates that a bris milah should be performed first thing in the morning, why is it customary to hold a Pidyon Haben later in the day?",
     body: SHEET_139_BODY,
-    source: "https://www.cincykollel.org/wp-content/uploads/2026/11/have-you-wondered139_2.pdf"
+    source: "https://www.cincykollel.org/wp-content/uploads/2026/11/have-you-wondered139_2.pdf",
+    featured: true
   },
   {
     id: "146", number: 146, parsha: "toldos", year: "5787", date: "2026-11-14",

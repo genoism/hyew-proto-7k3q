@@ -64,7 +64,18 @@
     return (start > 0 ? "… " : "") + H.highlight(text.slice(start, end), q) + (end < text.length ? " …" : "");
   };
   H.parsha = function (slug) { return (H.parshaBySlug || {})[slug] || { slug: slug, en: slug, he: "" }; };
-  H.sheetById = function (id) { return (H.sheets || []).filter(function (s) { return s.id === String(id); })[0]; };
+  /* Imported Kollel papers have no parsha (the PDFs do not name one). */
+  H.sheetParsha = function (s) {
+    if (!s || !s.parsha) return null;
+    return (H.parshaBySlug || {})[s.parsha] || null;
+  };
+  /* Retired placeholders redirect to the real issue that replaced them. */
+  H.sheetAliases = { "147": "139" };
+  H.sheetById = function (id) {
+    id = String(id || "");
+    if (H.sheetAliases[id]) id = H.sheetAliases[id];
+    return (H.sheets || []).filter(function (s) { return s.id === String(id); })[0];
+  };
   H.sheetUrl = function (s) { return base + "sheet.html?id=" + encodeURIComponent(s.id); };
   H.parshaUrl = function (slug) { return base + "parsha.html?p=" + encodeURIComponent(slug); };
   H.topicUrl = function (id) { return base + "topic.html?id=" + encodeURIComponent(id); };
@@ -129,13 +140,21 @@
         return hit(parts);
       }),
       sheets: H.sortedSheets().filter(function (it) {
-        var p = H.parsha(it.parsha);
-        return hit([it.title, it.excerpt || "", H.sheetText(it), p.en, p.he, it.year, "No. " + it.number]
-          .concat((it.topics || []).map(H.topicName)));
+        var p = H.sheetParsha(it);
+        var parts = [it.title, it.excerpt || "", H.sheetText(it), it.year, "No. " + it.number];
+        if (p) parts.push(p.en, p.he);
+        return hit(parts.concat((it.topics || []).map(H.topicName)));
       })
     };
   };
-  H.sheetMeta = function (s) { return "No. " + s.number + " · " + H.parsha(s.parsha).en + " · " + H.fmtSheetDate(s); };
+  H.sheetMeta = function (s) {
+    var parts = ["No. " + s.number];
+    var p = H.sheetParsha(s);
+    if (p) parts.push(p.en);
+    var d = H.fmtSheetDate(s);
+    if (d) parts.push(d);
+    return parts.join(" · ");
+  };
 
   /* ---------- layout option (search position), shared across pages ---------- */
   var params = new URLSearchParams(location.search);
@@ -437,9 +456,10 @@
   };
   H.mastHtml = function (s, tag) {
     tag = tag || "h1";
-    var p = H.parsha(s.parsha);
+    var p = H.sheetParsha(s);
+    var right = (p ? H.esc(p.en) + " · " : "") + H.esc(H.fmtSheetDate(s));
     return '<div class="mast"><div class="row sc"><span>No. ' + s.number + "</span><span lang=\"he\">בס״ד</span><span>" +
-      H.esc(p.en) + " · " + H.esc(H.fmtSheetDate(s)) + '</span></div><div class="t">Have You Ever Wondered<span>…</span></div><div class="sub">HALACHA</div></div>' +
+      right + '</span></div><div class="t">Have You Ever Wondered<span>…</span></div><div class="sub">HALACHA</div></div>' +
       "<" + tag + ' class="sheet-title" id="sheet-title">' + H.esc(s.title).replace(/\?$/, "<em>?</em>") + "</" + tag + ">";
   };
 })();
