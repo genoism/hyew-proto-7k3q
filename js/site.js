@@ -214,9 +214,11 @@
           '<rect class="b3" x="0" y="12" width="18" height="2" fill="currentColor"/>' +
         "</svg>" +
         '<span class="menu-lbl">Menu</span></button>' +
+      brand +
       '<nav class="nav-l sc" aria-label="Primary">' +
-        nav("index.html", "Home", "home") + nav("pages/about.html", "About", "about") + nav("haskamos.html", "Haskamos", "haskamos") +
-      "</nav>" + brand +
+        nav("index.html", "Home", "home") + nav("parsha-sheets.html", "Halacha Sheets", "parsha-sheets") +
+        nav("haskamos.html", "Haskamos", "haskamos") + nav("pages/about.html", "About", "about") +
+      "</nav>" +
       '<div class="search search-in-header" data-search-root="header">' +
         '<form class="search-field" role="search" action="' + base + 'index.html">' +
           '<label class="vh" for="q-header">Search questions and halacha sheets</label>' +
@@ -226,7 +228,7 @@
         '<div class="search-drop" id="drop-header" hidden aria-label="Search suggestions"></div>' +
       "</div>" +
       '<nav class="nav-r sc" aria-label="Secondary">' +
-        nav("parsha-sheets.html", "Halacha Sheets", "parsha-sheets") + nav("pages/ask.html", "Ask a Question", "ask") +
+        nav("pages/ask.html", "Ask a Question", "ask") +
         nav("pages/donate.html", "Donate", "donate", "don") +
       "</nav>" +
     "</header>" +
@@ -244,7 +246,7 @@
       '<div class="mm-top">' + brand + '<button type="button" class="mm-close" data-close-menu>Close</button></div>' +
       '<nav aria-label="Mobile">' +
         nav("index.html", "Home", "home") + nav("parsha-sheets.html", "Halacha Sheets", "parsha-sheets") +
-        nav("pages/about.html", "About", "about") + nav("haskamos.html", "Haskamos", "haskamos") +
+        nav("haskamos.html", "Haskamos", "haskamos") + nav("pages/about.html", "About", "about") +
         nav("pages/ask.html", "Ask a Question", "ask") + nav("pages/subscribe.html", "Subscribe", "subscribe") +
         nav("pages/donate.html", "Donate", "donate") + nav("pages/sponsor.html", "Sponsor the next HYEW", "sponsor") +
       "</nav>" +
