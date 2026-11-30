@@ -76,12 +76,13 @@ header.site {
   border-bottom: 3px double var(--ink);
   padding: 22px 48px;
 }
-/* Desktop: wordmark left, primary links beside it, Ask + Donate on the right.
-   A centered wordmark would collide with four left links at 900–1100px. */
+/* Desktop: centered wordmark, primary links on the left, Ask + Donate on the right. */
 body[data-search="below"] header.site {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  grid-template-areas: "navl brand navr";
   align-items: center;
-  gap: 36px;
+  column-gap: 24px;
   padding: 28px 64px;
 }
 body[data-search="below"] header.site .nav-l {
@@ -89,26 +90,35 @@ body[data-search="below"] header.site .nav-l {
   gap: 28px;
   flex-wrap: nowrap;
   white-space: nowrap;
+  grid-area: navl;
+  justify-self: start;
+  min-width: 0;
 }
 body[data-search="below"] header.site .nav-r {
   display: flex;
   gap: 28px;
-  margin-left: auto;
-  flex-shrink: 0;
   flex-wrap: nowrap;
   white-space: nowrap;
   justify-content: flex-end;
+  justify-self: end;
+  grid-area: navr;
+  min-width: 0;
+}
+body[data-search="below"] header.site .brand {
+  grid-area: brand;
+  justify-self: center;
+  text-align: center;
 }
 body[data-search="below"] .search-in-header { display: none; }
 
 body[data-search="header"] header.site {
   display: grid;
-  grid-template-columns: auto 1fr auto;
+  grid-template-columns: 1fr auto 1fr;
   grid-template-areas:
-    "brand navl navr"
+    "navl brand navr"
     "search search search";
   align-items: center;
-  column-gap: 36px;
+  column-gap: 24px;
   row-gap: 16px;
   padding: 22px 64px 20px;
 }
@@ -118,21 +128,25 @@ body[data-search="header"] header.site .nav-l {
   grid-area: navl;
   flex-wrap: nowrap;
   white-space: nowrap;
+  justify-self: start;
+  min-width: 0;
 }
 body[data-search="header"] header.site .nav-r {
   display: flex;
   gap: 28px;
   justify-content: flex-end;
+  justify-self: end;
   grid-area: navr;
   flex-wrap: nowrap;
   white-space: nowrap;
+  min-width: 0;
 }
-body[data-search="header"] .brand { grid-area: brand; text-align: center; justify-self: start; }
+body[data-search="header"] .brand { grid-area: brand; text-align: center; justify-self: center; }
 body[data-search="header"] .search-in-header { grid-area: search; display: block; }
 body[data-search="header"] .search-in-header .search-field input { font-size: 22px; }
 body[data-search="header"] .search-band { display: none; }
 
-.brand { display: inline-block; text-align: center; color: inherit; flex-shrink: 0; }
+.brand { display: inline-block; text-align: center; color: inherit; }
 .brand b {
   display: block;
   font: 900 28px/1.05 "Frank Ruhl Libre", serif;
@@ -894,12 +908,12 @@ footer.site a:hover, footer.site a:focus-visible { color: var(--red); }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1100px) {
-  body[data-search="below"] header.site { padding: 22px 32px; gap: 24px; }
+  body[data-search="below"] header.site { padding: 22px 32px; column-gap: 16px; }
+  body[data-search="header"] header.site { padding: 18px 32px 16px; column-gap: 16px; }
   body[data-search="below"] header.site .nav-l,
-  body[data-search="below"] header.site .nav-r { gap: 18px; }
-  body[data-search="header"] header.site { padding: 18px 32px 16px; column-gap: 24px; }
+  body[data-search="below"] header.site .nav-r,
   body[data-search="header"] header.site .nav-l,
-  body[data-search="header"] header.site .nav-r { gap: 18px; }
+  body[data-search="header"] header.site .nav-r { gap: 16px; }
   footer.site { padding: 24px 32px 40px; }
   body[data-paper="rail"] .layout-main {
     grid-template-columns: 1fr minmax(280px, 340px);
@@ -912,13 +926,24 @@ footer.site a:hover, footer.site a:focus-visible { color: var(--red); }
   .hask { gap: 24px; }
 }
 
+@media (max-width: 960px) {
+  /* Keep the wordmark centered: slightly smaller nav type so four left
+     links still fit beside it down to the 900px hamburger breakpoint. */
+  header.site .nav-l,
+  header.site .nav-r {
+    font-size: 10px;
+    letter-spacing: .16em;
+  }
+}
 @media (max-width: 900px) {
   .menu-btn { display: inline-flex; }
   body[data-search="below"] header.site,
   body[data-search="header"] header.site {
     display: grid;
     grid-template-columns: minmax(4.75rem, 1fr) minmax(0, auto) minmax(4.75rem, 1fr);
-    gap: 8px;
+    grid-template-areas: "menu brand .";
+    column-gap: 8px;
+    row-gap: 8px;
     padding: 14px 16px;
     align-items: center;
     position: sticky;
@@ -930,6 +955,10 @@ footer.site a:hover, footer.site a:focus-visible { color: var(--red); }
   body[data-search="below"] header.site .nav-r,
   body[data-search="header"] header.site .nav-l,
   body[data-search="header"] header.site .nav-r { display: none; }
+  body[data-search="below"] header.site .menu-btn,
+  body[data-search="header"] header.site .menu-btn { grid-area: menu; }
+  body[data-search="below"] header.site .brand,
+  body[data-search="header"] header.site .brand { grid-area: brand; justify-self: center; }
   /* In header-search mode, search moves to a full-width second row.
      The first row keeps equal side columns so the name stays centered. */
   body[data-search="header"] header.site {
@@ -938,8 +967,6 @@ footer.site a:hover, footer.site a:focus-visible { color: var(--red); }
       "menu brand ."
       "search search search";
   }
-  body[data-search="header"] .menu-btn { grid-area: menu; }
-  body[data-search="header"] .brand { grid-area: brand; }
   body[data-search="header"] .search-in-header { grid-area: search; display: block; }
   .brand { min-width: 0; text-align: center; justify-self: center; }
   .brand b {
