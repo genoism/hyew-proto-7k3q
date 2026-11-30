@@ -9,7 +9,7 @@ Recommended hosting: WordPress.com (Personal plan or higher). Per WordPress.com'
 Two custom post types, registered in `functions.php`:
 
 - `qa` — one post per question. Post title = the question. Post content = the answer. Public, has an archive, `show_in_rest` true, `exclude_from_search` false. Rewrite slug `qa`, so permalinks are `/qa/can-you-set-a-timer-on-shabbos/` (generated from the question’s words).
-- `parsha_sheet` — one post per weekly HYEW paper. Title = the paper’s question-title. Content = the body of the paper. Post meta (registered with `register_post_meta`): `issue_number`, `hebrew_year`, `week_of`, `sponsor_line`. `parsha` is optional and is **not** set on papers imported from the Kollel PDFs (those PDFs do not name a parsha); association is through `topic` tags. Public, has an archive, searchable. Permalinks such as `/papers/why-we-wait-six-hours/`.
+- `parsha_sheet` — one post per weekly HYEW paper. Title = the paper’s question-title. Content = the body of the paper. Post meta (registered with `register_post_meta`): `issue_number`, `hebrew_year`, `week_of`. `parsha` is optional and is **not** set on papers imported from the Kollel PDFs (those PDFs do not name a parsha); association is through `topic` tags. Public, has an archive, searchable. Permalinks such as `/papers/why-we-wait-six-hours/`.
 
 One shared taxonomy, `topic`, attached to both post types, `hierarchical => true`:
 
@@ -68,7 +68,7 @@ Store the full paper body as post content so homepage excerpts, the single-paper
 - `single-parsha_sheet.php` — see “Parsha sheets: taxonomy, archive, single, sharing” below.
 - `search.php` — grouped results, as above.
 - `archive-qa.php` / `archive-parsha_sheet.php` if useful.
-- Static pages for About, Haskamos, Ask a Question, Donate, Subscribe, Sponsor — ordinary WordPress Pages with page templates as needed. The ask form can start as a simple `mailto:` or a theme `admin-post.php` handler; a full ticketing flow is later work.
+- Static pages for About, Haskamos, Ask a Question, Donate, Subscribe — ordinary WordPress Pages with page templates as needed. The ask form can start as a simple `mailto:` or a theme `admin-post.php` handler; a full ticketing flow is later work.
 - `header.php` / `footer.php` — full “Have You Ever Wondered” wordmark, search form (`get_search_form`), nav, mobile menu.
 
 

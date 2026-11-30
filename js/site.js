@@ -248,7 +248,7 @@
         nav("index.html", "Home", "home") + nav("parsha-sheets.html", "Halacha Sheets", "parsha-sheets") +
         nav("haskamos.html", "Haskamos", "haskamos") + nav("pages/about.html", "About", "about") +
         nav("pages/ask.html", "Ask a Question", "ask") + nav("pages/subscribe.html", "Subscribe", "subscribe") +
-        nav("pages/donate.html", "Donate", "donate") + nav("pages/sponsor.html", "Sponsor the next HYEW", "sponsor") +
+        nav("pages/donate.html", "Donate", "donate") +
       "</nav>" +
     "</div>";
 
@@ -256,7 +256,7 @@
     '<footer class="site sc">' +
       '<div><span class="foot-brand">Have You Ever Wondered</span><span class="foot-sub">A weekly halacha paper.</span></div>' +
       "<div>" + nav("index.html", "Home") + nav("pages/about.html", "About") + nav("haskamos.html", "Haskamos") + nav("parsha-sheets.html", "Halacha Sheets") + "</div>" +
-      "<div>" + nav("pages/ask.html", "Ask a Question") + nav("pages/subscribe.html", "Subscribe") + nav("pages/donate.html", "Donate") + nav("pages/sponsor.html", "Sponsor the next HYEW") + "</div>" +
+      "<div>" + nav("pages/ask.html", "Ask a Question") + nav("pages/subscribe.html", "Subscribe") + nav("pages/donate.html", "Donate") + "</div>" +
       '<div class="foot-ded"><p><span class="l">In the Zechus of a Refuah Shleima of my Rabbeim,</span><span class="l">Rav Shmuel Kamenetzky <i>shlita</i>,</span><span class="l" lang="he" dir="rtl">הגאון הרב שמואל בן איטא עטיל</span><span class="l">and Rav Moshe Heinemann <i>shlita</i>,</span><span class="l" lang="he" dir="rtl">הגאון הרב משה בן פיגלא</span></p><p class="copy">© 2026 · HYEWhalacha.com</p></div>' +
     "</footer>";
 

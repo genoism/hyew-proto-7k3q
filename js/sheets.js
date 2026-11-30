@@ -107,7 +107,7 @@
       '<div class="single">' +
         '<article class="paper full" aria-labelledby="sheet-title">' + H.mastHtml(s, "h1") +
           '<div class="byline sc">' + byline + "</div>" +
-          (s.sponsored ? '<div class="spline">' + esc(s.sponsored) + ' · <a class="u" href="pages/sponsor.html">Sponsor the next one</a></div>' : "") +
+          (s.sponsored ? '<div class="spline">' + esc(s.sponsored) + "</div>" : "") +
           '<div class="cols gl-scope">' + H.sheetBody(s) + "</div>" +
           (s.body ? "" : '<p class="disclaimer">Sample sheet (placeholder). The full paper will appear here once the Word document is converted.</p>') +
         "</article>" +
