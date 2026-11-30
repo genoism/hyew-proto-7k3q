@@ -143,7 +143,7 @@
         var p = H.sheetParsha(it);
         var parts = [it.title, it.excerpt || "", H.sheetText(it), it.year, "No. " + it.number];
         if (p) parts.push(p.en, p.he);
-        return hit(parts.concat((it.topics || []).map(H.topicName)));
+        return hit(parts);
       })
     };
   };

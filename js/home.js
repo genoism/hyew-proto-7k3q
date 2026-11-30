@@ -77,7 +77,7 @@
       html += '<ul class="result-list">';
       results.sheets.forEach(function (it) {
         html += '<li><a href="' + H.sheetUrl(it) + '"><span class="t">' + H.highlight(it.title, q) +
-          '</span><span class="meta">' + esc(H.sheetMeta(it)) + " · " + esc(H.topicLabelList(it.topics)) + "</span>" + snip(H.sheetText(it), it.title, q) + "</a></li>";
+          '</span><span class="meta">' + esc(H.sheetMeta(it)) + "</span>" + snip(H.sheetText(it), it.title, q) + "</a></li>";
       });
       html += "</ul>";
     }
@@ -126,7 +126,7 @@
     var all = H.sortedSheets();
     var f = all.filter(function (s) { return s.featured; })[0] || all[0];
     var p = H.sheetParsha(f);
-    var by = [H.topicLabelList(f.topics), p ? p.en : "", H.fmtSheetDate(f)].filter(Boolean).join(" · ");
+    var by = [p ? p.en : "", H.fmtSheetDate(f)].filter(Boolean).join(" · ");
     document.getElementById("featured-paper").innerHTML =
       H.mastHtml(f, "h2") +
       '<div class="byline sc">' + esc(by) + "</div>" +

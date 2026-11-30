@@ -14,7 +14,6 @@
     opts = opts || {};
     var lead = H.sheetLead(s);
     var meta = esc(H.sheetMeta(s));
-    if (!opts.hideTopics) meta += " · " + esc(H.topicLabelList(s.topics));
     return '<li><a href="' + H.sheetUrl(s) + '">' +
       '<span class="t">' + esc(s.title) + "</span>" +
       (lead ? '<span class="ex">' + esc(lead) + "</span>" : "") +
@@ -77,12 +76,8 @@
       moreHeading = "More on " + ps.en;
       moreEmpty = "This is the only sheet on " + ps.en + ' so far. <a class="u" href="parsha-sheets.html">Browse all halacha sheets</a>.';
     } else {
-      var tops = s.topics || [];
-      more = H.sortedSheets().filter(function (x) {
-        if (x === s) return false;
-        return (x.topics || []).some(function (tid) { return tops.indexOf(tid) !== -1; });
-      }).slice(0, 5);
-      moreHeading = tops.length ? "More on " + H.topicName(tops[0]) : "More sheets";
+      more = H.sortedSheets().filter(function (x) { return x !== s; }).slice(0, 5);
+      moreHeading = "More sheets";
       moreEmpty = 'More papers will appear here as they are imported. <a class="u" href="parsha-sheets.html">Halacha Sheets</a>.';
     }
     var url = location.origin + location.pathname + "?id=" + encodeURIComponent(s.id);
@@ -114,8 +109,6 @@
         '<aside class="single-side" aria-label="About this sheet">' +
           '<div class="meta-block">' + parshaBlock +
             '<h2 class="sc">Date</h2><p>' + dateLine + "</p>" +
-            '<h2 class="sc">Topics</h2><div class="topic-chips">' + H.chips(s.topics, false) + "</div>" +
-            (s.source ? '<h2 class="sc">Original</h2><p><a class="u" href="' + esc(s.source) + '" target="_blank" rel="noopener">PDF on the Kollel website</a></p>' : "") +
             "</div>" +
           H.shareBoxHtml("Share this sheet", shareText, url) +
         "</aside>" +

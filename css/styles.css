@@ -1136,13 +1136,13 @@ body[data-paper="rail"] .cols { font-size: 16.5px; line-height: 1.6; }
 .pn a:hover { text-decoration: underline; text-underline-offset: 4px; }
 
 /* ---------- Single sheet ---------- */
-.single { display: grid; grid-template-columns: minmax(0, 780px) 260px; gap: 56px; justify-content: center; margin-top: 28px; align-items: start; }
+.single { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 56px; justify-content: stretch; margin-top: 28px; align-items: start; width: 100%; }
 .paper.full { padding: 52px 64px 48px; overflow: visible; }
 .paper.full .mast .t { font-size: 46px; }
 .paper.full .sheet-title { font-size: 38px; margin: 30px 0 8px; }
 .paper.full .cols {
   columns: 1; column-rule: none; text-align: left; hyphens: manual;
-  font-size: 19px; line-height: 1.66; max-width: 68ch; margin: 0 auto;
+  font-size: 19px; line-height: 1.66; max-width: none; margin: 0;
 }
 .paper.full .cols p { margin: 0 0 .85em; }
 .paper.full .cols h3 { font-size: 14px; margin: 26px 0 8px; }
@@ -1152,7 +1152,7 @@ body[data-paper="rail"] .cols { font-size: 16.5px; line-height: 1.6; }
 .paper.full .bl li { font-size: 18.5px; line-height: 1.5; margin-bottom: 4px; }
 .paper.full .fn { columns: 1; font-size: 15px; line-height: 1.5; margin-top: 26px; padding-top: 12px; }
 .paper.full .fn p { margin-bottom: 4px; }
-.paper.full .disclaimer { max-width: 68ch; margin: 22px auto 0; color: var(--mut); font: italic 16px/1.4 "Cormorant Garamond", serif; border-top: 1px solid var(--rule); padding-top: 10px; }
+.paper.full .disclaimer { max-width: none; margin: 22px 0 0; color: var(--mut); font: italic 16px/1.4 "Cormorant Garamond", serif; border-top: 1px solid var(--rule); padding-top: 10px; }
 .single-side { position: sticky; top: 24px; }
 .single-side h2 { margin: 0 0 6px; color: var(--red); }
 .single-side p { margin: 0 0 20px; font: 500 19px/1.35 "Cormorant Garamond", serif; }
@@ -1174,12 +1174,12 @@ body[data-paper="rail"] .cols { font-size: 16.5px; line-height: 1.6; }
 .share-btn.ok { background: var(--red); border-color: var(--red); color: var(--sheet); }
 .share-btn[hidden] { display: none; }
 .share-status { min-height: 1.2em; margin: 2px 0 0; color: var(--mut); font: italic 15px "Cormorant Garamond", serif; }
-.sheet-pn { align-items: stretch; max-width: 1096px; margin-left: auto; margin-right: auto; }
+.sheet-pn { align-items: stretch; width: 100%; margin-left: 0; margin-right: 0; }
 .sheet-pn a { display: flex; flex-direction: column; gap: 6px; max-width: 46%; }
 .sheet-pn a.nx { text-align: right; margin-left: auto; }
 .sheet-pn .t { font: 500 21px/1.25 "Cormorant Garamond", serif; color: var(--ink); }
 .sheet-pn a:hover .t { color: var(--red); }
-.more-on { max-width: 1096px; margin: 56px auto 0; }
+.more-on { width: 100%; margin: 56px 0 0; }
 
 /* ---------- Haskamos ---------- */
 .dedication { max-width: 940px; margin: 64px auto 24px; text-align: center; }
