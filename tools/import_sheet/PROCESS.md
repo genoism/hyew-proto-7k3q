@@ -4,7 +4,7 @@ Two-pass process. Pass 1 transcribes a Cincinnati Community Kollel PDF into a `H
 
 Source PDFs and page images live in `/workspace/hyew-proto/import-sources/<issue>/`. That folder is **not deployed**.
 
-The live “Halacha Sheets” archive page currently stays a link to the Kollel originals (`https://www.cincykollel.org/halacha-paper/`). Imported papers are added to `js/data.js` and are reachable from the sheet URL and from search. They are not topic-tagged and do not appear on topic pages.
+The live “Halacha Sheets” archive (`parsha-sheets.html`) lists every entry in `HYEW.sheets`, newest first (real imports and remaining placeholders). New imports appear automatically once they are in `js/data.js`. A small link to the Kollel originals (`https://www.cincykollel.org/halacha-paper/`) stays at the bottom of the archive. Papers are also reachable from the sheet URL and from search. They are not topic-tagged and do not appear on topic pages.
 
 ## Prerequisites
 

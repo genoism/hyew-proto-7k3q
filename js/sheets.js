@@ -20,15 +20,21 @@
       '<span class="meta sc">' + meta + "</span></a></li>";
   }
 
-  /* ---------- archive: previous issues live on the Kollel site ---------- */
+  /* ---------- archive: all sheets, newest first (from HYEW.sheets) ---------- */
   if (page === "parsha-sheets") {
-    var html = '<header class="page-head"><h1>Halacha Sheets</h1>' +
-      '<p class="lede">Previous issues of Have You Ever Wondered are collected on the Cincinnati Community Kollel website.</p></header>' +
-      '<div class="kollel-archive">' +
-        '<p><a class="btn sc" href="https://www.cincykollel.org/halacha-paper/" target="_blank" rel="noopener">View the halacha sheets on the Kollel website</a></p>' +
-        '<p class="note"><a class="u" href="https://www.cincykollel.org/halacha-paper/" target="_blank" rel="noopener">cincykollel.org/halacha-paper</a></p>' +
-      "</div>";
-    main.innerHTML = html;
+    var rows = H.sortedSheets().map(function (s) {
+      var lead = H.sheetLead(s, 100);
+      return '<li><a href="' + H.sheetUrl(s) + '">' +
+        '<span class="meta-col"><span class="num">No. ' + s.number + '</span><span class="when">' + esc(H.fmtSheetDate(s)) + "</span></span>" +
+        '<span class="body-col"><span class="t">' + esc(s.title) + "</span>" +
+        (lead ? '<span class="ex">' + esc(lead) + "</span>" : "") +
+        "</span></a></li>";
+    }).join("");
+    main.innerHTML =
+      '<header class="page-head"><h1>Halacha Sheets</h1>' +
+      '<p class="lede">All issues, newest first.</p></header>' +
+      '<ul class="sheet-archive">' + rows + "</ul>" +
+      '<p class="kollel-foot">Previous issues are also collected on the <a class="u" href="https://www.cincykollel.org/halacha-paper/" target="_blank" rel="noopener">Cincinnati Community Kollel website</a>.</p>';
   }
 
   /* ---------- one parsha ---------- */
