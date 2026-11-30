@@ -31,8 +31,7 @@
         "</span></a></li>";
     }).join("");
     main.innerHTML =
-      '<header class="page-head"><h1>Halacha Sheets</h1>' +
-      '<p class="lede">All issues, newest first.</p></header>' +
+      '<header class="page-head"><h1>Halacha Sheets</h1></header>' +
       '<ul class="sheet-archive">' + rows + "</ul>" +
       '<p class="kollel-foot">Previous issues are also collected on the <a class="u" href="https://www.cincykollel.org/halacha-paper/" target="_blank" rel="noopener">Cincinnati Community Kollel website</a>.</p>';
   }

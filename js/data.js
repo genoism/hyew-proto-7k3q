@@ -460,16 +460,80 @@ var SHEET_139_BODY = [
   '<p>Baruch Hashem, the Gemara’s entire discussion (ibid.) regarding who takes precedence, the grandfather, father, or son, when there isn’t enough money to redeem all three, was fortunately not relevant in this case. There was plenty to go around, and all three were able to be redeemed!</p>'
 ].join("");
 
+var SHEET_140_BODY = [
+  '<p class="q">Q: In a situation where <span lang="he" dir="rtl">איסור</span> fell into a pot and there is <span lang="he" dir="rtl">ביטול בשישים</span>, is there any benefit or <span lang="he" dir="rtl">ענין</span> not to rely on the bitul and be <span lang="he" dir="rtl">מחמיר</span> to discard the soup?</p>',
+  '<p>A: The Rama (<i>YD</i> 116) writes:</p>',
+  '<p class="he-quote" lang="he" dir="rtl">בהמה שהורה בה חכם מסברא, ולא נמצא הדין בפירוש שהיא מותרת, בעל נפש<br>לא יאכל ממנה.</p>',
+  '<p>“If a halachic authority ruled that an animal is permitted based on his own reasoning (<span lang="he" dir="rtl">סברא</span>), and the ruling is not explicitly found in the sources, a <span lang="he" dir="rtl">בעל נפש</span> (a particularly conscientious individual) should refrain from eating it.”</p>',
+  '<p>The <i>Pischei Teshuvah</i> (116:10) brings from the <i>Issur V’heter</i> (end of <span lang="he" dir="rtl">כלל נ״ז</span>) who writes:</p>',
+  '<p class="he-quote" lang="he" dir="rtl">וכן אם נפל איסור בכלי שני או בכלי ראשון ויש שישים, ומכל כה״ג, ולהרחיק<br>עצמו מכל דבר כיעור מצוה היא עכ״ל..…היינו, שאין החיוב על בעל נפש<br>להחמיר, אבל מכל מקום אם רוצה להחמיר גם בזה, מצוה היא</p>',
+  '<p>“Similarly, if a prohibited substance fell into a <span lang="he" dir="rtl">כלי ראשון</span> or <span lang="he" dir="rtl">כלי שני</span>, <b>and there was sixty times</b> the amount of permitted substance to nullify it, nevertheless, keeping oneself distant from anything questionable is a <i>mitzvah</i>.”</p>',
+  '<p>He then qualifies, “This means that there is no actual obligation for a <span lang="he" dir="rtl">בעל נפש</span> to be stringent. However, if one has the opportunity to be stringent, even in this situation, it is a <i>mitzvah</i> to do so.”</p>',
+  '<p>The <span lang="he" dir="rtl">תורת האשם</span> (ibid.) strongly disagrees and writes:</p>',
+  '<p class="he-quote" lang="he" dir="rtl">דמי שרוצה להחמיר לנהוג איסור בדבר שלא מצינו שהחמירו אמוראי, כגון מה<br>שנתבטל בס׳ או בכל״ש, הוי כמו מינות, ויצא שכרו בהפסדו. ודלא כמ״ש<br>באו״ה</p>',
+  '<p>“Someone who wishes to adopt stringencies and treat as forbidden something regarding which we do not find that the Amoraim were stringent, for example, something that was nullified in sixty….is <b>acting in a manner akin to heresy</b>, and his loss outweighs his gain.”</p>',
+  '<p>In short, the same <span lang="he" dir="rtl">תורה</span> that teaches us to eat only <span lang="he" dir="rtl">כשר</span> foods, tells us that when it is nullified by 60x, it is permitted!</p>',
+  '<p>In practice, the Poskim, including Rav Moshe Feinstein, <span lang="he" dir="rtl">זצ״ל</span> (<i>Igros Moshe</i>, Y.D. 4:14) and Rav Moshe Sternbuch, <span lang="he" dir="rtl">שליט״א</span> (<i>Teshuvos V’hanhagos</i> 2:375), distinguish between <span lang="he" dir="rtl">מין במינו</span> <span lang="he" dir="rtl">יבש ביבש</span>, which is <span lang="he" dir="rtl">בטל ברוב</span>, and <span lang="he" dir="rtl">מין בשאינו מינו</span>, which is <span lang="he" dir="rtl">נתבטל בשישים</span>.</p>',
+  '<p>The distinction is that in a case of <span lang="he" dir="rtl">ביטול ברוב</span> (follow the majority), although the mixture is permitted, the actual <span lang="he" dir="rtl">איסור</span> still remains <span lang="he" dir="rtl">בעין</span> / in existence.</p>',
+  '<p>Therefore, one might argue that there is room for a <span lang="he" dir="rtl">בעל נפש</span> to be <span lang="he" dir="rtl">מחמיר</span>.</p>',
+  '<p>However, when it comes to <span lang="he" dir="rtl">מין בשאינו מינו</span> that was <span lang="he" dir="rtl">בטל בשישים</span> (the infused forbidden flavor was nullified by 60x), the <span lang="he" dir="rtl">איסור</span> is considered completely <span lang="he" dir="rtl">בטל</span>, and its taste is no longer discernible. In such a case, there is no justification for adopting additional stringencies.</p>',
+  '<p>The Bnei Yissaschar (<span lang="he" dir="rtl">חודש אדר מאמר ב׳ דרוש ז׳</span>) takes a completely different (Chasidishe) approach:</p>',
+  '<p class="he-quote" lang="he" dir="rtl">אבל תדע שהוא ממחשבות צור תם הוא ית״ש יודע אשר הניצוץ הטמון באותה<br>חתיכה האסורה ביחוד יכול להתברר על ידינו. הנה ית״ש מזמין שתיפול החתיכה<br>האסורה כזאת לתוך ההיתר ותתבטל ואכול ואכלו אותן ע״פ התורה תורה<br>ותתברר הניצוץ הזה …… וא״כ מצוה היא בדוקא שיאכל ישראל החתיכה ההוא<br>ולא יחמיר..… כי אדרבא מצוה הוא, יאכלו ענוים וישבעו, כי הוא נסיבה מאת<br>השי״ת שישוב האיסור להיתר ויתברר ע״י אכילת ישראל!</p>',
+  '<p>“Who knows that the <span lang="he" dir="rtl">ניצוץ</span> (i.e., Divine spark of holiness embedded inside the physical world) concealed within that prohibited piece can be elevated and refined through us? Hashem therefore orchestrates that such a prohibited piece should fall into permitted food and become nullified. The food is then eaten in accordance with the Torah, and through this eating, that <span lang="he" dir="rtl">ניצוץ</span> is refined and elevated.</p>',
+  '<p>“Accordingly, it is specifically a <i>mitzvah</i> for a Jew to eat that permitted food and not to adopt additional stringencies. On the contrary, it is a <i>mitzvah</i> to eat and be satisfied, <span lang="he" dir="rtl">כי הוא נסיבה מאת השי״ת</span>, for this is an opportunity arranged by Hashem for the <span lang="he" dir="rtl">איסור</span> to become <span lang="he" dir="rtl">היתר</span> and for its <span lang="he" dir="rtl">ניצוץ</span> to be elevated through the eating of a Jew!”</p>',
+  '<p>According to the Bnei Yissaschar, eating something that has become permitted through <span lang="he" dir="rtl">ביטול</span> is not merely a license granted by <span lang="he" dir="rtl">הלכה</span>. It is an opportunity to fulfill a spiritual purpose. Hashem arranged for the <span lang="he" dir="rtl">איסור</span> to become <span lang="he" dir="rtl">בטל בתוך ההיתר</span> precisely so that the <span lang="he" dir="rtl">ניצוץ</span> contained within it can be elevated through a Jew’s permitted eating.</p>',
+  '<p>Thus, adopting an unnecessary stringency may mean missing the very purpose for which Hashem arranged this <span lang="he" dir="rtl">ביטול</span>!</p>',
+  '<p class="q">Q: Is a Chanukah mesiba / party considered a <span lang="he" dir="rtl">סעודת מצוה</span> or not?</p>',
+  '<p>A: The <i>Shulchan Aruch</i> (<i>OC</i> 670:2) writes:</p>',
+  '<p class="he-quote" lang="he" dir="rtl">ריבוי הסעודות שמרבים בהם הם סעודות הרשות, שלא קבעום למשתה</p>',
+  '<p>The meals eaten on Chanukah are considered optional or discretionary meals, since Chanukah was not established as a time of obligatory feasting and rejoicing.</p>',
+  '<p>The Rama (ibid.) adds:</p>',
+  '<p class="he-quote" lang="he" dir="rtl">ויש אומרים שיש קצת מצוה בריבוי הסעודות, משום דבאותן הימים היה חנוכת<br>המזבח. ונוהגין לומר זמירות ושבחות בסעודות שמרבים בהם, ואז הוי סעודת<br>מצוה.</p>',
+  '<p>There is somewhat of a <i>mitzvah</i> to increase one’s meals on Chanukah on account of the <span lang="he" dir="rtl">חנוכת המזבח</span> — both the dedication of the <i>Mizbeach</i> in the <i>Mishkan</i>, whose construction was completed in the <i>Midbar</i> during these days, and the rededication of the <i>Mizbeach</i> in the <i>Beis HaMikdash</i> by the <i>Chashmonaim</i> after reclaiming and purifying it from the Greeks.</p>',
+  '<p>The <i>minhag</i> is to say <i>zemiros</i> and <i>tishbachos</i> (songs of praise and gratitude) at these meals, in which case they become <i>Seudos Mitzvah</i>.</p>',
+  '<p>In fact, later on the <i>Shulchan Aruch</i> (<i>OC</i> 697:2) rules that someone who experiences a life-saving miracle and makes a feast each year on the anniversary of that event, is also called a <span lang="he" dir="rtl">סעודת מצוה</span> since it is <span lang="he" dir="rtl">לזכר נפלאות השם</span>, to praise and publicize the miracle that Hashem performed for him.</p>',
+  '<p>It has become accepted and the norm for <span lang="he" dir="rtl">ישיבות</span> and <span lang="he" dir="rtl">משפחות</span> to come together and have <span lang="he" dir="rtl">מסיבות</span> over <span lang="he" dir="rtl">חנוכה</span>.</p>',
+  '<p>Rabbi Shmuel Kamenetzky, shlit”a (<i>Kovetz Halachos</i>, Chanukah pg 248) points out that:</p>',
+  '<p class="he-quote" lang="he" dir="rtl">דמה שאנו מזמרין זמירות בעלמא בסעודות בחנוכה אינו פשוט כ״כ שמחשיבו<br>כסעודות מצוה, שלכן יש להזהר לומר דברי תורה, שבזה ברור שיש לו שם<br>סעודת מצוה, עכ״ד.</p>',
+  '<p>It is not so clear that merely singing <i>zemiros</i> at Chanukah meals is sufficient to classify them as <i>Seudos Mitzvah</i>. Therefore, one should be careful to say <i>divrei Torah</i>, through which the meal clearly attains the status of a <i>Seudas Mitzvah</i>.</p>',
+  '<p>Aside from elevating the “party” to a <span lang="he" dir="rtl">סעודת מצוה</span>, it is always worthwhile to tap into and connect with the Yom Tov. Whether you are sitting with children, talmidim, or friends, it is a great opportunity to share something inspirational about these special and auspicious days.</p>',
+  '<p>As the saying goes, “Don’t just go through it but grow through it.”</p>',
+  '<p>Rav Yitzchak Hutner, zt״l, used to express his displeasure when he heard talmidim ask one another after Yom Tov, “<span lang="he" dir="rtl">איך עבר החג</span>?” – “How did the Yom Tov pass?” The implication of the question is that Yom Tov is something that has passed and is now behind us. But a Yom Tov is not meant to simply pass; it is meant to leave a lasting impression on us.</p>',
+  '<p>The question we should be asking is: What did you gain from the Yom Tov? How have you grown? How has it changed you? What are you taking with you?</p>',
+  '<p>When Rav Noam Kohnensberg (<i>Ra”m</i> at Yeshivas Sha’alvim) came to town some years ago, he shared the following story.</p>',
+  '<p>Many years ago, there was a railroad bridge that crossed a river in New York. In order to allow large ships to pass through, the bridge was designed as a drawbridge, which could be raised and lowered. A <i>shomer</i>, a guard, was stationed near the bridge. Whenever the bridge was raised, his responsibility was to wave a torch, warning oncoming trains from a distance that they needed to stop. One night, a train was traveling at full speed toward the bridge. The bridge was open, and the train plunged into the water. It was a horrible tragedy, and many lives were lost.</p>',
+  '<p>Naturally, the first person suspected of negligence was the guard. Had he fallen asleep on the job? Had he failed to warn the approaching train? After weeks of court proceedings, the prosecutor finally turned to the guard and asked him point-blank:</p>',
+  '<p>“On that fateful night, were you standing there waving the torch or were you not?”</p>',
+  '<p>The guard began to stammer and hesitate.</p>',
+  '<p>“Yes…um….um… yes… I was.”</p>',
+  '<p>Everyone in the courtroom sensed his hesitation. Ultimately, he was found guilty and sentenced to many years in prison.</p>',
+  '<p>Afterward, his lawyer approached him in frustration.</p>',
+  '<p>“What happened? How many times did we discuss this? Why couldn’t you answer with confidence? Tell me, did you or did you not wave the torch that night?”</p>',
+  '<p>“I did,” the guard replied. “I waved the torch. But it wasn’t lit!”</p>',
+  '<p>We all understand how utterly meaningless it was to wave a torch that gave off no light. He went through the motions, but he missed the entire purpose of what he was doing.</p>',
+  '<p>Chazal instituted the <i>mitzvah</i> of lighting the Chanukah menorah. They gave us very specific instructions: how to light, when to light, where to light, and how many candles to light. But ultimately, the lighting is meant to inspire us. It is meant to cause us to reflect upon who the <i>Yevanim</i> were, what they stood for, and how they attempted to Hellenize and secularize <i>Klal Yisrael</i>.</p>',
+  '<p>And then we need to turn those questions upon ourselves. Where do we stand today? To what extent have foreign values infiltrated our lives? How can we strengthen our <span lang="he" dir="rtl">רוחניות</span> and deepen our connection to Hashem?</p>',
+  '<p>A person can fulfill all the technical requirements of lighting the menorah and yet miss its deeper purpose.</p>',
+  '<p>I once heard from Rav Osher Druk, shlit”a, that just as there is a concept of an <span lang="he" dir="rtl">אתרוג היבש</span>, a dried-out esrog, there can be, figuratively speaking, a <span lang="he" dir="rtl">מנורה יבשה</span>, a dried-out menorah. The <span lang="he" dir="rtl">נרות</span> were lit, the <span lang="he" dir="rtl">ברכות</span> were recited, and all the <span lang="he" dir="rtl">מנהגים</span> were observed. But there was no thought, no introspection, no contemplation. The person walks away exactly the same person he was before.</p>',
+  '<p>The goal and objective is not merely to light the menorah, but to allow the menorah to light something within us.</p>',
+].join("");
+
 /* Sheets: id, issue number, Hebrew year, date (ISO).
  * Only real imported papers belong here (no placeholders).
  * Imported papers use the Kollel listing date and have no parsha (PDFs do not name one)
  * and no topic tags. */
 HYEW.sheets = [
   {
+    id: "140", number: 140, year: "5787", date: "2026-11-26",
+    title: "…whether there is any benefit not to rely on the bitul and discard the soup?",
+    excerpt: "In a situation where issur fell into a pot and there is bitul b’shishim, is there any benefit or inyan not to rely on the bitul and be machmir to discard the soup?",
+    body: SHEET_140_BODY,
+    featured: true
+  },
+  {
     id: "139", number: 139, year: "5787", date: "2026-11-19",
     title: "…why a Pidyon Haben is held later in the day?",
     excerpt: "If the principle of zerizin makdimin dictates that a bris milah should be performed first thing in the morning, why is it customary to hold a Pidyon Haben later in the day?",
-    body: SHEET_139_BODY,
-    featured: true
+    body: SHEET_139_BODY
   }
 ];
