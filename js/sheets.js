@@ -67,24 +67,34 @@
   /* ---------- single sheet ---------- */
   if (page === "sheet") {
     var requested = params.get("id") || "";
-    if (H.sheetAliases[requested] && H.sheetAliases[requested] !== requested) {
-      location.replace("sheet.html?id=" + encodeURIComponent(H.sheetAliases[requested]));
+    var dest = H.sheetAliases[requested];
+    if (dest) {
+      if (dest === "archive") location.replace("parsha-sheets.html");
+      else if (dest !== requested) location.replace("sheet.html?id=" + encodeURIComponent(dest));
+      return;
+    }
+    if (requested && !H.sheetById(requested)) {
+      document.title = "Sheet not found — Have You Ever Wondered";
+      main.innerHTML = '<div class="soon"><h1>Sheet not found</h1><p>That paper isn’t on the site, or the link may be out of date.</p><a class="btn sc" href="parsha-sheets.html">All halacha sheets</a></div>';
       return;
     }
     var s = H.sheetById(requested) || H.sortedSheets()[0];
+    if (!s) {
+      document.title = "Halacha Sheets — Have You Ever Wondered";
+      main.innerHTML = '<div class="soon"><h1>No sheets yet</h1><p>Imported papers will appear here.</p><a class="btn sc" href="parsha-sheets.html">Halacha Sheets</a></div>';
+      return;
+    }
     var ps = H.sheetParsha(s);
     var bk = ps ? (H.books.filter(function (b) { return b.id === ps.book; })[0] || { en: "", id: "" }) : null;
     var all = H.sortedSheets(), i = all.indexOf(s);
     var newer = all[i - 1], older = all[i + 1];
-    var more, moreHeading, moreEmpty;
+    var more, moreHeading;
     if (ps) {
       more = sheetsFor(s.parsha).filter(function (x) { return x !== s; });
       moreHeading = "More on " + ps.en;
-      moreEmpty = "This is the only sheet on " + ps.en + ' so far. <a class="u" href="parsha-sheets.html">Browse all halacha sheets</a>.';
     } else {
       more = H.sortedSheets().filter(function (x) { return x !== s; }).slice(0, 5);
       moreHeading = "More sheets";
-      moreEmpty = 'More papers will appear here as they are imported. <a class="u" href="parsha-sheets.html">Halacha Sheets</a>.';
     }
     var url = location.origin + location.pathname + "?id=" + encodeURIComponent(s.id);
     var shareText = "Have You Ever Wondered " + s.title;
@@ -103,6 +113,17 @@
       ? '<h2 class="sc">Parsha</h2><p><a href="' + H.parshaUrl(ps.slug) + '">' + esc(ps.en) + ' <span lang="he" dir="rtl">' + esc(ps.he) + "</span></a></p>"
       : "";
 
+    var pn = (older || newer)
+      ? '<nav class="pn sheet-pn" aria-label="More sheets">' +
+          (older ? '<a href="' + H.sheetUrl(older) + '"><span class="sc">← Previous sheet</span><span class="t">' + esc(older.title) + "</span></a>" : "<span></span>") +
+          (newer ? '<a class="nx" href="' + H.sheetUrl(newer) + '"><span class="sc">Next sheet →</span><span class="t">' + esc(newer.title) + "</span></a>" : "<span></span>") +
+        "</nav>"
+      : "";
+    var moreBlock = more.length
+      ? '<section class="more-on"><h2 class="tg-h sc">' + esc(moreHeading) + "</h2>" +
+        '<ul class="sheet-list">' + more.map(sheetRow).join("") + "</ul></section>"
+      : "";
+
     main.innerHTML =
       crumbs +
       '<div class="single">' +
@@ -110,7 +131,6 @@
           '<div class="byline sc">' + byline + "</div>" +
           (s.sponsored ? '<div class="spline">' + esc(s.sponsored) + "</div>" : "") +
           '<div class="cols gl-scope">' + H.sheetBody(s) + "</div>" +
-          (s.body ? "" : '<p class="disclaimer">Sample sheet (placeholder). The full paper will appear here once the Word document is converted.</p>') +
         "</article>" +
         '<aside class="single-side" aria-label="About this sheet">' +
           '<div class="meta-block">' + parshaBlock +
@@ -119,14 +139,7 @@
           H.shareBoxHtml("Share this sheet", shareText, url) +
         "</aside>" +
       "</div>" +
-      '<nav class="pn sheet-pn" aria-label="More sheets">' +
-        (older ? '<a href="' + H.sheetUrl(older) + '"><span class="sc">← Previous sheet</span><span class="t">' + esc(older.title) + "</span></a>" : "<span></span>") +
-        (newer ? '<a class="nx" href="' + H.sheetUrl(newer) + '"><span class="sc">Next sheet →</span><span class="t">' + esc(newer.title) + "</span></a>" : "<span></span>") +
-      "</nav>" +
-      '<section class="more-on"><h2 class="tg-h sc">' + esc(moreHeading) + "</h2>" +
-        (more.length ? '<ul class="sheet-list">' + more.map(sheetRow).join("") + "</ul>"
-          : '<p class="empty">' + moreEmpty + "</p>") +
-      "</section>";
+      pn + moreBlock;
 
     H.bindShare(main, shareText, url);
   }

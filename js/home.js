@@ -134,6 +134,8 @@
       '<div class="cols gl-scope">' + H.sheetBody(f) + "</div>" +
       '<div class="fade"><a class="sc" href="' + H.sheetUrl(f) + '">Read the full paper →</a></div>';
     var past = all.filter(function (s) { return s !== f; }).slice(0, 5);
+    var pastHead = document.getElementById("past-weeks-heading");
+    if (pastHead) pastHead.hidden = !past.length;
     document.getElementById("past-weeks").innerHTML = past.map(function (s) {
       var lead = H.sheetLead(s);
       return '<li><span class="w sc">' + esc(H.sheetMeta(s)) + "</span>" +

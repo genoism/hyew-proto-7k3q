@@ -69,11 +69,18 @@
     if (!s || !s.parsha) return null;
     return (H.parshaBySlug || {})[s.parsha] || null;
   };
-  /* Retired placeholders redirect to the real issue that replaced them. */
-  H.sheetAliases = { "147": "139" };
+  /* Retired sample ids: "archive" → the Halacha Sheets list; a real issue id → that paper
+     (147 was the featured placeholder replaced by imported issue 139). */
+  H.sheetAliases = {
+    "147": "139",
+    "146": "archive", "145": "archive", "144": "archive", "143": "archive",
+    "142": "archive", "141": "archive", "140": "archive",
+    "91": "archive", "90": "archive", "39": "archive"
+  };
   H.sheetById = function (id) {
     id = String(id || "");
-    if (H.sheetAliases[id]) id = H.sheetAliases[id];
+    var dest = H.sheetAliases[id];
+    if (dest && dest !== "archive") id = dest;
     return (H.sheets || []).filter(function (s) { return s.id === String(id); })[0];
   };
   H.sheetUrl = function (s) { return base + "sheet.html?id=" + encodeURIComponent(s.id); };

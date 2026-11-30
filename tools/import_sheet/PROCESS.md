@@ -4,7 +4,7 @@ Two-pass process. Pass 1 transcribes a Cincinnati Community Kollel PDF into a `H
 
 Source PDFs and page images live in `/workspace/hyew-proto/import-sources/<issue>/`. That folder is **not deployed**.
 
-The live “Halacha Sheets” archive (`parsha-sheets.html`) lists every entry in `HYEW.sheets`, newest first (real imports and remaining placeholders). New imports appear automatically once they are in `js/data.js`. A small link to the Kollel originals (`https://www.cincykollel.org/halacha-paper/`) stays at the bottom of the archive. Papers are also reachable from the sheet URL and from search. They are not topic-tagged and do not appear on topic pages.
+The live “Halacha Sheets” archive (`parsha-sheets.html`) lists every real imported paper in `HYEW.sheets`, newest first — no placeholder sheets. New imports appear automatically once they are in `js/data.js`. A small link to the Kollel originals (`https://www.cincykollel.org/halacha-paper/`) stays at the bottom of the archive. Papers are also reachable from the sheet URL and from search. They are not topic-tagged and do not appear on topic pages.
 
 ## Prerequisites
 
@@ -41,10 +41,10 @@ Then, working from the **page PNGs** (and using `pdftotext-layout.txt` only as a
    - `excerpt` — opening prose (used by search); `H.sheetLead` still builds list leads from the body
    - `body` — HTML using the same classes as 139: `.q` for the question block, `<p>` / `<h3>` for sections, `<i>` for italicised terms as on the paper, `<span lang="he" dir="rtl">` (or a `<p lang="he" dir="rtl">` block) for Hebrew. Question blocks (`.q`) are plain upright regular-weight text with a left oxblood rule and a plain “Q:” prefix — not bold or italic. Hebrew in the question is bold; glossary terms keep their dotted underline and italic. Use `.bl` / `.fn` only when the paper itself has a bottom-line box or a footnote list. Do not invent sections, psak, or a bottom line.
    - `featured: true` if this should be the homepage paper (usually the newest real import)
-3. **Retire one placeholder.** Remaining sample entries in `HYEW.sheets` (ids such as 146, 145, …) are placeholders. Each time a real paper is imported, remove one placeholder from `js/data.js`. If the retired id was previously featured or might be bookmarked, add it to `H.sheetAliases` in `js/site.js` so `sheet.html?id=<old>` redirects to the new real issue (147 already aliases to 139).
-4. Omit repeating page chrome (Kollel logo, standard contact footer) unless asked to include it. The site already carries the dedication in the footer; do not duplicate it in the body unless a given paper’s dedication differs.
-5. Join hyphenated line-breaks (`oppor-tunity` → `opportunity`). Keep the paper’s wording, punctuation, and names.
-6. Bump the cache-bust query (`v=`) on the HTML pages after the entry is in `data.js`.
+   - If this import replaces a previously bookmarked id, add that old id to `H.sheetAliases` in `js/site.js` (`"old": "new"` to send it to the new issue, or `"old": "archive"` to send it to the Halacha Sheets list). Retired sample ids (147, 146–140, 91, 90, 39) are already aliased.
+3. Omit repeating page chrome (Kollel logo, standard contact footer) unless asked to include it. The site already carries the dedication in the footer; do not duplicate it in the body unless a given paper’s dedication differs.
+4. Join hyphenated line-breaks (`oppor-tunity` → `opportunity`). Keep the paper’s wording, punctuation, and names.
+5. Bump the cache-bust query (`v=`) on the HTML pages after the entry is in `data.js`.
 
 Record citations, uncertain letters, and any judgment calls in `import-sources/<issue>/NOTES.md`.
 
