@@ -483,7 +483,7 @@
     var p = H.sheetParsha(s);
     var right = (p ? H.esc(p.en) + " · " : "") + H.esc(H.fmtSheetDate(s));
     return '<div class="mast"><div class="row sc"><span>No. ' + s.number + "</span><span lang=\"he\">בס״ד</span><span>" +
-      right + '</span></div><div class="t">Have You Ever Wondered<span>…</span></div><div class="sub">HALACHA</div></div>' +
+      right + '</span></div><div class="t">Have You Ever Wondered<span>…</span></div></div>' +
       "<" + tag + ' class="sheet-title" id="sheet-title">' + H.esc(s.title).replace(/\?$/, "<em>?</em>") + "</" + tag + ">";
   };
 })();

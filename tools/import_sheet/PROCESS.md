@@ -43,7 +43,7 @@ Then, working from the **page PNGs** (and using `pdftotext-layout.txt` only as a
    - Optional Sefaria links use `{{sefaria:Shulchan_Arukh,_Yoreh_De'ah.289.6|(<i>Y.D.</i> 289:6)}}` in the body. Wrap **only the parenthetical reference** (the siman/se’if, daf, etc.), never the sefer name. `H.expandSefaria` in `js/site.js` turns that into a new-tab link (`target="_blank" rel="noopener noreferrer"`). Do not guess a Sefaria ref; verify the passage against the Sefaria API or page first.
    - `featured: true` if this should be the homepage paper (usually the newest real import)
    - If this import replaces a previously bookmarked id, add that old id to `H.sheetAliases` in `js/site.js` (`"old": "new"` to send it to the new issue, or `"old": "archive"` to send it to the Halacha Sheets list). Retired sample ids (147, 146–141, 91, 90, 39) are already aliased; 140 is a real imported issue.
-3. Omit repeating page chrome (Kollel logo, standard contact footer) unless asked to include it. The site already carries the dedication in the footer; do not duplicate it in the body unless a given paper’s dedication differs.
+3. Omit repeating page chrome (Kollel logo, standard contact footer) unless asked to include it. The site already carries the dedication in the footer; do not duplicate it in the body unless a given paper’s dedication differs. The sheet masthead (issue number, בס״ד, date, and the “Have You Ever Wondered…” wordmark, then the double rule) is rendered by `H.mastHtml` — do not add a “HALACHA” kicker under the wordmark, in the body or in CSS.
 4. Join hyphenated line-breaks (`oppor-tunity` → `opportunity`). Keep the paper’s wording, punctuation, and names.
 5. Bump the cache-bust query (`v=`) on the HTML pages after the entry is in `data.js`.
 

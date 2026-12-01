@@ -442,20 +442,15 @@ body[data-paper="rail"] .paper {
   contain: size;
 }
 
-.mast { text-align: center; border-bottom: 3px double var(--ink); padding-bottom: 14px; }
+.mast { text-align: center; border-bottom: 3px double var(--ink); padding-bottom: 16px; }
 .mast .row { display: flex; justify-content: space-between; color: var(--mut); gap: 8px; }
 .mast .t {
   font: italic 500 40px/1 "Cormorant Garamond", serif;
-  margin: 14px 0 4px;
+  margin: 14px 0 0;
 }
 .mast .t span { color: var(--red); }
-.mast .sub {
-  font: 700 11px/1 "Frank Ruhl Libre", serif;
-  letter-spacing: .5em;
-  margin-right: -.5em;
-}
-body[data-paper="rail"] .mast .t { font-size: 28px; margin: 10px 0 4px; }
-body[data-paper="rail"] .mast { padding-bottom: 10px; }
+body[data-paper="rail"] .mast .t { font-size: 28px; margin: 10px 0 0; }
+body[data-paper="rail"] .mast { padding-bottom: 12px; }
 
 .paper h2, .paper .sheet-title {
   font: 500 32px/1.12 "Frank Ruhl Libre", serif;
