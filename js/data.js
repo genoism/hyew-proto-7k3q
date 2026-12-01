@@ -426,7 +426,7 @@ HYEW.books.forEach(function (b) {
  * Each real import retires one placeholder (see tools/import_sheet/PROCESS.md). */
 var SHEET_138_BODY = [
   '<p class="q">Q: Why are <span lang="he" dir="rtl">מזוזות</span> placed on a slant rather than being fastened straight up and down?</p>',
-  '<p>A: The {{sefaria:Shulchan_Arukh,_Yoreh_De\'ah.289.6|<i>Shulchan Aruch</i> (<i>Y.D.</i> 289:6)}} writes:</p>',
+  '<p>A: The <i>Shulchan Aruch</i> {{sefaria:Shulchan_Arukh,_Yoreh_De\'ah.289.6|(<i>Y.D.</i> 289:6)}} writes:</p>',
   '<p class="he-quote" lang="he" dir="rtl">צריכה להיות <b>זקופה</b>, ארכה לאורך מזוזות הפתח……</p>',
   '<p class="he-quote" lang="he" dir="rtl">הגה וכן נהגו (ב״י) אבל י״א שפסולה <b>בזקופה</b> אלא צריכה להיות <b>שכובה</b>, ארכה לרוחב מזוזות הפתח (טור והפוסקים בשם ר״ת) <b>והמדקדקים יוצאים ידי שניהם ומניחים אותה בשפוע ובאלכסון</b> (טור והגהות מיימוני ומהרי״ל ות״ה סי׳ נ״ב) וכן ראוי לנהוג <b>וכן נוהגין במדינות אלו.</b></p>',
   '<p>There is a fundamental <span lang="he" dir="rtl">מחלוקת</span> between <span lang="he" dir="rtl">רש״י</span> and <span lang="he" dir="rtl">רבינו תם</span> (brought in <i>Menachos</i> 33a) regarding the proper orientation of a <i>Mezuzah</i>. <span lang="he" dir="rtl">רש״י</span> holds that it should be placed vertically, standing upright, while <span lang="he" dir="rtl">רבינו תם</span> maintains that it should be placed horizontally, lying on its side.</p>',

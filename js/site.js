@@ -453,7 +453,8 @@
   };
 
   /* Sefaria (and later, other) source links. In sheet HTML:
-     {{sefaria:Shulchan_Arukh,_Yoreh_De'ah.289.6|label html}} */
+     {{sefaria:Shulchan_Arukh,_Yoreh_De'ah.289.6|(<i>Y.D.</i> 289:6)}}
+     The link covers only the parenthetical reference, never the sefer name. */
   H.SEFARIA_BASE = "https://www.sefaria.org/";
   H.sefariaAnchor = function (ref, labelHtml) {
     var href = H.SEFARIA_BASE + String(ref || "").replace(/^\/+/, "");
