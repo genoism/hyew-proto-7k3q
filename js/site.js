@@ -452,9 +452,23 @@
     });
   };
 
+  /* Sefaria (and later, other) source links. In sheet HTML:
+     {{sefaria:Shulchan_Arukh,_Yoreh_De'ah.289.6|label html}} */
+  H.SEFARIA_BASE = "https://www.sefaria.org/";
+  H.sefariaAnchor = function (ref, labelHtml) {
+    var href = H.SEFARIA_BASE + String(ref || "").replace(/^\/+/, "");
+    return '<a class="sefaria" href="' + H.esc(href) + '" target="_blank" rel="noopener noreferrer">' +
+      labelHtml + "</a>";
+  };
+  H.expandSefaria = function (html) {
+    return String(html || "").replace(/\{\{sefaria:([^|}]+)\|([\s\S]*?)\}\}/g, function (_, ref, label) {
+      return H.sefariaAnchor(ref.trim(), label);
+    });
+  };
+
   /* Placeholder body for sheets that only have an excerpt (sample data). */
   H.sheetBody = function (s) {
-    if (s.body) return s.body;
+    if (s.body) return H.expandSefaria(s.body);
     return '<p class="dc">' + H.esc(s.excerpt) + "</p>" +
       "<h3>Sample section (placeholder)</h3>" +
       "<p>The full paper will appear here once the Word document is converted. Each paper fits on one page: a short opening, the halachic discussion with its sources in footnotes, and a bottom line.<sup>1</sup> This sample paragraph stands in for that discussion and is not a psak.<sup>2</sup></p>" +

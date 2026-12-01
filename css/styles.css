@@ -1641,6 +1641,23 @@ header.site { --hpad: 64px; }
   margin: 0.4em 0 0.9em;
 }
 .cols span[lang="he"] { font-family: "Frank Ruhl Libre", serif; unicode-bidi: isolate; }
+.cols a.sefaria {
+  color: var(--red);
+  text-decoration: none;
+  border-bottom: 1px dotted currentColor;
+  padding-bottom: 1px;
+}
+.cols a.sefaria:hover,
+.cols a.sefaria:focus-visible { border-bottom-style: solid; }
+.cols a.sefaria:focus-visible { outline: 1px solid var(--red); outline-offset: 2px; }
+.cols a.sefaria::after {
+  content: "\2197";
+  font-size: .65em;
+  margin-inline-start: .15em;
+  font-style: normal;
+  font-weight: 400;
+}
+
 .cols .he-quote-mix { text-align: center; direction: ltr; }
 
 .topic-sheets { margin-top: 56px; }
