@@ -697,6 +697,44 @@ var SHEET_135_BODY = [
   '<p>Now the secret was clear: knowing that the milk contained a significant amount of water, Rav Shmuel Salant calculated that the remaining milk was less than one-sixtieth of the stew. The mixture was therefore kosher. The women finally understood both the Rav’s ruling and why he had kept his reasoning to himself.</p>'
 ].join("");
 
+var SHEET_134_BODY = [
+  '<p class="q">Q: If I see a rainbow, can I tell my friend about it so he, too, can make a <i>brocha</i>?</p>',
+  '<p>A: It says in <i>Breishsis</i> (9:15-16):</p>',
+  '<p class="he-quote" lang="he" dir="rtl">זָכַרְתִּי אֶת־בְּרִיתִי אֲשֶׁר בֵּינִי וּבֵינֵיכֶם וּבֵין כָּל־נֶפֶשׁ חַיָּה בְּכָל־בָּשָׂר וְלֹא־<br>יִהְיֶה עוֹד הַמַּיִם לְמַבּוּל לְשַׁחֵת כָּל־בָּשָׂר</p>',
+  '<p class="he-quote" lang="he" dir="rtl">וְהָיְתָה הַקֶּשֶׁת בֶּעָנָן וּרְאִיתִיהָ לִזְכֹּר בְּרִית עוֹלָם בֵּין אֱלֹהִים וּבֵין כָּל־נֶפֶשׁ<br>חַיָּה בְּכָל־בָּשָׂר אֲשֶׁר עַל־הָאָרֶץ</p>',
+  '<p>“And I will remember My covenant, which is between Me and you and every living creature of all flesh; and the waters shall never again become a flood to destroy all flesh.”</p>',
+  '<p>“And the rainbow shall be in the cloud, and I will see it, to remember the everlasting covenant between G-d and every living creature of all flesh that is upon the earth.”</p>',
+  '<p>The <i>Shulchan Aruch</i> (<i>OC</i> 229:1) writes that upon seeing a rainbow in the sky, one recites:</p>',
+  '<p class="he-quote" lang="he" dir="rtl">בָּרוּךְ אַתָּה ה׳ אֱלֹקֵינוּ מֶלֶךְ הָעוֹלָם זוֹכֵר הַבְּרִית, נֶאֱמָן בִּבְרִיתוֹ וְקַיָּם בְּמַאֲמָרוֹ.</p>',
+  '<p>It is worthwhile to note that, unlike other similar <span lang="he" dir="rtl">ברכות</span> (e.g., upon seeing a cemetery, mountains, or rivers), where the blessing is generally recited only once every thirty days, the <span lang="he" dir="rtl">ברכה</span> on a rainbow is different. If one sees a new rainbow, another <i>brocha</i> is made, even if the clouds have not dispersed in between the appearance of each one (<i>MB</i> 229:2 in the name of the <i>Birkei Yosef</i>).</p>',
+  '<p>The <i>Gemara</i> (<i>Kesubos</i> 77b) teaches that the appearance of a rainbow indicates that the generation lacks sufficient <span lang="he" dir="rtl">זכותים</span> and serves as a reminder of Hashem’s anger and His desire to destroy the world. Nevertheless, Hashem remembers His <span lang="he" dir="rtl">ברית</span> with humanity, and in His infinite kindness continues to sustain the world, even when we may not be worthy of it.</p>',
+  '<p>We are also taught (ibid.) that a rainbow never appeared during the lifetime of a completely righteous generation, as such individuals had no need for a reminder of the <span lang="he" dir="rtl">מבול</span>, the destruction of the world, and the sins that brought it about. The <span lang="he" dir="rtl">דור</span> of <span lang="he" dir="rtl">רבי שמעון בר יוחאי</span> was one such generation, in which a rainbow was never seen.</p>',
+  '<p>Based on the above, the <i>Chayei Adam</i> (63:4) rules that one should not inform others upon seeing a rainbow. Doing so is akin to spreading bad news, similar to the principle found in <i>Hilchos Aveilus</i> (<i>YD</i> 402:12), that whenever possible, one should avoid being the bearer of bad tidings.</p>',
+  '<p>The <i>Mishnah Berurah</i> (229:1) as well writes:</p>',
+  '<p class="he-quote" lang="he" dir="rtl">ואין כדאי להגיד לחברו שיש קשת, מטעם מוציא דיבה, הוא כסיל.</p>',
+  '<p>Rav Moshe Kohen of Gerba, Tunisia, in his <i>sefer Bris Kehuna,</i> 20:3 pg. 153, makes a powerful argument and writes:</p>',
+  '<p class="he-quote" lang="he" dir="rtl">וז״ל הברית כהונה</p>',
+  '<p class="he-quote" lang="he" dir="rtl">המנהג פשוט פה דכל מי שרואה הקשת אומר לחבירו או לחביריו<br>לברך על זה.</p>',
+  '<p class="he-quote" lang="he" dir="rtl">ומה שכתב הכף החיים ז״ל סי׳ רכ״ט אות א׳ בשם החיי אדם דאין להגיד לחבירו שיש קשת משום מוציא דבה, לע״ד אינו נראה, דאדרבא אנחנו שמחים ונותנים תודה וברכה לה׳ אשר בחסדו כרת הברית הזאת שלא להשחית את עולמו עוד. וכן דעת רבותינו בגמרא ובפוסקים ודעת הראשונים שתיקנו ברכה זו. ועוד, דאדרבא טפי עדיף להגיד לזולתו כדי שכל אחד הרואה ואחד השומע ישימו לב לשוב אל ה׳. כי בראותם כזאת יכירו וידעו כי העולם כולו במצב קשה ונורא לולי רחמיו וחסדיו ברוך הוא. ולכן לע״ד יפה נהגו פה להגיד עכ״ל</p>',
+  '<p>In short, the <span lang="he" dir="rtl">מנהג</span> is to publicize since you are giving your friend the opportunity to thank Hashem for His kindness in promising not to destroy the world again. After all, our sages instituted a blessing over this. Furthermore, it will give people reason to pause, contemplate and figure out ways to repent.</p>',
+  '<p>This is the opinion of the <i>Yalkut Yosef</i> (3 pg. 626), <i>Sefer Chassidim</i> (807), and likely the <i>Aruch HaShulchan</i> who chose to omit this <i>halacha</i>.</p>',
+  '<p>Rav Moshe Heinemann, <i>shlit”a</i>, holds as well, “If you think the other person will be happy that he will be able to make a <i>brocha</i>, you may tell him.”</p>',
+  '<p>Some <span lang="he" dir="rtl">פוסקים</span>, take a middle-ground approach, permitting one to gently hint at or draw someone’s attention to the phenomenon outside, provided it is not presented as gloomy news. Rav Yitzchok Zilberstein, <i>shlit”a</i> (<i>Chashukei Chemed</i>, <i>Brachos</i> 59a) suggests asking the person sitting next to you what the words of the <span lang="he" dir="rtl">ברכה</span> are.</p>',
+  '<p class="q">Q: What should one do if one finds an / <span lang="he" dir="rtl">אבידה</span> lost object in an area frequented mostly by <span lang="he" dir="rtl">אינו יהודים</span>?</p>',
+  '<p>A: The <span lang="he" dir="rtl">הלכות</span> of <span lang="he" dir="rtl">השבת אבידה</span> in general are fairly complex. There are many variables that need to be taken into consideration and each one on its own can potentially change the <i>halachic</i> outcome.</p>',
+  '<p>In the above case, it can be assumed that the object was lost by a <span lang="he" dir="rtl">עכו״ם</span>. Therefore, the following guidelines are given by Rav Moshe Heinemann, <i>shlit”a</i>.</p>',
+  '<p>-If an object is found in a <span lang="he" dir="rtl">מקום שאינו משתמר כלל</span> / unsecured location (i.e., a place where a person would never purposely leave an object because he assumes that it would be taken, such as as a busy sidewalk or train station) or even a <span lang="he" dir="rtl">מקום משתמר קצת</span> / relatively unsecure location (i.e., a place where one would temporarily leave an object because he assumes that it would not be taken, such as behind a tree or not so busy street), one need not attempt to return it to its owner and may keep it (<i>CM</i> 266:1).</p>',
+  '<p>However, if one believes that keeping the object rather than returning it would cause a <span lang="he" dir="rtl">חילול השם</span>, one should make an effort to return it. Similarly, if returning the object would result in a <span lang="he" dir="rtl">קידוש השם</span>, it is praiseworthy to do so (ibid.).</p>',
+  '<p>-If the object belongs to a <span lang="he" dir="rtl">יהודי</span> (e.g., it bears the name of a <span lang="he" dir="rtl">איד</span>), one may keep it only if it is an item that the owner would notice was missing immediately (<i>CM</i> 266:3), such as money, a wallet, a watch, jewelry, or a suitcase, or if it is clear that the object has been left there for an extended period of time. In the latter case, we assume that the owner has been <span lang="he" dir="rtl">מייאש</span> / given up hope of retrieving it.</p>',
+  '<p>- If the object is a religious item with a <span lang="he" dir="rtl">סימן</span> / identifying features that would ordinarily be purchased only by a <span lang="he" dir="rtl">יהודי</span> (e.g., <span lang="he" dir="rtl">תפילין</span>), one should return it to its rightful owner (<i>CM</i> 259:3). In this case, the owner would not give up hope of recovering the item, since he would assume that even if a non-Jew found it, he would sell it to a <span lang="he" dir="rtl">יהודי</span>, who would then make an effort to return it to its rightful owner and, of course, be reimbursed for the expense (<i>CM</i> 356:2).</p>',
+  '<p>On the return from a recent trip with my family, we had a stopover in Boston. With very little time to catch our connecting flight and being the last ones off the plane, we found ourselves running from one terminal to another, carrying our little ones and all our luggage. When we finally arrived at the gate, we discovered that the airplane door had been closed five minutes earlier and the jet bridge had already been pulled away.</p>',
+  '<p>Just then, my wife received a text from her brother, Shua, with a simple question: “Is this yours?” Attached was a picture of a blanket with pictures of our entire family printed on it, which was gifted to one of my children by a grandparent.</p>',
+  '<p>My wife was taken aback. Had we lost the blanket somewhere along the way? And how in the world did Shua have a picture of it?</p>',
+  '<p>It turned out that in the mad rush, the blanket had slipped out from under our stroller and landed behind a magazine rack in the busy airport. A frum person noticed it and, seeing the family pictures printed on it, realized that it likely belonged to another Jewish family. Without wasting a moment, she posted a picture of the blanket in several group chats.</p>',
+  '<p>Someone recognized Shua’s picture and quickly forwarded it to him, asking whether he knew the family. Shua immediately sent the picture to us. Thanks to the unmistakable identifying sign, the pictures of our own family printed on the blanket, we were able to identify it and ultimately get it back, via a ride from Monsey, where the family lived.</p>',
+  '<p>I remember thinking how remarkable it was that a handful of people had gone above and beyond, using technology in such a positive and productive way to fulfill the <span lang="he" dir="rtl">מצוה</span> of <span lang="he" dir="rtl">השבת אבידה</span> / to return lost property. Before we had even realized that the blanket was missing, these individuals had already set the process in motion to return it to its rightful owners, someone they have never met. <span lang="he" dir="rtl">מי כעמך ישראל!</span></p>'
+].join("");
+
 /* Sheets: id, issue number, Hebrew year, date (ISO).
  * Only real imported papers belong here (no placeholders).
  * Imported papers use the Kollel listing date and have no parsha (PDFs do not name one)
@@ -744,5 +782,11 @@ HYEW.sheets = [
     title: "…what the status is of a pot of chicken soup after a few drops of milk land in it?",
     excerpt: "A two-year-old toddler was vigorously shaking her bottle in the kitchen, causing a few drops of milk to fly across the room and land in a pot of chicken soup. What is the status of the pot and its contents?",
     body: SHEET_135_BODY
+  },
+  {
+    id: "134", number: 134, year: "5787", date: "2026-10-15",
+    title: "…whether one may tell a friend about a rainbow so that he, too, can make a brocha?",
+    excerpt: "If I see a rainbow, can I tell my friend about it so he, too, can make a brocha?",
+    body: SHEET_134_BODY
   }
 ];
