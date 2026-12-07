@@ -735,6 +735,30 @@ var SHEET_134_BODY = [
   '<p>I remember thinking how remarkable it was that a handful of people had gone above and beyond, using technology in such a positive and productive way to fulfill the <span lang="he" dir="rtl">מצוה</span> of <span lang="he" dir="rtl">השבת אבידה</span> / to return lost property. Before we had even realized that the blanket was missing, these individuals had already set the process in motion to return it to its rightful owners, someone they have never met. <span lang="he" dir="rtl">מי כעמך ישראל!</span></p>'
 ].join("");
 
+var SHEET_133_BODY = [
+  '<p class="q">Q: Are there special days on which one does not tear <span lang="he" dir="rtl">קריעה</span> when visiting the Kosel?</p>',
+  '<p>A: The Gemara (<i>Moed Kattan</i> 26a) and <i>Shulchan Aruch</i> (<i>OC</i> 561:2) rule that one who sees the site of the <span lang="he" dir="rtl">בית המקדש</span> should recite:</p>',
+  '<p class="he-quote" lang="he" dir="rtl">בית קדשנו ותפארתנו אשר הללוך בו אבותינו היה לשריפת אש וכל מחמדינו<br>היה לחרבה</p>',
+  '<p>and then perform <span lang="he" dir="rtl">קריעה</span>.</p>',
+  '<p>It seems from the Poskim <span lang="he" dir="rtl">(פאת השולחן, הלכות ארץ ישראל סי׳ ג סע׳ ב; אגרות משה או״ח ח״ד סי׳ ע אות א)</span> that it is not necessary to actually see the <span lang="he" dir="rtl">העזרה / רצפת</span>, the actual ground. Rather, seeing the Dome of the Rock, which is located on the <span lang="he" dir="rtl">מקום המקדש</span>, or seeing the <i>Kosel HaMaaravi</i> is sufficient, whichever one sees first.</p>',
+  '<p>One who has seen the <span lang="he" dir="rtl">מקום המקדש</span> within the previous thirty days does not tear <span lang="he" dir="rtl">קריעה</span> again.</p>',
+  '<p>It is said that when Rav Elyashiv, <i>zt”l,</i> was younger, he made a point of climbing to the roof of one of the tall buildings in <span lang="he" dir="rtl">מאה שערים</span> every thirty days, where the Dome of the Rock on <span lang="he" dir="rtl">הר הבית</span> could be seen. Those who live in the Mount Scopus area have numerous vantage points from which they can simply look in that direction and fulfill this requirement.</p>',
+  '<p>The <span lang="he" dir="rtl">מנהג</span> is that <span lang="he" dir="rtl">בני ירושלים</span> / Jerusalemites do not need to rip even if they haven’t been there for thirty days and this custom is followed by many (<i>Sharei Teshuvah</i> 561: 2, quoting the <i>Birkei Yosef</i> 561:2, <i>Halichos Shlomo, Tefilla,</i> 23:16, <i>Ashrei Ha’ish</i> 73:12).</p>',
+  '<p>On <span lang="he" dir="rtl">שבת</span>, <span lang="he" dir="rtl">יום טוב</span> and <span lang="he" dir="rtl">חול המועד</span>, one does not tear <span lang="he" dir="rtl">קריעה</span>. This is true even if he sees the <span lang="he" dir="rtl">מקום המקדש</span> again after thirty days have passed (<i>Ashrei Ha’ish</i> ibid., <i>Shulchan Shlomo</i> 1:73). See <i>Igros Moshe</i> <span lang="he" dir="rtl">(יו״ד ח״ג סי׳ נב סע׳ ד)</span> who appears to disagree and required tearing on the next visit.</p>',
+  '<p>The reasoning is that the <span lang="he" dir="rtl">צער</span> of seeing the <span lang="he" dir="rtl">בית המקדש בחורבנו</span> does not continue after Shabbos or Yom Tov. This differs from hearing about the passing of a close relative on Shabbos, where the pain and <span lang="he" dir="rtl">אבילות</span> remains very much present afterward, and therefore <span lang="he" dir="rtl">קריעה</span> is still required.</p>',
+  '<p>On <span lang="he" dir="rtl">ראש חודש</span> and Chanukah, however, one does tear <span lang="he" dir="rtl">(ארחות רבינו, pg. 149; אשרי האיש 71:37)</span>.</p>',
+  '<p>There are those who are under the impression that one who visits the Kosel on <span lang="he" dir="rtl">ערב שבת</span> after <span lang="he" dir="rtl">חצות</span> does not tear. However, Rav Moshe Feinstein, <i>zt”l</i> (ibid.) and Rav Elyashiv <span lang="he" dir="rtl">(אשרי האיש 61:37)</span> write that one should not rely on this and should tear even at that time. I heard the same from Rav Moshe Heinemann, <i>shlit”a,</i> as well.</p>',
+  '<p>One explanation given for the origin of this <span lang="he" dir="rtl">מנהג</span> is that many Yerushalmi Yidden would begin preparing for Shabbos early and would already be wearing their <span lang="he" dir="rtl">בגדי שבת</span> by midday Friday. Since tearing a Shabbos garment would be particularly problematic, the custom developed not to tear at that time. This reasoning, however, is not necessarily applicable to most people today.</p>',
+  '<p>Some have suggested that one can transfer ownership of the garment to another person through a valid <span lang="he" dir="rtl">קנין</span> before seeing the Kosel. Since the clothing would then no longer belong to him, he would not be obligated to tear it.</p>',
+  '<p>However, most Poskim (<i>Ohr L’Tzion</i> 3:30:5 and Rav Elyashiv, <i>Ha’aros Moed Kattan</i> 20:2) are uncomfortable with doing this simply to avoid the <span lang="he" dir="rtl">קריעה</span>, since the entire purpose of the tearing is to express <span lang="he" dir="rtl">אבילות</span> over the <span lang="he" dir="rtl">חורבן בית המקדש</span>. Rav Shlomo Zalman Auerbach, <i>zt”l</i> <span lang="he" dir="rtl">(מעדני שלמה, pg. 60)</span> even questions whether this method works altogether.</p>',
+  '<p>Therefore, the simplest and best approach is to wear an inexpensive or old shirt that is designated for the <span lang="he" dir="rtl">קריעה</span>. This ripped shirt can even be reused multiple times, providing that there is a space of at least three finger breadths between each <i>kriah</i> (<i>MB</i> 561:8).</p>',
+  '<p>We are incredibly privileged to have, in our generation, access once again to the Kosel, a place about which Chazal say <span lang="he" dir="rtl">(מדרש רבה, שמות 2:2)</span>:</p>',
+  '<p class="he-quote" lang="he" dir="rtl">מֵעוֹלָם אֵין הַשְּׁכִינָה זָזָה מִכּוֹתֶל מַעֲרָב</p>',
+  '<p>“The <span lang="he" dir="rtl">שכינה</span> never departs from the <i>Kosel HaMaaravi</i>.”</p>',
+  '<p>The Kosel is not merely a historic site. It is a place where <span lang="he" dir="rtl">תפילות</span> from all over the world ascend to <span lang="he" dir="rtl">שמים</span>, the closest accessible site to the <span lang="he" dir="rtl">קודש הקדשים</span>, a place where generations of Jews have poured out their hearts, and the <span lang="he" dir="rtl">שכינה</span> continues to rest.</p>',
+  '<p>Rav Chaim Pinchas Scheinberg, <i>zt”l,</i> was a massive <span lang="he" dir="rtl">מתמיד</span> who was very careful not to waste anytime in life. In fact, his son, R’ Simcha, the current Rosh Yehshivah of Torah Ohr, shared with me last week that his father at the age of fourteen learned 18 hours a day. When he became a yungerman, he cut back to 17 hours! Yet, Rav Chaim Pinchas is quoted as saying that a person who lives nearby, has the ability to go to the Kosel, and nevertheless allows thirty days to pass without going, should have enough pain over his own <span lang="he" dir="rtl">מצב</span> to “tear his clothes” over the fact that he has allowed himself to become so disconnected from such a <span lang="he" dir="rtl">מקום קדוש</span>.</p>'
+].join("");
+
 /* Sheets: id, issue number, Hebrew year, date (ISO).
  * Only real imported papers belong here (no placeholders).
  * Imported papers use the Kollel listing date and have no parsha (PDFs do not name one)
@@ -788,5 +812,11 @@ HYEW.sheets = [
     title: "…whether one may tell a friend about a rainbow so that he, too, can make a brocha?",
     excerpt: "If I see a rainbow, can I tell my friend about it so he, too, can make a brocha?",
     body: SHEET_134_BODY
+  },
+  {
+    id: "133", number: 133, year: "5787", date: "2026-10-11",
+    title: "…whether there are special days on which one does not tear קריעה when visiting the Kosel?",
+    excerpt: "Are there special days on which one does not tear קריעה when visiting the Kosel?",
+    body: SHEET_133_BODY
   }
 ];

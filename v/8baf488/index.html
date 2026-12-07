@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Have You Ever Wondered</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Frank+Ruhl+Libre:wght@400;500;700;900&family=IBM+Plex+Sans+Condensed:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=20261206a">
+</head>
+<body data-page="home" data-base="" data-search="below" data-paper="rail">
+  <div id="site-header"></div>
+
+  <main id="main">
+    <div class="wrap">
+
+      <div id="home-view" class="view">
+        <div class="layout-main">
+          <section class="topics-sec" id="topics">
+            <h1>Topics</h1>
+            <div class="topics-index" id="topics-grid"></div>
+          </section>
+          <div class="paper-slot">
+            <article class="paper" id="featured-paper" aria-labelledby="sheet-title"></article>
+            <aside class="side">
+              <h4 id="past-weeks-heading">Past weeks</h4>
+              <ul class="past" id="past-weeks"></ul>
+            </aside>
+          </div>
+        </div>
+
+        <div class="ded"><span class="l">In the Zechus of a Refuah Shleima of my Rabbeim,</span> <span class="l">Rav Shmuel Kamenetzky <i>shlita</i>, <span lang="he" dir="rtl">הגאון הרב שמואל בן איטא עטיל</span>, and Rav Moshe Heinemann <i>shlita</i>, <span lang="he" dir="rtl">הגאון הרב משה בן פיגלא</span>.</span></div>
+
+        <section class="sec">
+          <div>
+            <div class="sc red">שאלה · Ask</div>
+            <h2>Have <i>you</i> ever wondered…?</h2>
+            <p>Send your question privately. We aim to reply within 48 hours.</p>
+            <a class="btn sc" href="pages/ask.html">Ask a question</a>
+          </div>
+          <div class="newsletter">
+            <div class="sc red">Weekly</div>
+            <h2>One paper, every week.</h2>
+            <p>Get Have You Ever Wondered… in your inbox.</p>
+            <form id="sub-form">
+              <label class="visually-hidden" for="sub-email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Your email address</label>
+              <input id="sub-email" type="email" required placeholder="Your email address" autocomplete="email">
+              <button class="btn sc" type="submit">Subscribe</button>
+              <p class="note" id="sub-note">One email a week. Unsubscribe anytime.</p>
+            </form>
+          </div>
+          <div>
+            <div class="sc red">Support</div>
+            <h2>Donate</h2>
+            <div class="chips" id="donate-chips">
+              <button type="button">$18</button>
+              <button type="button" class="on">$36</button>
+              <button type="button">$54</button>
+              <button type="button">$100</button>
+              <button type="button">$180</button>
+              <button type="button">Other</button>
+            </div>
+            <p style="font-size:16px">Give via PayPal or Zelle. Donations help us fund this website and publications.</p>
+            <a class="btn r sc" href="pages/donate.html">Donate</a>
+          </div>
+        </section>
+
+        <section class="hask">
+          <div class="sc">Haskamos</div>
+          <div>With the haskamos of <b>Rav Shmuel Kamenetzky</b> <i>shlita</i>, <b>Rav Moshe Heinemann</b> <i>shlita</i>, and <b>Rav Sholom Kamenetzky</b> <i>shlita</i>. <a class="u sc" href="haskamos.html">Read the haskamos</a></div>
+        </section>
+      </div>
+
+      <div id="results-view" class="view" hidden>
+        <div class="view-head">
+          <button type="button" class="back sc" data-go-home>← Home</button>
+          <h1>Search results</h1>
+          <p class="sub" id="results-sub"></p>
+        </div>
+        <div id="results-body"></div>
+      </div>
+
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <!-- Prototype layout/drill options are hidden: search stays below the header, the paper stays in the right rail, and topics go directly to Q&As. Subtopic data remains in js/data.js. To re-enable, remove the hidden attribute. -->
+  <aside class="proto" id="proto" hidden aria-label="Prototype options">
+    <h2>Prototype options <button type="button" class="tog" id="proto-tog" aria-expanded="true">Hide</button></h2>
+    <div class="proto-body">
+      <fieldset>
+        <legend>Search</legend>
+        <label><input type="radio" name="opt-search" value="header"> In the header</label>
+        <label><input type="radio" name="opt-search" value="below" checked> Below the header</label>
+      </fieldset>
+      <fieldset>
+        <legend>Weekly paper</legend>
+        <label><input type="radio" name="opt-paper" value="rail" checked> Right rail</label>
+        <label><input type="radio" name="opt-paper" value="below"> Below the topics</label>
+      </fieldset>
+      <fieldset>
+        <legend>Topics</legend>
+        <label><input type="radio" name="opt-drill" value="topic" checked> Topic → Q&amp;As</label>
+        <label><input type="radio" name="opt-drill" value="sub"> Topic → Subtopics → Q&amp;As</label>
+      </fieldset>
+    </div>
+  </aside>
+
+  <script src="js/data.js?v=20261206a"></script>
+  <script src="js/glossary.js?v=20261206a"></script>
+  <script src="js/site.js?v=20261206a"></script>
+  <script src="js/home.js?v=20261206a"></script>
+  <script src="js/glossary-ui.js"></script>
+</body>
+</html>
