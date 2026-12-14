@@ -1858,6 +1858,34 @@ var SHEET_100_BODY = [
   '<p>I would like to suggest the following. We play dreidel to remind ourselves that the <span lang="he" dir="rtl">אידין</span> at that time were backed in a corner and had every excuse to throw in the towel and say “We tried our best but in regard to Torah study we are <span lang="he" dir="rtl">אנוסים</span>.” Yet, they came up with a brilliant plan via the dreidel to still grow and stay attached to <span lang="he" dir="rtl">תורת השם</span>. We, too, need to find our “dreidel” which can help increase and enhance our <span lang="he" dir="rtl">לימוד התורה</span>. For some it means staying up an hour later learning, while for others it means going to sleep an hour earlier and having a clear head the next day. It is highly subjective and each individual needs to devise his own plan on how to find “his own dreidel” by overcoming his own obstacles and growing further in Torah!</p>'
 ].join("");
 
+var SHEET_99_BODY = [
+  '<p class="q">Q: Is there a <span lang="he" dir="rtl">הלכה</span> that requires one to support a Jewish-owned business by purchasing either goods or services? If yes, how far does one need to go to give business to his fellow <span lang="he" dir="rtl">איד</span>?</p>',
+  '<p>A: Aside for the mandate to strive to do business with <span lang="he" dir="rtl">תלמידי חכמים</span>, which the Rambam (<i>De’os</i> 6:2) states is a fulfilment of <span lang="he" dir="rtl">ובו תדבק</span> (<i>Devarim</i> 10:20), to cleave to <i>Talmidei Chachomim</i>, there is a also a <span lang="he" dir="rtl">מצוה</span> to give preference to a fellow Jew over an <span lang="he" dir="rtl">אינו יהודי</span>.</p>',
+  '<p>It says in the Torah (<i>Vayikra</i> 3:1):</p>',
+  '<p class="he-quote" lang="he" dir="rtl">וכי-תמכרו ממכר לעמיתך או קנו מיד עמיתך</p>',
+  '<p>When buying or selling to other Jews, don’t overcharge your fellow Jew.</p>',
+  '<p>Rashi brings from the <i>Sifra</i> (3:1) that:</p>',
+  '<p class="he-quote" lang="he" dir="rtl">אם באת למכור- תמכור לישראל חברך<br>וכן אם באת לקנות- תקנה מישראל חברך</p>',
+  '<p>One should strive to give preference in business to a fellow Jew.</p>',
+  '<p>It is noteworthy that the Rambam and <i>Shulchan Aruch</i> do not mention this <span lang="he" dir="rtl">הלכה</span>. However, it is cited by the <span lang="he" dir="rtl">תשובות רמ״א</span> (in responsa 9) and by several <span lang="he" dir="rtl">פוסקים</span> before (<i>Rashbatz</i> 3:151, <i>Chinuch</i> 337) and after him.</p>',
+  '<p>There are many (Chasam Sofer <i>CM</i> 79, <i>Pesachim</i> 21b, <i>Minchas Yitzchok</i> 3:129, <i>Teshuvos V’Hanhagos</i> 2:724) that take the Rama at face value and understand that it is an absolute Torah obligation to purchase from a Jewish establishment.</p>',
+  '<p>Others explain that it is not a <span lang="he" dir="rtl">חיוב</span>, but a lesson in <span lang="he" dir="rtl">דרך ארץ</span>, the proper way to behave. The <i>Pesikta</i> itself (<i>Vayikra</i> 25:14) seems to imply that it is not “strict <i>Halacha</i>” but an act of piety, encouragement, good advice and ultimately the right thing to do. This is perhaps the reason why it is omitted from many early authorities.</p>',
+  '<p>The Chofetz Chaim in <i>Ahavas Chessed</i> (<i>Mitzvas Halva’ah</i> 5:6) talks about this <i>mitzvah</i> and understands that this is not limited to purchases, but applies to rentals, services, and hiring employees as well. Therefore, one should purchase a washing machine from a Jewish store and use a Yiddishe dentist rather than <span lang="he" dir="rtl">עכו״ם</span>, with all things being equal.</p>',
+  '<p>The Chofetz Chaim (ibid. 1 / 5:5-7 and note 9) understands in the aforementioned <i>Teshuvas Rama</i> that this all holds true when the prices are the same or there is only a small discrepancy in prices, meaning it will be for the consumer only a small additional expense. If, however, the item is more expensive at the Yid’s store to the degree that one would usually be <span lang="he" dir="rtl">מקפיד</span> on, i.e., a substantial discrepancy, then the ruling of the <span lang="he" dir="rtl">ספרא</span> does not apply and one is not <span lang="he" dir="rtl">מחוייב</span> to buy from that <span lang="he" dir="rtl">איד</span>.</p>',
+  '<p>Defining what constitutes a <span lang="he" dir="rtl">הפסד</span>, is not clear. The <i>Minchas Yitzchok</i> (3:129) wants to suggest that the calculation of “a little” depends on what is considered <span lang="he" dir="rtl">הפסד מרובה</span>, a considerable loss regarding <span lang="he" dir="rtl">איסור והיתר</span> (prohibitions), namely that it is a <span lang="he" dir="rtl">שתות</span> (approximately 16.67%). However, Rav Moshe Feinstein (<i>Igros</i> 3:93) is of the opinion that “loss” is not quantifiable by percentages, but rather to the wealth of the consumer. Therefore, for Reichman, $200k, for Heinemann $3.50!</p>',
+  '<p>They say over a story about a little girl who came to Rav Yisroel Yaakov Fischer, <i>zt”l</i>, holding a cracked egg which contained a blood spot. She asked if after the blood is removed, can the rest of the egg still be consumed? Dayan Fischer asked her where she lived. The girl responded “in the Sharei Chessed neighborhood of <span lang="he" dir="rtl">ירושלים</span>.” Rav Fischer was taken back. “You just walked 45 minutes all the way to Zichron Moshe to ask about the kashrus of a single egg? If so, for you it must be a <span lang="he" dir="rtl">הפסד מרובה</span> and the egg is permitted after the blood is removed.”</p>',
+  '<p>It makes sense to say that personal circumstances can also make a difference and should be taken into consideration. For example, for a store owner who is always buying and selling, a small increase in price can add up very quickly and the <span lang="he" dir="rtl">הלכה</span> may be different for him than a regular consumer.</p>',
+  '<p>Rav Moshe Heinemann, <i>shlit”a</i>, adds other variables that would make it okay to shop elsewhere. The general rule is that the presentation needs to be equal or at least similar.</p>',
+  '<p>Examples include:</p>',
+  '<p>-If the Yid’s store is 15 minutes away vs. a local grocery that is around the corner, 2 minutes away</p>',
+  '<p>-If the return policy is more favorable by the <span lang="he" dir="rtl">אינו יהודי</span> in that it can be returned if damaged or you change your mind, with no questions asked vs. a final sale in the Jewish store</p>',
+  '<p>-If the non-Jewish-owned store has ample parking vs. a Jewish store for which one needs to drive around the block several times in order to find a spot</p>',
+  '<p>I would like to add two caveats to the above topic that I saw brought in the <i>poskim:</i></p>',
+  '<p>-The preference to do business with fellow <span lang="he" dir="rtl">אידין</span> is only if you are dealing with an identical product. If there are two pizza shops that are equally <span lang="he" dir="rtl">כשר</span>, one is owned by a Jew and one by a gentile, and you prefer the taste of one over the other, you are not expected to buy something you do not like as much.</p>',
+  '<p>-I heard from Rav Heinemann that in a situation where the Jewish establishment is suffering financially and barely afloat, or in a situation where a pauper can not find work, a person is encouraged to fulfill a special <span lang="he" dir="rtl">מצוה</span> to help patronize the store or hire that <span lang="he" dir="rtl">עני</span>. In fact, <i>Shulchan Aruch</i> (<i>YD</i> 249:6) lists this type of charity as the highest level of <span lang="he" dir="rtl">צדקה</span>. In this case, one can then deduct the difference in price from <i>Tzedaka</i> money (see <i>Teshuvos V’Hanhagos</i> 2:477).</p>',
+  '<p>When I lived in <i>Eretz Yisroel</i>, new large supermarkets were sprouting up and threatening the existence of some local neighborhood <span lang="he" dir="rtl">מכולות</span>. Rav Yitzchok Berkowitz, <i>shlit”a</i>, got up and announced that these little stores have been there for years and are the complete source for <span lang="he" dir="rtl">פרנסה</span> of the <span lang="he" dir="rtl">בעלי חנויות</span>. “I cannot tell a person where to shop and spend his money, but those who do make it a point to keep the makolet going can use <span lang="he" dir="rtl">מעשר כספים</span> for the amount that they spent extra.”</p>'
+].join("");
+
 HYEW.sheets = [
   {
     id: "142", number: 142, year: "5787", date: "2026-12-10",
@@ -2111,5 +2139,11 @@ HYEW.sheets = [
     title: "…what types of פתילות / wicks are כשר to be used for נר חנוכה?",
     excerpt: "Are there any rules and regulations regarding what types of פתילות / wicks are כשר to be used for נר חנוכה? Also: the פשט in the מנהג of playing dreidel on Chanukah.",
     body: SHEET_100_BODY
+  },
+  {
+    id: "99", number: 99, year: "5786", date: "2025-12-05",
+    title: "…whether there is a הלכה that requires one to support a Jewish-owned business?",
+    excerpt: "Is there a הלכה that requires one to support a Jewish-owned business by purchasing either goods or services? If yes, how far does one need to go to give business to his fellow איד?",
+    body: SHEET_99_BODY
   }
 ];
