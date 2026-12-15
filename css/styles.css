@@ -487,6 +487,7 @@ body[data-paper="rail"] .cols {
   text-align: left;
 }
 .cols p { margin: 0 0 .7em; }
+.cols, .sheet-title { overflow-wrap: anywhere; } /* long URLs (e.g. No. 88) must not widen the sheet on phones */
 .cols h3 {
   font: 700 13px/1.2 "Frank Ruhl Libre", serif;
   letter-spacing: .14em;
