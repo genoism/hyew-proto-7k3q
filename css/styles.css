@@ -1657,3 +1657,6 @@ header.site { --hpad: 64px; }
 
 .topic-sheets { margin-top: 56px; }
 .topic-sheets .tg-h { margin-bottom: 0; }
+
+/* Hebrew words/short phrases with glossary tooltips keep the Hebrew styling (bold in the question). */
+dfn.gl.gl-he-word, .cols .q dfn.gl.gl-he-word { font-weight: inherit; font-style: inherit; }

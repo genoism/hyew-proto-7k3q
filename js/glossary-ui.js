@@ -39,6 +39,7 @@
   function words(s) { return s.split(/[\s\u00A0\-–]+/).filter(Boolean); }
   terms.forEach(function (e) {
     byId[e.id] = e;
+    if (e.hebrewOnly) return; /* Hebrew-word explanations are matched by scanHebrew only */
     [e.term].concat(e.variants || []).forEach(function (f) {
       var ws = words(f);
       var k0 = ws.map(strip).join(" "), k1 = ws.map(norm).join(" "), k2 = ws.map(function (w) { return skel(norm(w)); }).join(" ");
@@ -181,6 +182,52 @@
   window.addEventListener("scroll", place, { passive: true });
   window.addEventListener("resize", place);
 
-  H.gloss = { scan: scan, lookup: lookup, hide: hide };
-  scan(document);
+  /* ---------- Hebrew words and short phrases ----------
+   * Inline <span lang="he"> whose whole text (1–4 words) is a key in
+   * HYEW.hebrewGlossary gets the same dfn.gl tooltip as transliterated terms.
+   * Quoted blocks (.he-quote), spans holding citations/links, and spans the
+   * sheet already translates inline ("X / english") are left alone.
+   * The transcribed text is not changed; only a <dfn> wrapper is added. */
+  function heNorm(s) {
+    s = s.replace(/[\u0591-\u05C7]/g, "")
+      .replace(/[”“״]/g, '"').replace(/[’‘׳]/g, "'")
+      .replace(/^[\s,.:;!?()\-\u2013\u2014]+|[\s,.:;!?()\-\u2013\u2014]+$/g, "");
+    return s.replace(/\s+/g, " ").trim();
+  }
+  function scanHebrew(root) {
+    var map = H.hebrewGlossary;
+    if (!map) return;
+    var blockSeen = new WeakMap(), scopeSeen = {};
+    var spans = root.querySelectorAll('span[lang="he"]');
+    Array.prototype.forEach.call(spans, function (sp) {
+      if (sp.closest(".he-quote") || sp.querySelector("dfn,a")) return;
+      if (sp.closest(SKIP) && sp.closest(SKIP) !== root) return;
+      var text = sp.textContent;
+      if (!/[\u05D0-\u05EA]/.test(text) || /[A-Za-z0-9{}]/.test(text)) return;
+      var key = heNorm(text);
+      if (!key || key.split(" ").length > 4) return;
+      if (!Object.prototype.hasOwnProperty.call(map, key)) return;
+      var e = byId[map[key].id];
+      if (!e) return;
+      var nx = sp.nextSibling;
+      if (nx && nx.nodeType === 3 && /^\s*\//.test(nx.nodeValue)) return;
+      var block = sp.closest(BLOCK) || root;
+      var seen = cfg.once === "scope" ? scopeSeen : (blockSeen.get(block) || {});
+      blockSeen.set(block, seen);
+      if (cfg.once !== "all" && seen["he:" + key]) return;
+      seen["he:" + key] = 1;
+      var d = document.createElement("dfn");
+      d.className = "gl gl-he-word"; d.tabIndex = 0; d.setAttribute("data-gl", e.id);
+      while (sp.firstChild) d.appendChild(sp.firstChild);
+      sp.appendChild(d);
+    });
+  }
+  function scanAll(el) {
+    if (!el) return;
+    var roots = el.classList && el.classList.contains("gl-scope") ? [el] : el.querySelectorAll(".gl-scope");
+    Array.prototype.forEach.call(roots, function (r) { scanRoot(r); scanHebrew(r); });
+  }
+
+  H.gloss = { scan: scanAll, lookup: lookup, hide: hide };
+  scanAll(document);
 })();
