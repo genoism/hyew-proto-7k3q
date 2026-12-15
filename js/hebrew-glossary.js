@@ -6919,6 +6919,1950 @@ window.HYEW = window.HYEW || {};
   "he": "יום שני",
   "def": "The second day.",
   "hebrewOnly": true
+ },
+ {
+  "id": "he-divrei-chizuk",
+  "term": "divrei chizuk",
+  "variants": [],
+  "he": "דברי חיזוק",
+  "def": "Words of encouragement.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-gedolei-yisrael",
+  "term": "Gedolei Yisrael",
+  "variants": [],
+  "he": "גדולי ישראל",
+  "def": "The great Torah leaders of the Jewish people.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-abaye",
+  "term": "Abaye",
+  "variants": [],
+  "he": "אביי",
+  "def": "A leading Amora of the Talmud.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-rosh-yeshiva",
+  "term": "Rosh Yeshiva",
+  "variants": [],
+  "he": "ראש ישיבה",
+  "def": "The head of a yeshiva.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mesechta",
+  "term": "mesechta",
+  "variants": [],
+  "he": "מסכתא",
+  "def": "A tractate of the Talmud or Mishnah.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-makor",
+  "term": "makor",
+  "variants": [],
+  "he": "מקור",
+  "def": "A source.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-shlomo-hamelech",
+  "term": "Shlomo HaMelech",
+  "variants": [],
+  "he": "שלמה המלך",
+  "def": "King Solomon.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mesayem",
+  "term": "mesayem",
+  "variants": [],
+  "he": "מסיים",
+  "def": "One who completes (a tractate or sefer).",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-yom-tov",
+  "term": "Yom Tov",
+  "variants": [],
+  "he": "יו\"ט",
+  "def": "A festival day.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-chodesh-av",
+  "term": "Chodesh Av",
+  "variants": [],
+  "he": "חודש אב",
+  "def": "The month of Av.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-meforshim",
+  "term": "meforshim",
+  "variants": [],
+  "he": "מפרשים",
+  "def": "Commentators.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mitzvah-rabbah",
+  "term": "mitzvah rabbah",
+  "variants": [],
+  "he": "מצוה רבה",
+  "def": "A great mitzvah.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-siyumim",
+  "term": "siyumim",
+  "variants": [],
+  "he": "סיומים",
+  "def": "Completion celebrations (plural of siyum).",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-shisha-sidrei-mishnah",
+  "term": "shisha sidrei Mishnah",
+  "variants": [],
+  "he": "ששה סדרי משנה",
+  "def": "The six orders of the Mishnah.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-hadran",
+  "term": "hadran",
+  "variants": [],
+  "he": "הדרן",
+  "def": "The declaration recited upon completing a tractate, beginning \"Hadran alach\".",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-hadran-alach",
+  "term": "hadran alach",
+  "variants": [],
+  "he": "הדרן עלך",
+  "def": "\"We will return to you\" — the opening words of the hadran recited at a siyum.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-sefer-haeshkol",
+  "term": "Sefer HaEshkol",
+  "variants": [],
+  "he": "ספר האשכול",
+  "def": "A halachic work by the Raavad of Narbonne.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mesaymim",
+  "term": "mesaymim",
+  "variants": [],
+  "he": "מסיימים",
+  "def": "Those who complete (a tractate).",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-olam-haemes",
+  "term": "olam haemes",
+  "variants": [],
+  "he": "עולם האמת",
+  "def": "\"The world of truth\" — the World to Come.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-kevod-hatorah",
+  "term": "kevod haTorah",
+  "variants": [],
+  "he": "כבוד התורה",
+  "def": "Honor of the Torah.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-lilui-nishmaschem",
+  "term": "l'ilui nishmaschem",
+  "variants": [],
+  "he": "לעילוי נשמתכם",
+  "def": "\"For the elevation of your souls.\"",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-kiddush-shem-shamayim",
+  "term": "kiddush Shem Shamayim",
+  "variants": [],
+  "he": "קידוש שם שמים",
+  "def": "Sanctification of the Name of Heaven.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-shehasimcha-bimono",
+  "term": "shehasimcha bim'ono",
+  "variants": [],
+  "he": "שהשמחה במעונו",
+  "def": "\"In whose abode is joy\" — a phrase added to the bentching at certain celebrations.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-siyum-maseches",
+  "term": "siyum maseches",
+  "variants": [],
+  "he": "סיום מסכת",
+  "def": "The completion of a Talmudic tractate.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-maharshal",
+  "term": "Maharshal",
+  "variants": [],
+  "he": "מהרש\"ל",
+  "def": "Rabbi Shlomo Luria, a leading 16th-century posek.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-siyum-mesechta",
+  "term": "siyum mesechta",
+  "variants": [],
+  "he": "סיום מסכתא",
+  "def": "The completion of a Talmudic tractate.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-baolam-hazeh",
+  "term": "ba'olam hazeh",
+  "variants": [],
+  "he": "בעולם הזה",
+  "def": "In this world.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-simcha-sheleimah",
+  "term": "simcha sheleimah",
+  "variants": [],
+  "he": "שמחה שלמה",
+  "def": "Complete joy.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-talmud-torah",
+  "term": "Talmud Torah",
+  "variants": [],
+  "he": "תלמוד תורה",
+  "def": "Torah study.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-gedolah-mikol-hamitzvos",
+  "term": "gedolah mikol hamitzvos",
+  "variants": [],
+  "he": "גדולה מכל המצוות",
+  "def": "Greater than all the mitzvos.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-maseches-bava-kamma",
+  "term": "Maseches Bava Kamma",
+  "variants": [],
+  "he": "מסכת בבא קמא",
+  "def": "The Talmudic tractate Bava Kamma.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mitzvah-midrabbanan",
+  "term": "mitzvah mid'Rabbanan",
+  "variants": [],
+  "he": "מצוה מדרבנן",
+  "def": "A mitzvah of rabbinic origin.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-chodesh",
+  "term": "chodesh",
+  "variants": [],
+  "he": "חודש",
+  "def": "Month; the new month.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-birkas-hamitzvos",
+  "term": "birkas hamitzvos",
+  "variants": [],
+  "he": "ברכת המצות",
+  "def": "A blessing recited before performing a mitzvah.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-birkas-hashevach",
+  "term": "birkas hashevach",
+  "variants": [],
+  "he": "ברכת השבח",
+  "def": "A blessing of praise.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-molad",
+  "term": "molad",
+  "variants": [],
+  "he": "מולד",
+  "def": "The \"birth\" of the new moon, used to calculate the start of the month.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mekadesh-hachodesh",
+  "term": "mekadesh hachodesh",
+  "variants": [],
+  "he": "מקדש החודש",
+  "def": "\"Who sanctifies the month.\"",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-birkas-halevana",
+  "term": "birkas halevana",
+  "variants": [],
+  "he": "ברכת הלבנה",
+  "def": "The blessing recited over the new moon (Kiddush Levana).",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-kol-shekein",
+  "term": "kol shekein",
+  "variants": [],
+  "he": "כ\"ש",
+  "def": "All the more so.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-al-pi-hamekubalim",
+  "term": "al pi hamekubalim",
+  "variants": [],
+  "he": "על פי המקובלים",
+  "def": "According to the Kabbalists.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-al-pi-din",
+  "term": "al pi din",
+  "variants": [],
+  "he": "על פי דין",
+  "def": "According to the strict law.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-chashash",
+  "term": "chashash",
+  "variants": [],
+  "he": "חשש",
+  "def": "A concern.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mechadesh-chadashim",
+  "term": "mechadesh chadashim",
+  "variants": [],
+  "he": "מחדש חדשים",
+  "def": "\"Who renews the months.\"",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mizmorim",
+  "term": "mizmorim",
+  "variants": [],
+  "he": "מזמורים",
+  "def": "Psalms.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-bakashos",
+  "term": "bakashos",
+  "variants": [],
+  "he": "בקשות",
+  "def": "Requests; supplications.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-kkabbalas-pnei-hashechinah",
+  "term": "k'kabbalas pnei haShechinah",
+  "variants": [],
+  "he": "כקבלת פני השכינה",
+  "def": "Like receiving the presence of the Divine Presence.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-tachas-kipas-hashamayim",
+  "term": "tachas kipas hashamayim",
+  "variants": [],
+  "he": "תחת כיפת השמים",
+  "def": "Under the open sky.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-melech",
+  "term": "melech",
+  "variants": [],
+  "he": "מלך",
+  "def": "King.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-adam-chashuv",
+  "term": "adam chashuv",
+  "variants": [],
+  "he": "אדם חשוב",
+  "def": "An important person.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-tiferes-yisrael",
+  "term": "Tiferes Yisrael",
+  "variants": [],
+  "he": "תפארת ישראל",
+  "def": "A commentary on the Mishnah by Rabbi Yisrael Lipschutz.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-nega",
+  "term": "nega",
+  "variants": [],
+  "he": "נגע",
+  "def": "A tzaraas affliction.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-tzaraas",
+  "term": "tzaraas",
+  "variants": [],
+  "he": "צרעת",
+  "def": "The tzaraas affliction described in the Torah.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-ohr-sameach",
+  "term": "Ohr Sameach",
+  "variants": [],
+  "he": "אור שמח",
+  "def": "A commentary on the Rambam by Rabbi Meir Simcha of Dvinsk.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-tzafnas-paneach",
+  "term": "Tzafnas Paneach",
+  "variants": [],
+  "he": "צפנת פנח",
+  "def": "A work by Rabbi Yosef Rosen, the Rogatchover.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-suma",
+  "term": "suma",
+  "variants": [],
+  "he": "סומא",
+  "def": "A blind person.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mumim",
+  "term": "mumim",
+  "variants": [],
+  "he": "מומים",
+  "def": "Blemishes.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-eidim",
+  "term": "eidim",
+  "variants": [],
+  "he": "עדים",
+  "def": "Witnesses.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-parshas-zachor",
+  "term": "Parshas Zachor",
+  "variants": [],
+  "he": "פרשת זכור",
+  "def": "The Torah reading about remembering Amalek, read on the Shabbos before Purim.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-keriah-doraisa",
+  "term": "keriah d'Oraisa",
+  "variants": [],
+  "he": "קריאה דאורייתא",
+  "def": "A Torah reading required by Torah law.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-modeh-ani-lefanecha",
+  "term": "Modeh ani lefanecha",
+  "variants": [],
+  "he": "מודה אני לפניך",
+  "def": "\"I gratefully thank You\" — the opening words of Modeh Ani.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-hischadshus",
+  "term": "hischadshus",
+  "variants": [],
+  "he": "התחדשות",
+  "def": "Renewal.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-yehudim",
+  "term": "Yehudim",
+  "variants": [],
+  "he": "יהודים",
+  "def": "Jews.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-shoresh",
+  "term": "shoresh",
+  "variants": [],
+  "he": "שורש",
+  "def": "Root.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-sifrei-yirah-umussar",
+  "term": "sifrei yirah umussar",
+  "variants": [],
+  "he": "ספרי יראה ומוסר",
+  "def": "Books of awe of Heaven and ethical conduct.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-borei-olam",
+  "term": "Borei Olam",
+  "variants": [],
+  "he": "בורא עולם",
+  "def": "The Creator of the world.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-kamatz",
+  "term": "kamatz",
+  "variants": [],
+  "he": "קמץ",
+  "def": "The Hebrew vowel kamatz.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-elokai-neshamah",
+  "term": "Elokai neshamah",
+  "variants": [],
+  "he": "אלוקי נשמה",
+  "def": "The blessing thanking Hashem for the soul.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-nusach",
+  "term": "nusach",
+  "variants": [],
+  "he": "נוסח",
+  "def": "Version; wording.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-segol",
+  "term": "segol",
+  "variants": [],
+  "he": "סגול",
+  "def": "The Hebrew vowel segol.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-shelo-asani-goy",
+  "term": "shelo asani goy",
+  "variants": [],
+  "he": "שלא עשני גוי",
+  "def": "\"Who has not made me a non-Jew\" — one of the morning blessings.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-yaavetz",
+  "term": "Yaavetz",
+  "variants": [],
+  "he": "יעב\"ץ",
+  "def": "Rabbi Yaakov Emden.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-modeh-ani",
+  "term": "Modeh ani",
+  "variants": [],
+  "he": "מודה אני",
+  "def": "\"I gratefully thank\" — the prayer recited upon waking.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-shevach",
+  "term": "shevach",
+  "variants": [],
+  "he": "שבח",
+  "def": "Praise.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-hashem",
+  "term": "Hashem",
+  "variants": [],
+  "he": "השם",
+  "def": "\"The Name\" — Hashem.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-daled-amos",
+  "term": "daled amos",
+  "variants": [],
+  "he": "ד' אמות",
+  "def": "Four amos (cubits).",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-yisgaber-kaari",
+  "term": "yisgaber ka'ari",
+  "variants": [],
+  "he": "יתגבר כארי",
+  "def": "\"He should strengthen himself like a lion.\"",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-bnei-torah",
+  "term": "bnei Torah",
+  "variants": [],
+  "he": "בני תורה",
+  "def": "People devoted to Torah learning.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-shushan-purim",
+  "term": "Shushan Purim",
+  "variants": [],
+  "he": "שושן פורים",
+  "def": "The day Purim is celebrated in walled cities.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-ari",
+  "term": "ari",
+  "variants": [],
+  "he": "ארי",
+  "def": "Lion.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-avodas-hashem",
+  "term": "avodas Hashem",
+  "variants": [],
+  "he": "עבודת השם",
+  "def": "Service of Hashem.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-tzurat-hapesach",
+  "term": "tzurat hapesach",
+  "variants": [],
+  "he": "צורת הפתח",
+  "def": "\"The form of a doorway\" — an eruv structure of two posts and a crosspiece.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-reshut-hayachid",
+  "term": "reshut hayachid",
+  "variants": [],
+  "he": "רשות היחיד",
+  "def": "A private domain.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-lechayim",
+  "term": "lechayim",
+  "variants": [],
+  "he": "לחיים",
+  "def": "Posts of a tzuras hapesach (plural of lechi).",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-oneg-shabbos",
+  "term": "oneg Shabbos",
+  "variants": [],
+  "he": "עונג שבת",
+  "def": "The delight of Shabbos.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-tzuros-hapesach",
+  "term": "tzuros hapesach",
+  "variants": [],
+  "he": "צורות הפתח",
+  "def": "Doorway-shaped eruv structures (plural of tzuras hapesach).",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mechitzos",
+  "term": "mechitzos",
+  "variants": [],
+  "he": "מחיצות",
+  "def": "Partitions.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-tiltul-bshabbos",
+  "term": "tiltul b'Shabbos",
+  "variants": [],
+  "he": "טילטול בשבת",
+  "def": "Carrying on Shabbos.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-chiddushim",
+  "term": "chiddushim",
+  "variants": [],
+  "he": "חידושים",
+  "def": "Novel Torah insights.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-yesod",
+  "term": "yesod",
+  "variants": [],
+  "he": "יסוד",
+  "def": "Foundation; basis.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-halacha-lmoshe-misinai",
+  "term": "halacha l'Moshe miSinai",
+  "variants": [],
+  "he": "הלכה למשה מסיני",
+  "def": "A law given to Moshe at Sinai.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-lechi",
+  "term": "lechi",
+  "variants": [],
+  "he": "לחי",
+  "def": "A post used to form an eruv entrance.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-tefachim",
+  "term": "tefachim",
+  "variants": [],
+  "he": "טפחים",
+  "def": "Handbreadths.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-korah",
+  "term": "korah",
+  "variants": [],
+  "he": "קורה",
+  "def": "A crossbeam placed across an entrance in an eruv.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-ruach-metzuyah",
+  "term": "ruach metzuyah",
+  "variants": [],
+  "he": "רוח מצוייה",
+  "def": "An ordinary wind.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-parshas-bereishis",
+  "term": "Parshas Bereishis",
+  "variants": [],
+  "he": "פרשת בראשית",
+  "def": "The Torah portion Bereishis.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-baal-haturim",
+  "term": "Baal HaTurim",
+  "variants": [],
+  "he": "בעל הטורים",
+  "def": "Rabbi Yaakov ben Asher, author of the Tur and a commentary on the Torah.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-veileh-shemos-bnei-yisrael",
+  "term": "v'eileh shemos bnei Yisrael",
+  "variants": [],
+  "he": "ואלה שמות בני ישראל",
+  "def": "\"And these are the names of the children of Israel.\"",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-bereishis",
+  "term": "Bereishis",
+  "variants": [],
+  "he": "בראשית",
+  "def": "The first Torah portion.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-orchim",
+  "term": "orchim",
+  "variants": [],
+  "he": "אורחים",
+  "def": "Guests.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mashlim",
+  "term": "mashlim",
+  "variants": [],
+  "he": "משלים",
+  "def": "Completes.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-sichah",
+  "term": "sichah",
+  "variants": [],
+  "he": "שיחה",
+  "def": "Conversation.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-peirush-rashi",
+  "term": "peirush Rashi",
+  "variants": [],
+  "he": "פירוש רש\"י",
+  "def": "Rashi's commentary.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-ksidran",
+  "term": "k'sidran",
+  "variants": [],
+  "he": "כסדרן",
+  "def": "In their proper order.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-im-hatzibbur",
+  "term": "im hatzibbur",
+  "variants": [],
+  "he": "עם הציבור",
+  "def": "Together with the congregation.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-simchas-torah",
+  "term": "Simchas Torah",
+  "variants": [],
+  "he": "שמחת תורה",
+  "def": "The festival of Simchas Torah.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-tashlumin-btefillah",
+  "term": "tashlumin b'tefillah",
+  "variants": [],
+  "he": "תשלומים בתפילה",
+  "def": "Making up a missed prayer.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-lechem-chamudos",
+  "term": "Lechem Chamudos",
+  "variants": [],
+  "he": "לחם חמודות",
+  "def": "A commentary on the Rosh by Rabbi Yom Tov Lipmann Heller.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-sidrah",
+  "term": "sidrah",
+  "variants": [],
+  "he": "סדרה",
+  "def": "A Torah portion.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mahalach",
+  "term": "mahalach",
+  "variants": [],
+  "he": "מהלך",
+  "def": "An approach; a way of understanding.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-keriah",
+  "term": "keriah",
+  "variants": [],
+  "he": "קריאה",
+  "def": "Reading.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-targum",
+  "term": "Targum",
+  "variants": [],
+  "he": "תרגום",
+  "def": "The Aramaic translation of the Torah.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mikra",
+  "term": "mikra",
+  "variants": [],
+  "he": "מקרא",
+  "def": "The text of the Torah.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-hakpadah",
+  "term": "hakpadah",
+  "variants": [],
+  "he": "הקפדה",
+  "def": "Being particular.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-emes-lyaakov",
+  "term": "Emes L'Yaakov",
+  "variants": [],
+  "he": "אמת ליעקב",
+  "def": "A work by Rabbi Yaakov Kamenetsky.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-shelo-ksidran",
+  "term": "shelo k'sidran",
+  "variants": [],
+  "he": "שלא כסדרן",
+  "def": "Not in their proper order.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-nisgayer",
+  "term": "nisgayer",
+  "variants": [],
+  "he": "נתגייר",
+  "def": "Converted to Judaism.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-limud",
+  "term": "limud",
+  "variants": [],
+  "he": "לימוד",
+  "def": "Learning; study.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-baki-bmikra",
+  "term": "baki b'mikra",
+  "variants": [],
+  "he": "בקי במקרא",
+  "def": "Proficient in the text of the Torah.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-bkatnuso",
+  "term": "b'katnuso",
+  "variants": [],
+  "he": "בקטנותו",
+  "def": "In his childhood.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-baal-emes-lyaakov",
+  "term": "baal Emes L'Yaakov",
+  "variants": [],
+  "he": "בעל אמת ליעקב",
+  "def": "The author of Emes L'Yaakov (Rabbi Yaakov Kamenetsky).",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-lulav",
+  "term": "lulav",
+  "variants": [],
+  "he": "לולב",
+  "def": "The palm branch, one of the four species.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-yedios",
+  "term": "yedios",
+  "variants": [],
+  "he": "ידיעות",
+  "def": "Knowledge.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-sugyos",
+  "term": "sugyos",
+  "variants": [],
+  "he": "סוגיות",
+  "def": "Talmudic discussions.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-daled-minim",
+  "term": "daled minim",
+  "variants": [],
+  "he": "ד' מינים",
+  "def": "The four species taken on Sukkos.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-chaveirim",
+  "term": "chaveirim",
+  "variants": [],
+  "he": "חברים",
+  "def": "Friends; colleagues.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-shuk",
+  "term": "shuk",
+  "variants": [],
+  "he": "שוק",
+  "def": "Market.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-pesulim",
+  "term": "pesulim",
+  "variants": [],
+  "he": "פסולים",
+  "def": "Invalid (plural).",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mishnah",
+  "term": "Mishnah",
+  "variants": [],
+  "he": "משנה",
+  "def": "The Mishnah.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-lulavim",
+  "term": "lulavim",
+  "variants": [],
+  "he": "לולבים",
+  "def": "Lulavim (plural of lulav).",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mochrim",
+  "term": "mochrim",
+  "variants": [],
+  "he": "מוכרים",
+  "def": "Sellers.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-akum-kmagal",
+  "term": "akum k'magal",
+  "variants": [],
+  "he": "עקום כמגל",
+  "def": "Bent like a sickle.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-gimel-minim",
+  "term": "gimel minim",
+  "variants": [],
+  "he": "ג' מינים",
+  "def": "Three species.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-shaarei-teshuvah-2",
+  "term": "Shaarei Teshuvah",
+  "variants": [],
+  "he": "שערי תשובה",
+  "def": "A commentary printed alongside the Shulchan Aruch.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-chida",
+  "term": "Chida",
+  "variants": [],
+  "he": "חידא",
+  "def": "Rabbi Chaim Yosef David Azulai.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-derech-beriaso",
+  "term": "derech beriaso",
+  "variants": [],
+  "he": "דרך ברייתו",
+  "def": "The way it grows naturally.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-kmagal",
+  "term": "k'magal",
+  "variants": [],
+  "he": "כמגל",
+  "def": "Like a sickle.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mumchim",
+  "term": "mumchim",
+  "variants": [],
+  "he": "מומחים",
+  "def": "Experts.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-rov-acharonim",
+  "term": "rov acharonim",
+  "variants": [],
+  "he": "רוב אחרונים",
+  "def": "Most of the later authorities.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-gedolim",
+  "term": "gedolim",
+  "variants": [],
+  "he": "גדולים",
+  "def": "Great Torah authorities.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-nizhar",
+  "term": "nizhar",
+  "variants": [],
+  "he": "נזהר",
+  "def": "Careful.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-shidrah",
+  "term": "shidrah",
+  "variants": [],
+  "he": "שדרה",
+  "def": "The spine (of the lulav).",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-sechorah",
+  "term": "sechorah",
+  "variants": [],
+  "he": "סחורה",
+  "def": "Merchandise.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-minim",
+  "term": "minim",
+  "variants": [],
+  "he": "מינים",
+  "def": "Species.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-hadar",
+  "term": "hadar",
+  "variants": [],
+  "he": "הדר",
+  "def": "Beautiful; the requirement of beauty for the four species.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-rishon-lcheshbon-avonos",
+  "term": "rishon l'cheshbon avonos",
+  "variants": [],
+  "he": "ראשון לחשבון עוונות",
+  "def": "\"The first day for the reckoning of sins\" — the first day of Sukkos.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mitzvos-hachag",
+  "term": "mitzvos hachag",
+  "variants": [],
+  "he": "מצות החג",
+  "def": "The mitzvos of the festival.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-osek",
+  "term": "osek",
+  "variants": [],
+  "he": "עוסק",
+  "def": "Engaged (in).",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-kitrug",
+  "term": "kitrug",
+  "variants": [],
+  "he": "קיטרוג",
+  "def": "Prosecution (before the heavenly court).",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-maror",
+  "term": "maror",
+  "variants": [],
+  "he": "מרור",
+  "def": "Bitter herbs eaten at the Pesach Seder.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-hadassim",
+  "term": "hadassim",
+  "variants": [],
+  "he": "הדסים",
+  "def": "Myrtle branches, one of the four species.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-geder",
+  "term": "geder",
+  "variants": [],
+  "he": "גדר",
+  "def": "Definition; category.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-toraso-umnuso",
+  "term": "Toraso umnuso",
+  "variants": [],
+  "he": "תורתו אומנתו",
+  "def": "One whose occupation is Torah study.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mehudarim",
+  "term": "mehudarim",
+  "variants": [],
+  "he": "מהודרים",
+  "def": "Beautifully performed or chosen (plural of mehudar).",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mehudar-al-pi-din",
+  "term": "mehudar al pi din",
+  "variants": [],
+  "he": "מהודר על פי דין",
+  "def": "Mehudar according to the strict law.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-maseches-moed-kattan",
+  "term": "Maseches Moed Kattan",
+  "variants": [],
+  "he": "מסכת מועד קטן",
+  "def": "The Talmudic tractate Moed Kattan.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-perek",
+  "term": "perek",
+  "variants": [],
+  "he": "פרק",
+  "def": "A chapter.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-hilchos-aveilus",
+  "term": "hilchos aveilus",
+  "variants": [],
+  "he": "הלכות אבלות",
+  "def": "The laws of mourning.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-gavra-kapdana-ana",
+  "term": "gavra kapdana ana",
+  "variants": [],
+  "he": "גברא קפדנא אנא",
+  "def": "\"I am a sensitive (particular) person.\"",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mitzvos",
+  "term": "mitzvos",
+  "variants": [],
+  "he": "מצוות",
+  "def": "Commandments.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-meis-mitzvah",
+  "term": "meis mitzvah",
+  "variants": [],
+  "he": "מת מצוה",
+  "def": "A mitzvah that has no one to perform it (literally, an unattended corpse).",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-perek-mi-shemeis",
+  "term": "perek Mi shemeis",
+  "variants": [],
+  "he": "פרק מי שמת",
+  "def": "The chapter \"Mi shemeis\" in tractate Bava Basra.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-bchaburah",
+  "term": "b'chaburah",
+  "variants": [],
+  "he": "בחבורה",
+  "def": "In a group.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-gedolei-rishonim",
+  "term": "gedolei Rishonim",
+  "variants": [],
+  "he": "גדולי ראשונים",
+  "def": "The great early authorities.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-avel",
+  "term": "avel",
+  "variants": [],
+  "he": "אבל",
+  "def": "A mourner.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-chasam-sofer",
+  "term": "Chasam Sofer",
+  "variants": [],
+  "he": "חתם סופר",
+  "def": "Rabbi Moshe Sofer, a leading 19th-century authority.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-kollelim",
+  "term": "kollelim",
+  "variants": [],
+  "he": "כוללים",
+  "def": "Kollels.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-sakanah",
+  "term": "sakanah",
+  "variants": [],
+  "he": "סכנה",
+  "def": "Danger.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-olam",
+  "term": "olam",
+  "variants": [],
+  "he": "עולם",
+  "def": "The world; people in general.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-kevutzah",
+  "term": "kevutzah",
+  "variants": [],
+  "he": "קבוצה",
+  "def": "A group.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-chaburah",
+  "term": "chaburah",
+  "variants": [],
+  "he": "חבורה",
+  "def": "A group.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-moed-kattan",
+  "term": "Moed Kattan",
+  "variants": [],
+  "he": "מועד קטן",
+  "def": "The Talmudic tractate Moed Kattan.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-maseches-gittin",
+  "term": "Maseches Gittin",
+  "variants": [],
+  "he": "מסכת גיטין",
+  "def": "The Talmudic tractate Gittin.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-yevamos",
+  "term": "Yevamos",
+  "variants": [],
+  "he": "יבמות",
+  "def": "The Talmudic tractate Yevamos.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-kollel",
+  "term": "kollel",
+  "variants": [],
+  "he": "כולל",
+  "def": "A kollel, where married men study Torah.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-tzedakah-tatzil-mimaves",
+  "term": "tzedakah tatzil mimaves",
+  "variants": [],
+  "he": "צדקה תציל ממות",
+  "def": "\"Charity saves from death.\"",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-maggidei-shiurim",
+  "term": "maggidei shiurim",
+  "variants": [],
+  "he": "מגידי שיעורים",
+  "def": "Lecturers who give Torah classes.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-daf-yomi",
+  "term": "Daf Yomi",
+  "variants": [],
+  "he": "דף היומי",
+  "def": "The daily page of Talmud studied worldwide.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-chofetz-chaim",
+  "term": "Chofetz Chaim",
+  "variants": [],
+  "he": "חפץ חיים",
+  "def": "Rabbi Yisrael Meir Kagan, author of the Chofetz Chaim and Mishnah Berurah.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-tekufah",
+  "term": "tekufah",
+  "variants": [],
+  "he": "תקופה",
+  "def": "A period of time.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-niftar",
+  "term": "niftar",
+  "variants": [],
+  "he": "נפטר",
+  "def": "Passed away.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-bnei-hayeshiva",
+  "term": "bnei hayeshiva",
+  "variants": [],
+  "he": "בני הישיבה",
+  "def": "The yeshiva students.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-cheshbon-hanefesh",
+  "term": "cheshbon hanefesh",
+  "variants": [],
+  "he": "חשבון הנפש",
+  "def": "A spiritual accounting.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-malach-hamaves",
+  "term": "malach hamaves",
+  "variants": [],
+  "he": "מלאך המות",
+  "def": "The Angel of Death.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-selichos",
+  "term": "Selichos",
+  "variants": [],
+  "he": "סליחות",
+  "def": "Penitential prayers recited before and during the Yamim Noraim.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-kevod-hatzibbur",
+  "term": "kevod hatzibbur",
+  "variants": [],
+  "he": "כבוד הציבור",
+  "def": "Honor of the congregation.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-likuva",
+  "term": "l'ikuva",
+  "variants": [],
+  "he": "לעיכובא",
+  "def": "Indispensable; essential for validity.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-ashmurah-shelishis",
+  "term": "ashmurah shelishis",
+  "variants": [],
+  "he": "אשמורה שלישית",
+  "def": "The third watch of the night.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-ashmoros",
+  "term": "ashmoros",
+  "variants": [],
+  "he": "אשמורות",
+  "def": "Watches of the night.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-shirah",
+  "term": "shirah",
+  "variants": [],
+  "he": "שירה",
+  "def": "Song.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-ashmurah",
+  "term": "ashmurah",
+  "variants": [],
+  "he": "אשמורה",
+  "def": "A watch of the night.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-alos-hashachar",
+  "term": "alos hashachar",
+  "variants": [],
+  "he": "עלות השחר",
+  "def": "Dawn.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-misheyakir",
+  "term": "misheyakir",
+  "variants": [],
+  "he": "משיכיר",
+  "def": "The time in the morning when one can recognize an acquaintance.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-bishas-tefillah",
+  "term": "bish'as tefillah",
+  "variants": [],
+  "he": "בשעת תפילה",
+  "def": "At the time of prayer.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-yud-gimel-middos",
+  "term": "yud-gimel middos",
+  "variants": [],
+  "he": "י\"ג מידות",
+  "def": "The Thirteen Attributes of Mercy.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-shivas-haminim",
+  "term": "shivas haminim",
+  "variants": [],
+  "he": "שבעת המינים",
+  "def": "The seven species for which the Land of Israel is praised.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-maharil",
+  "term": "Maharil",
+  "variants": [],
+  "he": "מהריל",
+  "def": "Rabbi Yaakov Moelin, a leading medieval Ashkenazic authority.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-birkas-haeitz",
+  "term": "birkas ha'eitz",
+  "variants": [],
+  "he": "ברכת העץ",
+  "def": "The blessing \"borei pri ha'eitz.\"",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-kedimah",
+  "term": "kedimah",
+  "variants": [],
+  "he": "קדימה",
+  "def": "Precedence.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-zayin-minim",
+  "term": "zayin minim",
+  "variants": [],
+  "he": "ז' מינים",
+  "def": "The seven species.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-chaviv",
+  "term": "chaviv",
+  "variants": [],
+  "he": "חביב",
+  "def": "Preferred; beloved.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mashma",
+  "term": "mashma",
+  "variants": [],
+  "he": "משמע",
+  "def": "Implied.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-meyashiv",
+  "term": "meyashiv",
+  "variants": [],
+  "he": "מיישב",
+  "def": "Reconcile; resolve.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-biur-halacha",
+  "term": "Biur Halacha",
+  "variants": [],
+  "he": "ביאור הלכה",
+  "def": "A section of the Mishnah Berurah with extended discussion.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-seder-kedimah",
+  "term": "seder kedimah",
+  "variants": [],
+  "he": "סדר קדימה",
+  "def": "The order of precedence (in blessings).",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-borei-minei-mezonos",
+  "term": "borei minei mezonos",
+  "variants": [],
+  "he": "בורא מיני מזונות",
+  "def": "The blessing recited over foods made from grain.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-chashuv",
+  "term": "chashuv",
+  "variants": [],
+  "he": "חשוב",
+  "def": "Important; significant.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-tamar",
+  "term": "tamar",
+  "variants": [],
+  "he": "תמר",
+  "def": "Date.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-siman-bracha",
+  "term": "siman bracha",
+  "variants": [],
+  "he": "סימן ברכה",
+  "def": "A sign of blessing.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-hanaas-achilah",
+  "term": "hanaas achilah",
+  "variants": [],
+  "he": "הנאת אכילה",
+  "def": "The enjoyment of eating.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-tapuach",
+  "term": "tapuach",
+  "variants": [],
+  "he": "תפוח",
+  "def": "Apple.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-machria",
+  "term": "machria",
+  "variants": [],
+  "he": "מכריע",
+  "def": "Decisive.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-ribbis",
+  "term": "ribbis",
+  "variants": [],
+  "he": "רבית",
+  "def": "Interest charged on a loan, which is forbidden.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-ribbis-devarim",
+  "term": "ribbis devarim",
+  "variants": [],
+  "he": "רבית דברים",
+  "def": "Interest consisting of words, such as praise or thanks to a lender.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-afilu-dibbur-assur",
+  "term": "afilu dibbur assur",
+  "variants": [],
+  "he": "אפילו דבור אסור",
+  "def": "\"Even speech is forbidden.\"",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-malveh",
+  "term": "malveh",
+  "variants": [],
+  "he": "מלווה",
+  "def": "The lender.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-halvaah",
+  "term": "halva'ah",
+  "variants": [],
+  "he": "הלוואה",
+  "def": "A loan.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-loveh",
+  "term": "loveh",
+  "variants": [],
+  "he": "לוה",
+  "def": "The borrower.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-metzaded",
+  "term": "metzaded",
+  "variants": [],
+  "he": "מצדד",
+  "def": "Inclined (to a view).",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-umdena",
+  "term": "umdena",
+  "variants": [],
+  "he": "אומדנא",
+  "def": "An assessment of intent based on circumstances.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-malveh-2",
+  "term": "malveh",
+  "variants": [],
+  "he": "מלוה",
+  "def": "The lender.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-todah",
+  "term": "todah",
+  "variants": [],
+  "he": "תודה",
+  "def": "Thanks.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mamash-chasalta-osi",
+  "term": "mamash chasalta osi",
+  "variants": [],
+  "he": "ממש חסלת אותי",
+  "def": "\"You really saved me\" (Yiddish expression of thanks).",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-alfei-todos",
+  "term": "alfei todos",
+  "variants": [],
+  "he": "אלפי תודות",
+  "def": "\"Thousands of thanks.\"",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-ragil",
+  "term": "ragil",
+  "variants": [],
+  "he": "רגיל",
+  "def": "Accustomed.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-bgeder-bizayon",
+  "term": "b'geder bizayon",
+  "variants": [],
+  "he": "בגדר בזיון",
+  "def": "In the category of disgrace.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-tircha",
+  "term": "tircha",
+  "variants": [],
+  "he": "טירחה",
+  "def": "Effort; bother.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-chesed",
+  "term": "chesed",
+  "variants": [],
+  "he": "חסד",
+  "def": "Kindness.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mashgiach",
+  "term": "mashgiach",
+  "variants": [],
+  "he": "משגיח",
+  "def": "The spiritual supervisor of a yeshiva.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-beged",
+  "term": "beged",
+  "variants": [],
+  "he": "בגד",
+  "def": "Garment.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-nireh-kmesaken",
+  "term": "nireh k'mesaken",
+  "variants": [],
+  "he": "נראה כמתקן",
+  "def": "Appears as if one is fixing or improving.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-makeh-bpatish",
+  "term": "makeh b'patish",
+  "variants": [],
+  "he": "מכה בפטיש",
+  "def": "The melacha of completing a utensil.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-tikkun",
+  "term": "tikkun",
+  "variants": [],
+  "he": "תיקון",
+  "def": "Fixing; improvement.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mistapek-bazeh",
+  "term": "mistapek bazeh",
+  "variants": [],
+  "he": "מסתפק בזה",
+  "def": "Uncertain about this.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-raaviah",
+  "term": "Raaviah",
+  "variants": [],
+  "he": "ראבי\"ה",
+  "def": "Rabbi Eliezer ben Yoel HaLevi, a medieval German authority.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-hachanah",
+  "term": "hachanah",
+  "variants": [],
+  "he": "הכנה",
+  "def": "Preparation.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-kematim-vseder-kipul",
+  "term": "kematim v'seder kipul",
+  "variants": [],
+  "he": "קמטים וסדר קיפול",
+  "def": "Creases and a folding pattern.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-kimat",
+  "term": "kimat",
+  "variants": [],
+  "he": "כמעט",
+  "def": "Almost.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-adam-gadol",
+  "term": "adam gadol",
+  "variants": [],
+  "he": "אדם גדול",
+  "def": "A great person; a Torah scholar.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-tzurah-meyuchedes",
+  "term": "tzurah meyuchedes",
+  "variants": [],
+  "he": "צורה מיוחדת",
+  "def": "A special shape.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-tikkun-mana",
+  "term": "tikkun mana",
+  "variants": [],
+  "he": "תיקון מנא",
+  "def": "Fixing or completing a utensil.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mesaken",
+  "term": "mesaken",
+  "variants": [],
+  "he": "מתקן",
+  "def": "Fixing.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-taamei-haminhagim",
+  "term": "Taamei HaMinhagim",
+  "variants": [],
+  "he": "טעמי המנהגים",
+  "def": "A work explaining the reasons for customs.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-klipos",
+  "term": "klipos",
+  "variants": [],
+  "he": "קליפות",
+  "def": "Spiritual husks; forces of impurity.",
+  "hebrewOnly": true
  }
 ];
   extra.forEach(function (e) { T.push(e); });
@@ -9727,6 +11671,747 @@ window.HYEW = window.HYEW || {};
 },
 "יום שני": {
 "id": "he-yom-sheini"
+},
+"דברי חיזוק": {
+"id": "he-divrei-chizuk"
+},
+"גדולי ישראל": {
+"id": "he-gedolei-yisrael"
+},
+"אביי": {
+"id": "he-abaye"
+},
+"ראש ישיבה": {
+"id": "he-rosh-yeshiva"
+},
+"מסכתא": {
+"id": "he-mesechta"
+},
+"מקור": {
+"id": "he-makor"
+},
+"שלמה המלך": {
+"id": "he-shlomo-hamelech"
+},
+"מסיים": {
+"id": "he-mesayem"
+},
+"יו\"ט": {
+"id": "he-yom-tov"
+},
+"חודש אב": {
+"id": "he-chodesh-av"
+},
+"מפרשים": {
+"id": "he-meforshim"
+},
+"מצוה רבה": {
+"id": "he-mitzvah-rabbah"
+},
+"סיומים": {
+"id": "he-siyumim"
+},
+"ששה סדרי משנה": {
+"id": "he-shisha-sidrei-mishnah"
+},
+"הדרן": {
+"id": "he-hadran"
+},
+"הדרן עלך": {
+"id": "he-hadran-alach"
+},
+"ספר האשכול": {
+"id": "he-sefer-haeshkol"
+},
+"מסיימים": {
+"id": "he-mesaymim"
+},
+"עולם האמת": {
+"id": "he-olam-haemes"
+},
+"כבוד התורה": {
+"id": "he-kevod-hatorah"
+},
+"לעילוי נשמתכם": {
+"id": "he-lilui-nishmaschem"
+},
+"קידוש שם שמים": {
+"id": "he-kiddush-shem-shamayim"
+},
+"שהשמחה במעונו": {
+"id": "he-shehasimcha-bimono"
+},
+"סיום מסכת": {
+"id": "he-siyum-maseches"
+},
+"מהרש\"ל": {
+"id": "he-maharshal"
+},
+"סיום מסכתא": {
+"id": "he-siyum-mesechta"
+},
+"בעולם הזה": {
+"id": "he-baolam-hazeh"
+},
+"שמחה שלמה": {
+"id": "he-simcha-sheleimah"
+},
+"תלמוד תורה": {
+"id": "he-talmud-torah"
+},
+"גדולה מכל המצוות": {
+"id": "he-gedolah-mikol-hamitzvos"
+},
+"מסכת בבא קמא": {
+"id": "he-maseches-bava-kamma"
+},
+"מצוה מדרבנן": {
+"id": "he-mitzvah-midrabbanan"
+},
+"חודש": {
+"id": "he-chodesh"
+},
+"ברכת המצות": {
+"id": "he-birkas-hamitzvos"
+},
+"ברכת השבח": {
+"id": "he-birkas-hashevach"
+},
+"מולד": {
+"id": "he-molad"
+},
+"מקדש החודש": {
+"id": "he-mekadesh-hachodesh"
+},
+"ברכת הלבנה": {
+"id": "he-birkas-halevana"
+},
+"כ\"ש": {
+"id": "he-kol-shekein"
+},
+"על פי המקובלים": {
+"id": "he-al-pi-hamekubalim"
+},
+"על פי דין": {
+"id": "he-al-pi-din"
+},
+"חשש": {
+"id": "he-chashash"
+},
+"מחדש חדשים": {
+"id": "he-mechadesh-chadashim"
+},
+"מזמורים": {
+"id": "he-mizmorim"
+},
+"בקשות": {
+"id": "he-bakashos"
+},
+"כקבלת פני השכינה": {
+"id": "he-kkabbalas-pnei-hashechinah"
+},
+"תחת כיפת השמים": {
+"id": "he-tachas-kipas-hashamayim"
+},
+"מלך": {
+"id": "he-melech"
+},
+"אדם חשוב": {
+"id": "he-adam-chashuv"
+},
+"תפארת ישראל": {
+"id": "he-tiferes-yisrael"
+},
+"נגע": {
+"id": "he-nega"
+},
+"צרעת": {
+"id": "he-tzaraas"
+},
+"אור שמח": {
+"id": "he-ohr-sameach"
+},
+"צפנת פנח": {
+"id": "he-tzafnas-paneach"
+},
+"סומא": {
+"id": "he-suma"
+},
+"מומים": {
+"id": "he-mumim"
+},
+"עדים": {
+"id": "he-eidim"
+},
+"פרשת זכור": {
+"id": "he-parshas-zachor"
+},
+"קריאה דאורייתא": {
+"id": "he-keriah-doraisa"
+},
+"מודה אני לפניך": {
+"id": "he-modeh-ani-lefanecha"
+},
+"התחדשות": {
+"id": "he-hischadshus"
+},
+"יהודים": {
+"id": "he-yehudim"
+},
+"שורש": {
+"id": "he-shoresh"
+},
+"ספרי יראה ומוסר": {
+"id": "he-sifrei-yirah-umussar"
+},
+"בורא עולם": {
+"id": "he-borei-olam"
+},
+"קמץ": {
+"id": "he-kamatz"
+},
+"אלוקי נשמה": {
+"id": "he-elokai-neshamah"
+},
+"נוסח": {
+"id": "he-nusach"
+},
+"סגול": {
+"id": "he-segol"
+},
+"שלא עשני גוי": {
+"id": "he-shelo-asani-goy"
+},
+"יעב\"ץ": {
+"id": "he-yaavetz"
+},
+"מודה אני": {
+"id": "he-modeh-ani"
+},
+"שבח": {
+"id": "he-shevach"
+},
+"השם": {
+"id": "he-hashem"
+},
+"ד' אמות": {
+"id": "he-daled-amos"
+},
+"יתגבר כארי": {
+"id": "he-yisgaber-kaari"
+},
+"בני תורה": {
+"id": "he-bnei-torah"
+},
+"שושן פורים": {
+"id": "he-shushan-purim"
+},
+"ארי": {
+"id": "he-ari"
+},
+"עבודת השם": {
+"id": "he-avodas-hashem"
+},
+"צורת הפתח": {
+"id": "he-tzurat-hapesach"
+},
+"רשות היחיד": {
+"id": "he-reshut-hayachid"
+},
+"לחיים": {
+"id": "he-lechayim"
+},
+"עירוב": {
+"id": "eruv"
+},
+"עונג שבת": {
+"id": "he-oneg-shabbos"
+},
+"צורות הפתח": {
+"id": "he-tzuros-hapesach"
+},
+"מחיצות": {
+"id": "he-mechitzos"
+},
+"טילטול בשבת": {
+"id": "he-tiltul-bshabbos"
+},
+"חידושים": {
+"id": "he-chiddushim"
+},
+"יסוד": {
+"id": "he-yesod"
+},
+"הלכה למשה מסיני": {
+"id": "he-halacha-lmoshe-misinai"
+},
+"לחי": {
+"id": "he-lechi"
+},
+"טפחים": {
+"id": "he-tefachim"
+},
+"קורה": {
+"id": "he-korah"
+},
+"רוח מצוייה": {
+"id": "he-ruach-metzuyah"
+},
+"פרשת בראשית": {
+"id": "he-parshas-bereishis"
+},
+"בעל הטורים": {
+"id": "he-baal-haturim"
+},
+"ואלה שמות בני ישראל": {
+"id": "he-veileh-shemos-bnei-yisrael"
+},
+"בראשית": {
+"id": "he-bereishis"
+},
+"אורחים": {
+"id": "he-orchim"
+},
+"משלים": {
+"id": "he-mashlim"
+},
+"שיחה": {
+"id": "he-sichah"
+},
+"פירוש רש\"י": {
+"id": "he-peirush-rashi"
+},
+"כסדרן": {
+"id": "he-ksidran"
+},
+"עם הציבור": {
+"id": "he-im-hatzibbur"
+},
+"שמחת תורה": {
+"id": "he-simchas-torah"
+},
+"תשלומים בתפילה": {
+"id": "he-tashlumin-btefillah"
+},
+"לחם חמודות": {
+"id": "he-lechem-chamudos"
+},
+"סדרה": {
+"id": "he-sidrah"
+},
+"מהלך": {
+"id": "he-mahalach"
+},
+"קריאה": {
+"id": "he-keriah"
+},
+"תרגום": {
+"id": "he-targum"
+},
+"מקרא": {
+"id": "he-mikra"
+},
+"הקפדה": {
+"id": "he-hakpadah"
+},
+"עליה": {
+"id": "aliyah"
+},
+"אמת ליעקב": {
+"id": "he-emes-lyaakov"
+},
+"שלא כסדרן": {
+"id": "he-shelo-ksidran"
+},
+"נתגייר": {
+"id": "he-nisgayer"
+},
+"לימוד": {
+"id": "he-limud"
+},
+"בקי במקרא": {
+"id": "he-baki-bmikra"
+},
+"בקטנותו": {
+"id": "he-bkatnuso"
+},
+"בעל אמת ליעקב": {
+"id": "he-baal-emes-lyaakov"
+},
+"לולב": {
+"id": "he-lulav"
+},
+"ידיעות": {
+"id": "he-yedios"
+},
+"סוגיות": {
+"id": "he-sugyos"
+},
+"שימוש": {
+"id": "shimush"
+},
+"ד' מינים": {
+"id": "he-daled-minim"
+},
+"חברים": {
+"id": "he-chaveirim"
+},
+"שוק": {
+"id": "he-shuk"
+},
+"פסולים": {
+"id": "he-pesulim"
+},
+"משנה": {
+"id": "he-mishnah"
+},
+"לולבים": {
+"id": "he-lulavim"
+},
+"מוכרים": {
+"id": "he-mochrim"
+},
+"עקום כמגל": {
+"id": "he-akum-kmagal"
+},
+"ג' מינים": {
+"id": "he-gimel-minim"
+},
+"שערי תשובה": {
+"id": "he-shaarei-teshuvah-2"
+},
+"חידא": {
+"id": "he-chida"
+},
+"דרך ברייתו": {
+"id": "he-derech-beriaso"
+},
+"כמגל": {
+"id": "he-kmagal"
+},
+"מומחים": {
+"id": "he-mumchim"
+},
+"רוב אחרונים": {
+"id": "he-rov-acharonim"
+},
+"גדולים": {
+"id": "he-gedolim"
+},
+"נזהר": {
+"id": "he-nizhar"
+},
+"שדרה": {
+"id": "he-shidrah"
+},
+"סחורה": {
+"id": "he-sechorah"
+},
+"מינים": {
+"id": "he-minim"
+},
+"הדר": {
+"id": "he-hadar"
+},
+"ראשון לחשבון עוונות": {
+"id": "he-rishon-lcheshbon-avonos"
+},
+"מצות החג": {
+"id": "he-mitzvos-hachag"
+},
+"עוסק": {
+"id": "he-osek"
+},
+"קיטרוג": {
+"id": "he-kitrug"
+},
+"מרור": {
+"id": "he-maror"
+},
+"הדסים": {
+"id": "he-hadassim"
+},
+"גדר": {
+"id": "he-geder"
+},
+"תורתו אומנתו": {
+"id": "he-toraso-umnuso"
+},
+"מהודרים": {
+"id": "he-mehudarim"
+},
+"מהודר על פי דין": {
+"id": "he-mehudar-al-pi-din"
+},
+"מסכת מועד קטן": {
+"id": "he-maseches-moed-kattan"
+},
+"פרק": {
+"id": "he-perek"
+},
+"הלכות אבלות": {
+"id": "he-hilchos-aveilus"
+},
+"גברא קפדנא אנא": {
+"id": "he-gavra-kapdana-ana"
+},
+"מצוות": {
+"id": "he-mitzvos"
+},
+"מת מצוה": {
+"id": "he-meis-mitzvah"
+},
+"פרק מי שמת": {
+"id": "he-perek-mi-shemeis"
+},
+"בחבורה": {
+"id": "he-bchaburah"
+},
+"גדולי ראשונים": {
+"id": "he-gedolei-rishonim"
+},
+"אבל": {
+"id": "he-avel"
+},
+"חתם סופר": {
+"id": "he-chasam-sofer"
+},
+"כוללים": {
+"id": "he-kollelim"
+},
+"אבלות": {
+"id": "aveilus"
+},
+"סכנה": {
+"id": "he-sakanah"
+},
+"עולם": {
+"id": "he-olam"
+},
+"קבוצה": {
+"id": "he-kevutzah"
+},
+"חבורה": {
+"id": "he-chaburah"
+},
+"מועד קטן": {
+"id": "he-moed-kattan"
+},
+"מסכת גיטין": {
+"id": "he-maseches-gittin"
+},
+"יבמות": {
+"id": "he-yevamos"
+},
+"כולל": {
+"id": "he-kollel"
+},
+"צדקה תציל ממות": {
+"id": "he-tzedakah-tatzil-mimaves"
+},
+"מגידי שיעורים": {
+"id": "he-maggidei-shiurim"
+},
+"דף היומי": {
+"id": "he-daf-yomi"
+},
+"חפץ חיים": {
+"id": "he-chofetz-chaim"
+},
+"תקופה": {
+"id": "he-tekufah"
+},
+"נפטר": {
+"id": "he-niftar"
+},
+"בני הישיבה": {
+"id": "he-bnei-hayeshiva"
+},
+"חשבון הנפש": {
+"id": "he-cheshbon-hanefesh"
+},
+"מלאך המות": {
+"id": "he-malach-hamaves"
+},
+"סליחות": {
+"id": "he-selichos"
+},
+"כבוד הציבור": {
+"id": "he-kevod-hatzibbur"
+},
+"לעיכובא": {
+"id": "he-likuva"
+},
+"אשמורה שלישית": {
+"id": "he-ashmurah-shelishis"
+},
+"אשמורות": {
+"id": "he-ashmoros"
+},
+"שירה": {
+"id": "he-shirah"
+},
+"אשמורה": {
+"id": "he-ashmurah"
+},
+"עלות השחר": {
+"id": "he-alos-hashachar"
+},
+"משיכיר": {
+"id": "he-misheyakir"
+},
+"בשעת תפילה": {
+"id": "he-bishas-tefillah"
+},
+"י\"ג מידות": {
+"id": "he-yud-gimel-middos"
+},
+"שבעת המינים": {
+"id": "he-shivas-haminim"
+},
+"מהריל": {
+"id": "he-maharil"
+},
+"ברכת העץ": {
+"id": "he-birkas-haeitz"
+},
+"קדימה": {
+"id": "he-kedimah"
+},
+"ז' מינים": {
+"id": "he-zayin-minim"
+},
+"חביב": {
+"id": "he-chaviv"
+},
+"משמע": {
+"id": "he-mashma"
+},
+"מיישב": {
+"id": "he-meyashiv"
+},
+"ביאור הלכה": {
+"id": "he-biur-halacha"
+},
+"סדר קדימה": {
+"id": "he-seder-kedimah"
+},
+"בורא מיני מזונות": {
+"id": "he-borei-minei-mezonos"
+},
+"חשוב": {
+"id": "he-chashuv"
+},
+"תמר": {
+"id": "he-tamar"
+},
+"סימן ברכה": {
+"id": "he-siman-bracha"
+},
+"הנאת אכילה": {
+"id": "he-hanaas-achilah"
+},
+"תפוח": {
+"id": "he-tapuach"
+},
+"מכריע": {
+"id": "he-machria"
+},
+"רבית": {
+"id": "he-ribbis"
+},
+"רבית דברים": {
+"id": "he-ribbis-devarim"
+},
+"אפילו דבור אסור": {
+"id": "he-afilu-dibbur-assur"
+},
+"מלווה": {
+"id": "he-malveh"
+},
+"הלוואה": {
+"id": "he-halvaah"
+},
+"לוה": {
+"id": "he-loveh"
+},
+"מצדד": {
+"id": "he-metzaded"
+},
+"אומדנא": {
+"id": "he-umdena"
+},
+"מלוה": {
+"id": "he-malveh-2"
+},
+"תודה": {
+"id": "he-todah"
+},
+"ממש חסלת אותי": {
+"id": "he-mamash-chasalta-osi"
+},
+"אלפי תודות": {
+"id": "he-alfei-todos"
+},
+"רגיל": {
+"id": "he-ragil"
+},
+"בגדר בזיון": {
+"id": "he-bgeder-bizayon"
+},
+"טירחה": {
+"id": "he-tircha"
+},
+"חסד": {
+"id": "he-chesed"
+},
+"משגיח": {
+"id": "he-mashgiach"
+},
+"בגד": {
+"id": "he-beged"
+},
+"נראה כמתקן": {
+"id": "he-nireh-kmesaken"
+},
+"מכה בפטיש": {
+"id": "he-makeh-bpatish"
+},
+"תיקון": {
+"id": "he-tikkun"
+},
+"מסתפק בזה": {
+"id": "he-mistapek-bazeh"
+},
+"ראבי\"ה": {
+"id": "he-raaviah"
+},
+"הכנה": {
+"id": "he-hachanah"
+},
+"קמטים וסדר קיפול": {
+"id": "he-kematim-vseder-kipul"
+},
+"כמעט": {
+"id": "he-kimat"
+},
+"אדם גדול": {
+"id": "he-adam-gadol"
+},
+"צורה מיוחדת": {
+"id": "he-tzurah-meyuchedes"
+},
+"תיקון מנא": {
+"id": "he-tikkun-mana"
+},
+"מתקן": {
+"id": "he-mesaken"
+},
+"טעמי המנהגים": {
+"id": "he-taamei-haminhagim"
+},
+"קליפות": {
+"id": "he-klipos"
 }
 };
 })();
