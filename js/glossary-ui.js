@@ -121,7 +121,7 @@
   /* ---------- tooltip ---------- */
   var tip = document.createElement("div");
   tip.className = "gl-tip"; tip.id = "gl-tip"; tip.setAttribute("role", "tooltip"); tip.hidden = true;
-  tip.innerHTML = '<div class="gl-he" lang="he" dir="rtl"></div><div class="gl-term"></div><p class="gl-def"></p><span class="gl-ar" aria-hidden="true"></span>';
+  tip.innerHTML = '<div class="gl-he" lang="he" dir="rtl"></div><div class="gl-term"></div><p class="gl-def"></p><div class="gl-ai"><svg class="gl-ai-ico" viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true" focusable="false"><path d="M10 1.5Q11 8.9 18.5 10 11 11.1 10 18.5 9 11.1 1.5 10 9 8.9 10 1.5z"/><path d="M18.5 14Q19 17.4 22.5 18 19 18.6 18.5 22 18 18.6 14.5 18 18 17.4 18.5 14z"/></svg><span>Translated by AI</span></div><span class="gl-ar" aria-hidden="true"></span>';
   document.body.appendChild(tip);
   var cur = null, pinned = false, hideT = null;
 
