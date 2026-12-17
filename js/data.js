@@ -1171,7 +1171,7 @@ HYEW.sheets = [
     body: SHEET_102_BODY
   },
   {
-    id: "101", number: 101, year: "5786", date: "2026-01-12",
+    id: "101", number: 101, year: "5786", date: "2025-12-26",
     title: "…why we light נרות חנוכה in a בית הכנסת?",
     excerpt: "Why do we light נרות חנוכה in a בית הכנסת? Also: whether one can make a ברכה on a menorah kindled at a public event or at the White House.",
     body: SHEET_101_BODY
@@ -1360,312 +1360,312 @@ HYEW.sheets = [
     body: SHEET_70_BODY
   }  ,
   {
-    id: "69", number: 69, year: "5785", date: "2025-03-18",
+    id: "69", number: 69, year: "5785", date: "2025-03-07",
     title: "…do a hotdog and bun qualify as two different foods for משלוח מנות?",
     excerpt: "Do a hotdog and bun qualify as two different foods in regard to משלוח מנות? Also: showering and listening to music on תענית אסתר, and picking up תפילין found on the floor on שבת.",
     body: SHEET_69_BODY
   }  ,
   {
-    id: "68", number: 68, year: "5785", date: "2025-03-18",
+    id: "68", number: 68, year: "5785", date: "2025-02-28",
     title: "…Purim falls out on Friday this year — what are the relevant halachos?",
     excerpt: "Purim this year falls out on Friday, which will not occur again for the next twenty years. What are the relevant halachos of this unique occurrence? By guest contributor Rabbi Gavi Kadish.",
     body: SHEET_68_BODY
   }
   ,
   {
-    id: "67", number: 67, year: "5785", date: "2025-03-18",
+    id: "67", number: 67, year: "5785", date: "2025-02-21",
     title: "…what are the הלכות of an אבל (within 12 months of the passing of parents or 30 days of other close relatives) in regard to משלוח מנות?",
     excerpt: "What are the הלכות of an אבל (within 12 months of the passing of parents or 30 days of other close relatives) in regard to משלוח מנות? Also: I daven in a small מנין during the week. The בעל תפילה regularly begins חזרת הש״ץ when only six others have finished. Is that a problem?",
     body: SHEET_67_BODY
   }  ,
   {
-    id: "66", number: 66, year: "5785", date: "2025-03-18",
+    id: "66", number: 66, year: "5785", date: "2025-02-14",
     title: "…how many brochos do we recite at a ברית מילה for twins when they are being performed back to back?",
     excerpt: "How many brochos do we recite at a ברית מילה for twins when they are being performed back to back? How about if there are multiple בריתים for different families being performed together with the same mohel?",
     body: SHEET_66_BODY
   }  ,
   {
-    id: "65", number: 65, year: "5785", date: "2025-03-18",
+    id: "65", number: 65, year: "5785", date: "2025-02-07",
     title: "…is one allowed to give a שיעור if there is an עכו״ם in attendance?",
     excerpt: "Is one allowed to give a שיעור if there is an עכו״ם in attendance? Also: how does a person purchasing produce in a local supermarket know that there are no issues of ערלה?",
     body: SHEET_65_BODY
   }  ,
   {
-    id: "64", number: 64, year: "5785", date: "2025-03-18",
+    id: "64", number: 64, year: "5785", date: "2025-01-24",
     title: "…if I see a private ספר in the בית מדרש without a name in it, can I use it to look something up for a few minutes?",
     excerpt: "If I see a private ספר in the בית מדרש without a name in it, can I use it to look something up for a few minutes? Also: does Ezra’s תקנה of not doing laundry on Fridays still apply today since nowadays every house has a washer and a dryer?",
     body: SHEET_64_BODY
   }  ,
   {
-    id: "63", number: 63, year: "5785", date: "2025-03-18",
+    id: "63", number: 63, year: "5785", date: "2025-01-17",
     title: "…when a baby boy is born a few minutes after שקיעה Friday night, when is the proper time to do the ברית מילה?",
     excerpt: "When a baby boy is born a few minutes after שקיעה Friday night, when is the proper time to do the ברית מילה? Also: if someone gives a kiddush cup / becher or any item which requires טבילה as a gift, when is the proper time to טובל the כוס?; is it simple to recite ברכת מעין שבע this week in GMS Social Hall where the Kollel will be renting the space for a ליל שבת minyan (in honor of its 30th year), since it is not…",
     body: SHEET_63_BODY
   }  ,
   {
-    id: "62", number: 62, year: "5785", date: "2025-03-18",
+    id: "62", number: 62, year: "5785", date: "2025-01-10",
     title: "…should the חזן say יהיו לרצון at the end of חזרת הש״ץ?",
     excerpt: "Should the חזן say יהיו לרצון at the end of חזרת הש״ץ? Also: if one opens the refrigerator in order to prepare for the Friday night סעודה and then realizes that the light inside had not been shut off/taped up, is he מחוייב to leave the fridge door open till the end of שבת?",
     body: SHEET_62_BODY
   }  ,
   {
-    id: "61", number: 61, year: "5785", date: "2025-03-18",
+    id: "61", number: 61, year: "5785", date: "2025-01-03",
     title: "…what information is crucial to clarify before picking up the phone in order to correctly ask the shayla?",
     excerpt: "Kashrus שאלות come up quite frequently in my home, whether they arise in the form of mix-ups or mistakes. What information is crucial to clarify before picking up the phone in order to correctly ask the shayla? Also: what is the best way to treat the leftover שמן and פסילות from חנוכה?",
     body: SHEET_61_BODY
   }  ,
   {
-    id: "60", number: 60, year: "5785", date: "2025-03-18",
+    id: "60", number: 60, year: "5785", date: "2024-12-27",
     title: "…why is it that in many families the women don’t light the חנוכה menorah?",
     excerpt: "Why is it that in many families the women don’t light the חנוכה menorah? Also: how much שכל does a person need to have to be counted for a מנין?",
     body: SHEET_60_BODY
   }  ,
   {
-    id: "59", number: 59, year: "5785", date: "2025-03-18",
+    id: "59", number: 59, year: "5785", date: "2024-12-20",
     title: "…is it permitted to buy a בית עבודה זרה and turn it into a shul or a בית מדרש?",
     excerpt: "Is it permitted to buy a בית עבודה זרה and turn it into a shul or a בית מדרש? Also: may a Jewish business owner make a holiday sale towards the end of the year? Also, may one sell decorations, lights, or Santa costumes for the non-Jewish holidays?; should one daven מנחה before lighting חנוכה candles on ערב שבת Chanukah?; what הלכות are pertinent and relevant to Shabbos Chanukah?",
     body: SHEET_59_BODY
   }  ,
   {
-    id: "58", number: 58, year: "5785", date: "2025-03-19",
+    id: "58", number: 58, year: "5785", date: "2024-12-13",
     title: "…if a person gives צדקה to a משולח on behalf of an organization, can he deduct the entire donation from מעשר כספים?",
     excerpt: "If a person gives צדקה to a משולח on behalf of an organization, can he deduct the entire donation from מעשר כספים if a) the collector is a child? b) the משולח is an adult who keeps a percentage for himself?",
     body: SHEET_58_BODY
   }
   ,
   {
-    id: "57", number: 57, year: "5785", date: "2025-03-19",
+    id: "57", number: 57, year: "5785", date: "2024-12-06",
     title: "…do we nowadays make a brocha when seeing someone who is a massive תלמיד חכם and known for hisTorah knowledge?",
     excerpt: "Do we nowadays make a brocha when seeing someone who is a massive תלמיד חכם and known for hisTorah knowledge?",
     body: SHEET_57_BODY
   }  ,
   {
-    id: "56", number: 56, year: "5785", date: "2025-03-19",
+    id: "56", number: 56, year: "5785", date: "2024-11-29",
     title: "…how careful must one be to follow the advice of חז״ל that a guest not change his customary lodging place?",
     excerpt: "How careful must one be to follow the advice of חז״ל that a guest not change his customary lodging place? Also: how careful does one need to be regarding damaging produce while shopping?",
     body: SHEET_56_BODY
   }  ,
   {
-    id: "55", number: 55, year: "5785", date: "2025-03-19",
+    id: "55", number: 55, year: "5785", date: "2024-11-22",
     title: "…what is the best way to check an Eruv weekly to ensure that nothing has been damaged or changed throughout the week?",
     excerpt: "What is the best way to check an Eruv weekly to ensure that nothing has been damaged or changed throughout the week? Also: is building/maintaining/checking an עירוב considered a mitzvah at all, or is it just a מתיר for those who would like to carry outside their house?",
     body: SHEET_55_BODY
   }  ,
   {
-    id: "54", number: 54, year: "5785", date: "2025-03-20",
+    id: "54", number: 54, year: "5785", date: "2024-11-15",
     title: "…I made a large batch of dough containing שיעור חלה for a challah bake. Is the brocha להפריש חלה מן העיסה said?",
     excerpt: "I made a large batch of dough containing שיעור חלה for a challah bake. Is the brocha להפריש חלה מן העיסה said? Also: do the black boxes that cover the תפילין have קדושה?",
     body: SHEET_54_BODY
   }  ,
   {
-    id: "53", number: 53, year: "5785", date: "2025-03-20",
+    id: "53", number: 53, year: "5785", date: "2024-11-08",
     title: "…does a walk-in closet require a מזוזה?",
     excerpt: "Does a walk-in closet require a מזוזה? Also: if someone finishes שמונה עשרה and is faced with a dilemma whether he should say תחנון or join the ציבור who are holding already by עלינו לשבח, what is the correct thing to do?",
     body: SHEET_53_BODY
   }  ,
   {
-    id: "52", number: 52, year: "5785", date: "2025-03-20",
+    id: "52", number: 52, year: "5785", date: "2024-11-01",
     title: "…is doing שנים מקרא ואחד תרגום weekly a מצוה קיומית or a מצוה חיובית?",
     excerpt: "Is doing שנים מקרא ואחד תרגום weekly a מצוה קיומית or a מצוה חיובית? Also: how careful should one be from being מפסיק in the middle of doing שמו\"ת?; does one need to think and understand what he is reading during שמו״ת?; is it a problem for a אשה מעוברת to walk over the fingernails of an אינו יהודי?",
     body: SHEET_52_BODY
   }  ,
   {
-    id: "51", number: 51, year: "5785", date: "2025-03-20",
+    id: "51", number: 51, year: "5785", date: "2024-10-09",
     title: "…may one purchase a car seat, crib, etc., before a baby is born?",
     excerpt: "May one purchase a car seat, crib, etc., before a baby is born? Also: what is the status of an egg that is laid on ראש השנה in regard to מוקצה. How about on the שבת that is attached to Rosh Hashana?; can one spend a lot of money on a gorgeous אתרוג which is מהודר מאד and then preserve it in a way that it can be used from year to year?",
     body: SHEET_51_BODY
   }  ,
   {
-    id: "50", number: 50, year: "5785", date: "2025-03-20",
+    id: "50", number: 50, year: "5784", date: "2024-10-02",
     title: "…after losing power before Shabbos, our electricity was restored late Friday night. How does that affect the permissibility of the cholent that I prepared to be enjoyed Shabbos day?",
     excerpt: "After losing power before Shabbos, our electricity was restored late Friday night. How does that affect the permissibility of the cholent that I prepared to be enjoyed Shabbos day? Also: I recently traveled out west and spent time studying the Grand Canyon, Bryce, CanyonLands, Archs, Yellowstone etc. Does one make a special brocha when taking in these magnificent, breathtaking sights?; by כפרות last year, I…",
     body: SHEET_50_BODY
   }  ,
   {
-    id: "49", number: 49, year: "5785", date: "2025-03-20",
+    id: "49", number: 49, year: "5784", date: "2024-09-27",
     title: "…I seem to be unsure whether I made the appropriate change and recited המלך הקדוש or not during the ימים נוראים and עשרת ימי תשובה. What is the right thing to do in that situation?",
     excerpt: "Every year, at least once (and sometimes more often), I seem to be unsure whether I made the appropriate change and recited המלך הקדוש or not during the ימים נוראים and עשרת ימי תשובה. What is the right thing to do in that situation? Also: I am getting all sorts of mixed messages whether I am מחוייב to get my תפילין checked. What are the requirements?",
     body: SHEET_49_BODY
   }  ,
   {
-    id: "48", number: 48, year: "5785", date: "2025-03-20",
+    id: "48", number: 48, year: "5784", date: "2024-09-20",
     title: "…do people really need to feed their pet before they themselves sit down for a meal?",
     excerpt: "Do people really need to feed their pet before they themselves sit down for a meal? What do I do if I travel a lot and am not around?",
     body: SHEET_48_BODY
   }
   ,
   {
-    id: "47", number: 47, year: "5785", date: "2025-03-20",
+    id: "47", number: 47, year: "5784", date: "2024-09-13",
     title: "…can one today use those cures listed in חז״ל?",
     excerpt: "There are various גמרות in ש״ס that discuss רפואות that work to heal specific ailments. Can one today use those cures listed in חז״ל? Also: I spoke לשון הרע about my friend at one point this year. Am I required to ask him for forgiveness?",
     body: SHEET_47_BODY
   }  ,
   {
-    id: "46", number: 46, year: "5785", date: "2025-03-20",
+    id: "46", number: 46, year: "5784", date: "2024-09-06",
     title: "…are these shofaros too good to be true?",
     excerpt: "I was going to purchase a שופר on sale from Amazon.com but thankfully found an even better one (i.e. cheaper and louder with less effort) while walking in the Arab shuk in ירושלים. Are these shofaros too good to be true?",
     body: SHEET_46_BODY
   }  ,
   {
-    id: "45", number: 45, year: "5785", date: "2025-03-20",
+    id: "45", number: 45, year: "5784", date: "2024-08-09",
     title: "…may one sit on a bed that is three tefachim high to get dressed on ט׳ באב?",
     excerpt: "May one sit on a bed that is three tefachim high to get dressed on ט׳ באב? Also: what is the proper way to answer the telephone on ט׳ באב?",
     body: SHEET_45_BODY
   }  ,
   {
-    id: "44", number: 44, year: "5785", date: "2025-03-20",
+    id: "44", number: 44, year: "5784", date: "2024-08-02",
     title: "…what, if anything, is one permitted to buy during the Three Weeks until ראש חודש אב and afterwards during the nine days?",
     excerpt: "What, if anything, is one permitted to buy during the Three Weeks until ראש חודש אב and afterwards during the nine days? Also: we all know that short of Shabbos and a סעודת מצוה, meat and chicken are customarily not eaten during the nine days. May one eat an onion that was cut with a meat knife?",
     body: SHEET_44_BODY
   }  ,
   {
-    id: "43", number: 43, year: "5785", date: "2025-03-20",
+    id: "43", number: 43, year: "5784", date: "2024-07-26",
     title: "…is it מותר to say on Shabbos, “I am going to travel to Eretz Yisroel tomorrow”?",
     excerpt: "Is it מותר to say on Shabbos, “I am going to travel to Eretz Yisroel tomorrow”? Also: may one repair his home during the nine days?; what type of gardening or front yard work can be done during the nine days?",
     body: SHEET_43_BODY
   }  ,
   {
-    id: "42", number: 42, year: "5785", date: "2025-03-20",
+    id: "42", number: 42, year: "5784", date: "2024-07-19",
     title: "…is a ברכה recited while performing the מצוה of שילוח הקן?",
     excerpt: "Is a ברכה recited while performing the מצוה of שילוח הקן? Also: what Is the criteria in deciding as to which arm one puts תפילין on?",
     body: SHEET_42_BODY
   }  ,
   {
-    id: "41", number: 41, year: "5785", date: "2025-03-20",
+    id: "41", number: 41, year: "5784", date: "2024-07-12",
     title: "…should a chosson daven with a מנין during שבע ברכות?",
     excerpt: "Should a chosson daven with a מנין during שבע ברכות?",
     body: SHEET_41_BODY
   }  ,
   {
-    id: "40", number: 40, year: "5785", date: "2025-03-20",
+    id: "40", number: 40, year: "5784", date: "2024-07-05",
     title: "…is it מותר to hire a magician for my son’s birthday party, or do magic tricks fall under the category of כישוף, which is forbidden?",
     excerpt: "Is it מותר to hire a magician for my son’s birthday party, or do magic tricks fall under the category of כישוף, which is forbidden?",
     body: SHEET_40_BODY
   }  ,
   {
-    id: "39", number: 39, year: "5785", date: "2025-03-20",
+    id: "39", number: 39, year: "5784", date: "2024-06-28",
     title: "…when traveling on a long trip and stopping over along the way in a hotel, does one make a new תפילת הדרך upon resuming the trip the next day?",
     excerpt: "When traveling on a long trip and stopping over along the way in a hotel, does one make a new תפילת הדרך upon resuming the trip the next day? Also: should one stand up for the חתן and כלה as they walk down to the חופה?",
     body: SHEET_39_BODY
   }  ,
   {
-    id: "38", number: 38, year: "5785", date: "2025-03-20",
+    id: "38", number: 38, year: "5784", date: "2024-06-21",
     title: "…what is the kashrus status of a parve blender in which onions that were diced with a clean, meat knife were blended?",
     excerpt: "What is the kashrus status of a parve blender in which onions that were diced with a clean, meat knife were blended. Does the blender become fleishigs (meaty) or remain parve? Also: is it מותר to buy a lottery ticket?",
     body: SHEET_38_BODY
   }
   ,
   {
-    id: "37", number: 37, year: "5785", date: "2025-03-20",
+    id: "37", number: 37, year: "5784", date: "2024-06-07",
     title: "…should one have separate ketchup bottles or salt shakers for both בשר and חלב?",
     excerpt: "Should one have separate ketchup bottles or salt shakers for both בשר and חלב? Also: when it comes to Pesach, Succos, and Rosh Hashana, we are careful not to make early יום טוב, each one for its own reason. Does this apply at all to שבועות?; I never really got clear what and when brochos are recited on thunder and lighting?",
     body: SHEET_37_BODY
   }  ,
   {
-    id: "36", number: 36, year: "5785", date: "2025-03-20",
+    id: "36", number: 36, year: "5784", date: "2024-05-31",
     title: "…what in the world is a wimple and what is its significance (a question that I was not asked yet, but inevitably will come my way multiple times over Shabbos)?",
     excerpt: "What in the world is a wimple and what is its significance (a question that I was not asked yet, but inevitably will come my way multiple times over Shabbos)?",
     body: SHEET_36_BODY
   }  ,
   {
-    id: "35", number: 35, year: "5785", date: "2025-03-20",
+    id: "35", number: 35, year: "5784", date: "2024-05-24",
     title: "…may one play music during sefira to keep himself awake while driving?",
     excerpt: "May one play music during sefira to keep himself awake while driving? If yes, must one take others into account before turning on the music? Also: how, practically, is one supposed to fulfill the הלכה of תוספות שבת?",
     body: SHEET_35_BODY
   }  ,
   {
-    id: "34", number: 34, year: "5785", date: "2025-03-20",
+    id: "34", number: 34, year: "5784", date: "2024-05-17",
     title: "…I recently got honored with פתיחת הארון and was wondering (while the whole shul was watching) when and how should I remove the ספר תורה from the ארון.",
     excerpt: "I recently got honored with פתיחת הארון and was wondering (while the whole shul was watching) when and how should I remove the ספר תורה from the ארון. Also: is one better off counting ספירה as soon as one can by צאת הכוכבים or is it better to wait until one davens מעריב to fulfill the mitzvah ברוב עם הדרת מלך?; why is it customary in some places for the Rav / Rosh Yeshiva / Rosh Kollel to count ספירה aloud before…",
     body: SHEET_34_BODY
   }  ,
   {
-    id: "33", number: 33, year: "5785", date: "2025-03-20",
+    id: "33", number: 33, year: "5784", date: "2024-05-10",
     title: "…how careful should one be from being מפסיק in the middle of doing שמו\"ת?",
     excerpt: "How careful should one be from being מפסיק in the middle of doing שמו\"ת? Also: does someone need to pay if he accidentally rips the page of his friend’s ספר that he has permission to use?; what should one do when one is unsure whether he made a brocha on a food or not?",
     body: SHEET_33_BODY
   }  ,
   {
-    id: "32", number: 32, year: "5785", date: "2025-03-20",
+    id: "32", number: 32, year: "5784", date: "2024-04-11",
     title: "…can one intentionally smell the pleasant aroma of fresh bread being baked by a non-Jewish bakery on פסח?",
     excerpt: "Can one intentionally smell the pleasant aroma of fresh bread being baked by a non-Jewish bakery on פסח? Also: must one check his matzah before Pesach for כפולות?; by when does shadchanus money need to be paid?",
     body: SHEET_32_BODY
   }  ,
   {
-    id: "31", number: 31, year: "5785", date: "2025-03-20",
+    id: "31", number: 31, year: "5784", date: "2024-04-05",
     title: "…if one does not have a מנהג, how long should one abstain from matzah before פסח?",
     excerpt: "If one does not have a מנהג, how long should one abstain from matzah before פסח? Also: must one search ספרים for חמץ before פסח?",
     body: SHEET_31_BODY
   }  ,
   {
-    id: "30", number: 30, year: "5785", date: "2025-03-20",
+    id: "30", number: 30, year: "5784", date: "2024-03-29",
     title: "…does the מצוה of drinking wine on פורים specifically need to be done during the סעודה, or can it be performed at any point during the day?",
     excerpt: "Does the מצוה of drinking wine on פורים specifically need to be done during the סעודה, or can it be performed at any point during the day? Also: son: “Dad can you explain a solar eclipse to me?” Dad: “No son!” On a more serious note, does one recite a ברכה on an eclipse?; should someone who is serving as סנדק at a Bris Milah be טובל in a מקוה beforehand?",
     body: SHEET_30_BODY
   }  ,
   {
-    id: "29", number: 29, year: "5785", date: "2025-03-21",
+    id: "29", number: 29, year: "5784", date: "2024-03-22",
     title: "…can one wash out one’s mouth or brush one’s teeth on a תענית?",
     excerpt: "Can one wash out one’s mouth or brush one’s teeth on a תענית? Also: why are we not careful to abstain from eating Purim morning breakfast until after performing the מצות היום?; what happens if one falls asleep while listening to the מגילה on Purim?",
     body: SHEET_29_BODY
   }  ,
   {
-    id: "28", number: 28, year: "5785", date: "2025-03-21",
+    id: "28", number: 28, year: "5784", date: "2024-03-15",
     title: "…to which עני can one fulfill the מצוה of מתנות לאביונים?",
     excerpt: "To which עני can one fulfill the מצוה of מתנות לאביונים? Also: how can one practically prepare strawberries for consumption and know that they are free from תולעים?",
     body: SHEET_28_BODY
   }
   ,
   {
-    id: "27", number: 27, year: "5785", date: "2025-03-21",
+    id: "27", number: 27, year: "5784", date: "2024-03-08",
     title: "…may one deduct living expenses from his income when figuring out one’s חיובים in מעשר כספים?",
     excerpt: "May one deduct living expenses from his income when figuring out one’s חיובים in מעשר כספים? Also: if someone is headed to a medical facility on שבת due to a life threatening situation, can a family member accompany the person to the hospital?; when standing under the חופה, should the חתן place the ring on the kallah’s finger immediately after saying the words בטבעת זו or after concluding כדת משה וישראל?",
     body: SHEET_27_BODY
   }  ,
   {
-    id: "26", number: 26, year: "5785", date: "2025-03-21",
+    id: "26", number: 26, year: "5784", date: "2024-03-01",
     title: "…when choosing a כהן for a פדיון הבן, what should one be looking for?",
     excerpt: "When choosing a כהן for a פדיון הבן, what should one be looking for? Also: if one has one day of vacation that he can take off work, should it be used for חול המועד or פורים?; which מנהגים does a בעל תשובה keep?",
     body: SHEET_26_BODY
   }  ,
   {
-    id: "25", number: 25, year: "5785", date: "2025-03-21",
+    id: "25", number: 25, year: "5784", date: "2024-02-23",
     title: "…I left a meat sandwich in a public fridge at a hospital. Can I still eat it?",
     excerpt: "I left a meat sandwich in a public fridge at a hospital. Can I still eat it? Also: is one יוצא the mitzvah of משלוח מנות by giving his friend a Hershey’s Kiss and a Hershey’s chocolate bar?; do a hotdog and bun qualify as two different foods in regard to Mishloach Manos?",
     body: SHEET_25_BODY
   }  ,
   {
-    id: "24", number: 24, year: "5785", date: "2025-03-21",
+    id: "24", number: 24, year: "5784", date: "2024-02-16",
     title: "…must stickers be removed from כלים prior to טבילה?",
     excerpt: "Must stickers be removed from כלים prior to טבילה? Also: what is the bare minimum of חלה that one needs to eat at a שבת seuda?",
     body: SHEET_24_BODY
   }  ,
   {
-    id: "23", number: 23, year: "5785", date: "2025-03-21",
+    id: "23", number: 23, year: "5784", date: "2024-02-09",
     title: "…we were just on vacation and we were wondering if it is מותר to drink coffee in a non-kosher hotel?",
     excerpt: "We were just on vacation and we were wondering if it is מותר to drink coffee in a non-kosher hotel? Also: is there a חיוב to escort someone when they leave your house?; what ברכה is made on chocolate covered almonds?",
     body: SHEET_23_BODY
   }  ,
   {
-    id: "22", number: 22, year: "5785", date: "2025-03-21",
+    id: "22", number: 22, year: "5784", date: "2024-01-26",
     title: "…is it permissible to take vitamins on Shabbos?",
     excerpt: "Is it permissible to take vitamins on Shabbos? Also: at what age do we start washing children נטילת ידים / negel vasser in the morning when they wake up?",
     body: SHEET_22_BODY
   }  ,
   {
-    id: "21", number: 21, year: "5785", date: "2025-03-21",
+    id: "21", number: 21, year: "5784", date: "2024-01-19",
     title: "…can one make a bed on Shabbos if no one will sleep in it until after Shabbos?",
     excerpt: "Can one make a bed on Shabbos if no one will sleep in it until after Shabbos? Also: what is the proper pronunciation of the final word of משיב הרוח ומוריד הגשם? Is it geshem (with a segol under the letter gimmel; eh sound) or is it gashem (with a kamatz under the letter gimmel; uh sound)?; why do people bid top dollar and clamor to be called up specifically for שלישי or שישי. What is unique or special about those…",
     body: SHEET_21_BODY
   }  ,
   {
-    id: "20", number: 20, year: "5785", date: "2025-03-21",
+    id: "20", number: 20, year: "5784", date: "2024-01-12",
     title: "…if blending fruits and vegetables into a smoothie solves the issue of תולעים, can I order a smoothie at a store which does not have a הכשר?",
     excerpt: "I have been told that blending fruits and vegetables with the intention of making a smoothie often solves the issue of תולעים / insects. Does that mean that I can just walk into a smoothie bar / store which does not have a הכשר and order a smoothie to drink? Also: what is the earliest one can recite ברכת הלבנה after ראש חודש?; can we name our child after my great grandmother who had a yiddishe name that may get…",
     body: SHEET_20_BODY
   }  ,
   {
-    id: "19", number: 19, year: "5785", date: "2025-03-21",
+    id: "19", number: 19, year: "5784", date: "2024-01-05",
     title: "…we were told that we are not מחוייב to affix מזוזות to the doorposts until after 30 days pass. Is that common practice?",
     excerpt: "We just rented an apartment and were told that we are not מחוייב to affix מזוזות to the doorposts until after 30 days pass. Is that common practice? If yes, can we put them up earlier if we want to? Also: is there a concern of potential מסירה in working for the IRS?; do my children’s לימודי קודש tests or Chumash worksheets need to be placed in sheimos for גניזה or not?",
     body: SHEET_19_BODY
