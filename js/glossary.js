@@ -13,7 +13,7 @@ HYEW.glossaryConfig = {
   fuzzy: true,          /* allow normalized (spelling-flexible) matches */
   minFuzzyLength: 4,    /* each word must be >= 4 chars after normalization to fuzzy-match */
   /* Never underline these words, even if a variant or a fuzzy key matches. */
-  never: ["bar", "that", "shot", "beat", "sit", "bat", "bet", "set", "mat", "ask", "rabbi", "parsha", "parshas", "shabbos", "shabbat", "torah"],
+  never: ["bar", "that", "shot", "beat", "sit", "bat", "bet", "set", "mat", "ask", "rabbi", "parsha", "parshas", "shabbos", "shabbat", "torah", "safer", "shela", "shala", "kale", "shach", "shach's"],
   /* Common English words that must never be fuzzy-matched. */
   stoplist: ["bar","that","shot","beat","sit","bat","bet","set","mat","bit","sat","shut","her","here","heat","bread","bride","brush","brooch","brash","mitts","mist","matter","shiver","sheet","shout","state","kill","lever","levy","china","chime","maser","shine","shiny","brisk","brit","ravs","ever","even","other","about","above","after","again","alive","along","these","those","there","their","where","which","while","shall","still","safe","sake","rush","rasher","berate","border","boredom","later","litter","libel","liver","lather","heater","hater","hither","mitten","tariff","tariffs","hatter","hatters","issuer","issuers","lining","linings","messer","masser","preve","acheron","brays","berries","baris","barit","britt","brist","shekel","prove","barrier","bearer","briar","brier"],
   maxPhraseWords: 6
@@ -871,7 +871,8 @@ HYEW.glossaryTerms = [
   "variants": [
    "bris",
    "brit milah",
-   "bris mila"
+   "bris mila",
+   "brissim"
   ],
   "he": "ברית מילה",
   "def": "Circumcision, performed on a baby boy’s eighth day."
@@ -1316,5 +1317,1689 @@ HYEW.glossaryTerms = [
   "variants": [],
   "he": "מר עוקבא",
   "def": "An Amora of the Talmud whose practice of waiting between meat and dairy is recorded in Chullin 105a."
+ },
+ {
+  "id": "shayla",
+  "term": "shayla",
+  "variants": [
+   "shaylas",
+   "shaylos",
+   "shaila",
+   "shailos",
+   "sheila",
+   "sheilos",
+   "she'ela",
+   "she'elos",
+   "sheilas"
+  ],
+  "he": "שאלה",
+  "def": "A halachic question posed to a rabbi."
+ },
+ {
+  "id": "bochur",
+  "term": "bochur",
+  "variants": [
+   "bochurim",
+   "bachur",
+   "bachurim",
+   "bocher",
+   "bocherim"
+  ],
+  "he": "בחור",
+  "def": "A young man; a yeshiva student."
+ },
+ {
+  "id": "talmid",
+  "term": "talmid",
+  "variants": [
+   "talmidim",
+   "talmidei"
+  ],
+  "he": "תלמיד",
+  "def": "A student or disciple."
+ },
+ {
+  "id": "talmid-chacham",
+  "term": "talmid chacham",
+  "variants": [
+   "talmid chochom",
+   "talmidei chachamim",
+   "talmidei chachomim"
+  ],
+  "he": "תלמיד חכם",
+  "def": "A Torah scholar."
+ },
+ {
+  "id": "erev",
+  "term": "erev",
+  "variants": [],
+  "he": "ערב",
+  "def": "The eve of a day or festival; the day before it."
+ },
+ {
+  "id": "frum",
+  "term": "frum",
+  "variants": [
+   "frummer"
+  ],
+  "he": "פרום",
+  "def": "Religiously observant (Yiddish)."
+ },
+ {
+  "id": "seudah",
+  "term": "seudah",
+  "variants": [
+   "seuda",
+   "seudas",
+   "seudos",
+   "seudot",
+   "seudahs"
+  ],
+  "he": "סעודה",
+  "def": "A meal, especially a festive or mitzvah meal."
+ },
+ {
+  "id": "chosson",
+  "term": "chosson",
+  "variants": [
+   "chasan",
+   "chassan",
+   "choson",
+   "chassanim",
+   "chasanim"
+  ],
+  "he": "חתן",
+  "def": "A groom; also, a bridegroom-to-be."
+ },
+ {
+  "id": "kallah",
+  "term": "kallah",
+  "variants": [
+   "kalla",
+   "kaleh"
+  ],
+  "he": "כלה",
+  "def": "A bride."
+ },
+ {
+  "id": "sefer",
+  "term": "sefer",
+  "variants": [
+   "seforim",
+   "sefarim"
+  ],
+  "he": "ספר",
+  "def": "A holy book; a Torah work."
+ },
+ {
+  "id": "mincha",
+  "term": "Mincha",
+  "variants": [
+   "minchah"
+  ],
+  "he": "מנחה",
+  "def": "The afternoon prayer service."
+ },
+ {
+  "id": "yerushalayim",
+  "term": "Yerushalayim",
+  "variants": [
+   "yerushalyim",
+   "yerushlayim",
+   "yerusholayim"
+  ],
+  "he": "ירושלים",
+  "def": "Jerusalem."
+ },
+ {
+  "id": "hashem",
+  "term": "Hashem",
+  "variants": [],
+  "he": "השם",
+  "def": "God; literally \"the Name\"."
+ },
+ {
+  "id": "kollel",
+  "term": "kollel",
+  "variants": [
+   "kollelim",
+   "kolel"
+  ],
+  "he": "כולל",
+  "def": "An institute where married men study Torah full time."
+ },
+ {
+  "id": "chumash",
+  "term": "Chumash",
+  "variants": [
+   "chumashim",
+   "chumosh"
+  ],
+  "he": "חומש",
+  "def": "The Five Books of Moses, often printed with commentaries."
+ },
+ {
+  "id": "yom-kippur",
+  "term": "Yom Kippur",
+  "variants": [
+   "yom kipur"
+  ],
+  "he": "יום כיפור",
+  "def": "The Day of Atonement, a fast day of prayer and repentance."
+ },
+ {
+  "id": "rosh-hashanah",
+  "term": "Rosh Hashanah",
+  "variants": [
+   "rosh hashana",
+   "rosh hashono",
+   "rosh hashonoh"
+  ],
+  "he": "ראש השנה",
+  "def": "The Jewish New Year."
+ },
+ {
+  "id": "tisha-bav",
+  "term": "Tisha B'Av",
+  "variants": [
+   "tishah b'av",
+   "tisha be'av"
+  ],
+  "he": "תשעה באב",
+  "def": "The ninth of Av, a fast day mourning the destruction of the Beis HaMikdash."
+ },
+ {
+  "id": "eretz-yisroel",
+  "term": "Eretz Yisroel",
+  "variants": [
+   "eretz yisrael"
+  ],
+  "he": "ארץ ישראל",
+  "def": "The Land of Israel."
+ },
+ {
+  "id": "kosher",
+  "term": "kosher",
+  "variants": [
+   "kasher"
+  ],
+  "he": "כשר",
+  "def": "Permitted by Jewish law, especially for food; \"to kasher\" means to make kosher."
+ },
+ {
+  "id": "kashering",
+  "term": "kashering",
+  "variants": [],
+  "he": "הכשרה",
+  "def": "Making utensils or food kosher."
+ },
+ {
+  "id": "tefillin",
+  "term": "tefillin",
+  "variants": [
+   "tefilin",
+   "tephillin"
+  ],
+  "he": "תפילין",
+  "def": "Phylacteries: leather boxes containing Torah passages, worn on the arm and head during weekday morning prayers."
+ },
+ {
+  "id": "mezuzah",
+  "term": "mezuzah",
+  "variants": [
+   "mezuza",
+   "mezuzos",
+   "mezuzot"
+  ],
+  "he": "מזוזה",
+  "def": "A parchment scroll with Torah passages, affixed to the doorpost."
+ },
+ {
+  "id": "megillah",
+  "term": "megillah",
+  "variants": [
+   "megilla",
+   "megillas",
+   "megillot",
+   "megillos"
+  ],
+  "he": "מגילה",
+  "def": "A scroll; usually the Book of Esther, read on Purim."
+ },
+ {
+  "id": "siddur",
+  "term": "siddur",
+  "variants": [
+   "sidur",
+   "siddurim",
+   "sidurim"
+  ],
+  "he": "סידור",
+  "def": "A prayer book."
+ },
+ {
+  "id": "shul",
+  "term": "shul",
+  "variants": [
+   "shuls",
+   "shules"
+  ],
+  "he": "שול",
+  "def": "A synagogue (Yiddish)."
+ },
+ {
+  "id": "daven",
+  "term": "daven",
+  "variants": [
+   "davens",
+   "davened",
+   "davening"
+  ],
+  "he": "דאווענען",
+  "def": "To pray (Yiddish)."
+ },
+ {
+  "id": "pesach",
+  "term": "Pesach",
+  "variants": [],
+  "he": "פסח",
+  "def": "Passover, the festival commemorating the Exodus from Egypt."
+ },
+ {
+  "id": "purim",
+  "term": "Purim",
+  "variants": [],
+  "he": "פורים",
+  "def": "The festival commemorating the salvation of the Jews in the time of Esther and Mordechai."
+ },
+ {
+  "id": "chanukah",
+  "term": "Chanukah",
+  "variants": [
+   "chanuka",
+   "chanukkah",
+   "hanukkah",
+   "hanukah"
+  ],
+  "he": "חנוכה",
+  "def": "The eight-day festival commemorating the rededication of the Beis HaMikdash and the miracle of the oil."
+ },
+ {
+  "id": "shavuos",
+  "term": "Shavuos",
+  "variants": [
+   "shavous",
+   "shavuot",
+   "shavuoth"
+  ],
+  "he": "שבועות",
+  "def": "The festival commemorating the giving of the Torah at Mount Sinai."
+ },
+ {
+  "id": "succos",
+  "term": "Succos",
+  "variants": [
+   "succot",
+   "sukkot"
+  ],
+  "he": "סוכות",
+  "def": "The festival of booths, commemorating the Divine protection of the Jews in the wilderness."
+ },
+ {
+  "id": "shofar",
+  "term": "shofar",
+  "variants": [
+   "shofaros",
+   "shofarot",
+   "shofer"
+  ],
+  "he": "שופר",
+  "def": "A ram's horn blown on Rosh Hashanah."
+ },
+ {
+  "id": "challah",
+  "term": "challah",
+  "variants": [
+   "challa",
+   "chalah",
+   "challos",
+   "challot"
+  ],
+  "he": "חלה",
+  "def": "The braided bread baked for Shabbos and Yom Tov; also, the portion of dough separated for a kohen."
+ },
+ {
+  "id": "menorah",
+  "term": "menorah",
+  "variants": [
+   "menorahs"
+  ],
+  "he": "מנורה",
+  "def": "A candelabrum; the Chanukah lamp."
+ },
+ {
+  "id": "dreidel",
+  "term": "dreidel",
+  "variants": [
+   "dreidels",
+   "dreidl"
+  ],
+  "he": "סביבון",
+  "def": "A spinning top played with on Chanukah."
+ },
+ {
+  "id": "yeshiva",
+  "term": "yeshiva",
+  "variants": [
+   "yeshivah",
+   "yeshivos",
+   "yeshivot",
+   "yeshivoth",
+   "yehshivah",
+   "yehshiva"
+  ],
+  "he": "ישיבה",
+  "def": "A school for Torah study."
+ },
+ {
+  "id": "tallis",
+  "term": "tallis",
+  "variants": [
+   "tallit",
+   "tallisim",
+   "tallitot",
+   "tallais"
+  ],
+  "he": "טלית",
+  "def": "A prayer shawl with tzitzis on its corners."
+ },
+ {
+  "id": "tzitzis",
+  "term": "tzitzis",
+  "variants": [
+   "tzitzit",
+   "tzitzith",
+   "tsitsis"
+  ],
+  "he": "ציצית",
+  "def": "The ritual fringes worn on a four-cornered garment or tallis."
+ },
+ {
+  "id": "tanach",
+  "term": "Tanach",
+  "variants": [
+   "tanakh"
+  ],
+  "he": "תנ״ך",
+  "def": "The Hebrew Bible: Torah, Prophets, and Writings."
+ },
+ {
+  "id": "talmud",
+  "term": "Talmud",
+  "variants": [],
+  "he": "תלמוד",
+  "def": "The central work of rabbinic law and teaching, made up of the Mishnah and Gemara."
+ },
+ {
+  "id": "mishnah",
+  "term": "Mishnah",
+  "variants": [
+   "mishna",
+   "mishnayos",
+   "mishnayot"
+  ],
+  "he": "משנה",
+  "def": "The compilation of the Oral Law edited by Rabbi Yehudah HaNasi; also, a single passage of it."
+ },
+ {
+  "id": "midrash",
+  "term": "Midrash",
+  "variants": [
+   "medrash",
+   "medresh",
+   "midrashim"
+  ],
+  "he": "מדרש",
+  "def": "Rabbinic exposition of the Torah."
+ },
+ {
+  "id": "haggadah",
+  "term": "haggadah",
+  "variants": [
+   "hagada",
+   "haggados"
+  ],
+  "he": "הגדה",
+  "def": "The text read at the Pesach Seder."
+ },
+ {
+  "id": "shehecheyanu",
+  "term": "Shehecheyanu",
+  "variants": [
+   "shehechiyanu",
+   "shecheyanu",
+   "shehechyanu",
+   "shehecheyonu"
+  ],
+  "he": "שהחיינו",
+  "def": "The blessing recited on new occasions, festivals, and new fruits."
+ },
+ {
+  "id": "lulav",
+  "term": "lulav",
+  "variants": [
+   "lulavim",
+   "lulovim"
+  ],
+  "he": "לולב",
+  "def": "The palm branch, one of the Four Species taken on Sukkos."
+ },
+ {
+  "id": "arba-minim",
+  "term": "arba minim",
+  "variants": [
+   "daled minim",
+   "arba'a minim"
+  ],
+  "he": "ארבעה מינים",
+  "def": "The Four Species taken on Sukkos: lulav, esrog, hadassim, and aravos."
+ },
+ {
+  "id": "rebbe",
+  "term": "rebbe",
+  "variants": [
+   "rebbi",
+   "rebbes"
+  ],
+  "he": "רבי",
+  "def": "A teacher; also, the leader of a chassidic group."
+ },
+ {
+  "id": "rebbetzin",
+  "term": "rebbetzin",
+  "variants": [
+   "rebbetzins"
+  ],
+  "he": "רעבעצין",
+  "def": "The wife of a rabbi (Yiddish)."
+ },
+ {
+  "id": "rov",
+  "term": "rov",
+  "variants": [],
+  "he": "רב",
+  "def": "A rabbi (Yiddish/Ashkenazic pronunciation)."
+ },
+ {
+  "id": "yungerman",
+  "term": "yungerman",
+  "variants": [
+   "yungerleit",
+   "yungerlite"
+  ],
+  "he": "יונגערמאַן",
+  "def": "A young married man, often one studying in kollel (Yiddish)."
+ },
+ {
+  "id": "chassid",
+  "term": "chassid",
+  "variants": [
+   "chassidim",
+   "chasid",
+   "chasidim",
+   "chossid"
+  ],
+  "he": "חסיד",
+  "def": "A follower of the chassidic movement or of a chassidic rebbe; also, a pious person."
+ },
+ {
+  "id": "shacharis",
+  "term": "Shacharis",
+  "variants": [
+   "shachris",
+   "shacharit",
+   "shacharith"
+  ],
+  "he": "שחרית",
+  "def": "The morning prayer service."
+ },
+ {
+  "id": "maariv",
+  "term": "Maariv",
+  "variants": [],
+  "he": "מעריב",
+  "def": "The evening prayer service."
+ },
+ {
+  "id": "mussaf",
+  "term": "Mussaf",
+  "variants": [
+   "musaf"
+  ],
+  "he": "מוסף",
+  "def": "The additional prayer service on Shabbos, Rosh Chodesh, and festivals."
+ },
+ {
+  "id": "tachanun",
+  "term": "Tachanun",
+  "variants": [
+   "tachnun",
+   "tachanunim"
+  ],
+  "he": "תחנון",
+  "def": "A prayer of supplication said after Shemoneh Esrei on weekdays."
+ },
+ {
+  "id": "maftir",
+  "term": "maftir",
+  "variants": [],
+  "he": "מפטיר",
+  "def": "The last aliyah of the Torah reading, whose recipient reads the haftarah."
+ },
+ {
+  "id": "hallel",
+  "term": "hallel",
+  "variants": [],
+  "he": "הלל",
+  "def": "Psalms of praise recited on festivals and Rosh Chodesh."
+ },
+ {
+  "id": "slichos",
+  "term": "slichos",
+  "variants": [
+   "selichos",
+   "slichot",
+   "selichot"
+  ],
+  "he": "סליחות",
+  "def": "Prayers for forgiveness recited before and during the High Holiday season."
+ },
+ {
+  "id": "kinnos",
+  "term": "kinnos",
+  "variants": [
+   "kinos",
+   "kinnah",
+   "kinna"
+  ],
+  "he": "קינות",
+  "def": "Elegies, especially those recited on Tisha B'Av."
+ },
+ {
+  "id": "zemiros",
+  "term": "zemiros",
+  "variants": [
+   "zemirot"
+  ],
+  "he": "זמירות",
+  "def": "Songs sung at the Shabbos table."
+ },
+ {
+  "id": "tehillim",
+  "term": "Tehillim",
+  "variants": [
+   "tehilim",
+   "tillim"
+  ],
+  "he": "תהלים",
+  "def": "The Book of Psalms."
+ },
+ {
+  "id": "nusach",
+  "term": "nusach",
+  "variants": [
+   "nuscha"
+  ],
+  "he": "נוסח",
+  "def": "The version or text of the prayers followed by a community."
+ },
+ {
+  "id": "trop",
+  "term": "trop",
+  "variants": [],
+  "he": "טעם",
+  "def": "The cantillation notes used when chanting the Torah."
+ },
+ {
+  "id": "niggun",
+  "term": "niggun",
+  "variants": [
+   "nigun",
+   "niggunim",
+   "nigunim"
+  ],
+  "he": "ניגון",
+  "def": "A melody or tune, especially a religious one."
+ },
+ {
+  "id": "siman",
+  "term": "siman",
+  "variants": [
+   "simanim"
+  ],
+  "he": "סימן",
+  "def": "A numbered section of a halachic work."
+ },
+ {
+  "id": "seif",
+  "term": "seif",
+  "variants": [
+   "seifim"
+  ],
+  "he": "סעיף",
+  "def": "A subsection of a siman in a halachic work."
+ },
+ {
+  "id": "perek",
+  "term": "perek",
+  "variants": [
+   "perakim"
+  ],
+  "he": "פרק",
+  "def": "A chapter."
+ },
+ {
+  "id": "daf",
+  "term": "daf",
+  "variants": [
+   "dapim"
+  ],
+  "he": "דף",
+  "def": "A page, especially a page of the Talmud."
+ },
+ {
+  "id": "meseches",
+  "term": "meseches",
+  "variants": [
+   "maseches",
+   "mesechta",
+   "masechta",
+   "masechet",
+   "mesechto"
+  ],
+  "he": "מסכת",
+  "def": "A tractate of the Talmud or Mishnah."
+ },
+ {
+  "id": "mohel",
+  "term": "mohel",
+  "variants": [
+   "mohalim",
+   "mohelim",
+   "mohels"
+  ],
+  "he": "מוהל",
+  "def": "A person trained to perform circumcision."
+ },
+ {
+  "id": "sandek",
+  "term": "sandek",
+  "variants": [
+   "sandak",
+   "sandeks"
+  ],
+  "he": "סנדק",
+  "def": "The person who holds the baby during a bris."
+ },
+ {
+  "id": "kvatter",
+  "term": "kvatter",
+  "variants": [
+   "kvater",
+   "kvatterin"
+  ],
+  "he": "קוואַטער",
+  "def": "The person who brings the baby in at a bris (Yiddish)."
+ },
+ {
+  "id": "aufruf",
+  "term": "aufruf",
+  "variants": [],
+  "he": "אויפרוף",
+  "def": "The occasion when a chosson is called up to the Torah before his wedding (Yiddish)."
+ },
+ {
+  "id": "priya",
+  "term": "priya",
+  "variants": [
+   "priah"
+  ],
+  "he": "פריעה",
+  "def": "The second stage of circumcision, uncovering the corona."
+ },
+ {
+  "id": "izmel",
+  "term": "izmel",
+  "variants": [
+   "izmail"
+  ],
+  "he": "איזמל",
+  "def": "The knife used by a mohel for circumcision."
+ },
+ {
+  "id": "shochet",
+  "term": "shochet",
+  "variants": [
+   "shochtim",
+   "shochetim"
+  ],
+  "he": "שוחט",
+  "def": "A ritual slaughterer."
+ },
+ {
+  "id": "shechita",
+  "term": "shechita",
+  "variants": [
+   "shechitah",
+   "shechitoh"
+  ],
+  "he": "שחיטה",
+  "def": "Ritual slaughter of animals and birds."
+ },
+ {
+  "id": "mashgiach",
+  "term": "mashgiach",
+  "variants": [
+   "mashgichim"
+  ],
+  "he": "משגיח",
+  "def": "A supervisor, such as a kashrus supervisor or the spiritual supervisor of a yeshiva."
+ },
+ {
+  "id": "gabai",
+  "term": "gabai",
+  "variants": [
+   "gabbai",
+   "gabbaim",
+   "gabaim"
+  ],
+  "he": "גבאי",
+  "def": "An official who manages a synagogue or collects charity."
+ },
+ {
+  "id": "shadchan",
+  "term": "shadchan",
+  "variants": [
+   "shadchanim",
+   "shadchans"
+  ],
+  "he": "שדכן",
+  "def": "A matchmaker."
+ },
+ {
+  "id": "shidduch",
+  "term": "shidduch",
+  "variants": [
+   "shidduchim",
+   "shiduch",
+   "shiduchim"
+  ],
+  "he": "שידוך",
+  "def": "A marriage match; a prospective match."
+ },
+ {
+  "id": "chavrusah",
+  "term": "chavrusah",
+  "variants": [
+   "chavrusa",
+   "chavrusas",
+   "chavruta"
+  ],
+  "he": "חברותא",
+  "def": "A study partner; learning with a partner."
+ },
+ {
+  "id": "meshulach",
+  "term": "meshulach",
+  "variants": [
+   "meshulachim"
+  ],
+  "he": "משולח",
+  "def": "An emissary who collects funds for a charitable or Torah cause."
+ },
+ {
+  "id": "gadol",
+  "term": "gadol",
+  "variants": [
+   "gedolim",
+   "gedolei"
+  ],
+  "he": "גדול",
+  "def": "A great Torah sage or leader."
+ },
+ {
+  "id": "moshiach",
+  "term": "moshiach",
+  "variants": [
+   "mashiach",
+   "moshiach's"
+  ],
+  "he": "משיח",
+  "def": "The Messiah."
+ },
+ {
+  "id": "klal-yisroel",
+  "term": "Klal Yisroel",
+  "variants": [
+   "klal yisrael"
+  ],
+  "he": "כלל ישראל",
+  "def": "The Jewish people as a whole."
+ },
+ {
+  "id": "shkiah",
+  "term": "shkiah",
+  "variants": [
+   "shkiyah",
+   "shekiah"
+  ],
+  "he": "שקיעה",
+  "def": "Sunset."
+ },
+ {
+  "id": "chatzos",
+  "term": "chatzos",
+  "variants": [
+   "chatzot",
+   "chatzos hayom"
+  ],
+  "he": "חצות",
+  "def": "Midday or midnight in halachic time."
+ },
+ {
+  "id": "nisayon",
+  "term": "nisayon",
+  "variants": [
+   "nisyonos",
+   "nisyonot"
+  ],
+  "he": "נסיון",
+  "def": "A test or spiritual trial."
+ },
+ {
+  "id": "chessed",
+  "term": "chessed",
+  "variants": [
+   "chesed",
+   "chasadim"
+  ],
+  "he": "חסד",
+  "def": "Kindness."
+ },
+ {
+  "id": "segulah",
+  "term": "segulah",
+  "variants": [
+   "segula",
+   "segulos",
+   "segulot"
+  ],
+  "he": "סגולה",
+  "def": "A practice believed to bring a special spiritual benefit."
+ },
+ {
+  "id": "mussar",
+  "term": "mussar",
+  "variants": [
+   "musar"
+  ],
+  "he": "מוסר",
+  "def": "Ethical teaching and self-improvement."
+ },
+ {
+  "id": "dikduk",
+  "term": "dikduk",
+  "variants": [],
+  "he": "דקדוק",
+  "def": "Hebrew grammar."
+ },
+ {
+  "id": "gematria",
+  "term": "gematria",
+  "variants": [
+   "gematriah",
+   "gematriot"
+  ],
+  "he": "גימטריא",
+  "def": "The numerical value of Hebrew letters and words."
+ },
+ {
+  "id": "klaf",
+  "term": "klaf",
+  "variants": [],
+  "he": "קלף",
+  "def": "Parchment, such as that used for tefillin, mezuzos, and sifrei Torah."
+ },
+ {
+  "id": "sheimos",
+  "term": "sheimos",
+  "variants": [
+   "shaimos"
+  ],
+  "he": "שמות",
+  "def": "Worn-out sacred writings that must be buried."
+ },
+ {
+  "id": "tefachim",
+  "term": "tefachim",
+  "variants": [
+   "tefach",
+   "tephachim"
+  ],
+  "he": "טפח",
+  "def": "Handbreadths; a tefach is a halachic measure of about 8-10 cm."
+ },
+ {
+  "id": "amos",
+  "term": "amos",
+  "variants": [],
+  "he": "אמות",
+  "def": "Cubits; an amah is a halachic measure of about 48-58 cm."
+ },
+ {
+  "id": "mechitza",
+  "term": "mechitza",
+  "variants": [
+   "mechitzah",
+   "mechitzos",
+   "mechitzot"
+  ],
+  "he": "מחיצה",
+  "def": "A partition; the divider between men and women."
+ },
+ {
+  "id": "lechi",
+  "term": "lechi",
+  "variants": [
+   "lechy"
+  ],
+  "he": "לחי",
+  "def": "A vertical post used as part of an eruv."
+ },
+ {
+  "id": "kapparos",
+  "term": "kapparos",
+  "variants": [
+   "kaparot",
+   "kapparot"
+  ],
+  "he": "כפרות",
+  "def": "The custom of symbolically transferring one's sins before Yom Kippur, often using a chicken."
+ },
+ {
+  "id": "mishloach-manos",
+  "term": "Mishloach Manos",
+  "variants": [
+   "shaloch manos",
+   "mishloach manot",
+   "mishlach manos"
+  ],
+  "he": "משלוח מנות",
+  "def": "Gifts of food sent to friends on Purim."
+ },
+ {
+  "id": "hachnasas-orchim",
+  "term": "hachnasas orchim",
+  "variants": [
+   "hachnasat orchim"
+  ],
+  "he": "הכנסת אורחים",
+  "def": "Hospitality to guests."
+ },
+ {
+  "id": "bikur-cholim",
+  "term": "bikur cholim",
+  "variants": [
+   "bikkur cholim"
+  ],
+  "he": "ביקור חולים",
+  "def": "Visiting the sick."
+ },
+ {
+  "id": "choleh",
+  "term": "choleh",
+  "variants": [
+   "chole",
+   "cholim"
+  ],
+  "he": "חולה",
+  "def": "A sick person."
+ },
+ {
+  "id": "avel",
+  "term": "avel",
+  "variants": [
+   "aveilim",
+   "aveil"
+  ],
+  "he": "אבל",
+  "def": "A mourner."
+ },
+ {
+  "id": "nifter",
+  "term": "nifter",
+  "variants": [],
+  "he": "נפטר",
+  "def": "Passed away."
+ },
+ {
+  "id": "chatzitza",
+  "term": "chatzitza",
+  "variants": [
+   "chatzitzah"
+  ],
+  "he": "חציצה",
+  "def": "A barrier or intervening substance, such as one that invalidates a tevilah."
+ },
+ {
+  "id": "tevilah",
+  "term": "tevilah",
+  "variants": [
+   "tevila",
+   "tevillas"
+  ],
+  "he": "טבילה",
+  "def": "Immersion in a mikvah."
+ },
+ {
+  "id": "tovel",
+  "term": "tovel",
+  "variants": [
+   "toveled",
+   "toveling",
+   "toivel"
+  ],
+  "he": "טובל",
+  "def": "To immerse in a mikvah (Yiddish usage)."
+ },
+ {
+  "id": "yotze",
+  "term": "yotze",
+  "variants": [
+   "yotzei"
+  ],
+  "he": "יוצא",
+  "def": "Fulfilling one's obligation."
+ },
+ {
+  "id": "machmir",
+  "term": "machmir",
+  "variants": [
+   "machmirim"
+  ],
+  "he": "מחמיר",
+  "def": "Being stringent."
+ },
+ {
+  "id": "makpid",
+  "term": "makpid",
+  "variants": [],
+  "he": "מקפיד",
+  "def": "Being particular or careful."
+ },
+ {
+  "id": "siyum",
+  "term": "siyum",
+  "variants": [
+   "siyumim"
+  ],
+  "he": "סיום",
+  "def": "A celebration marking the completion of learning a tractate or other body of Torah."
+ },
+ {
+  "id": "chizuk",
+  "term": "chizuk",
+  "variants": [
+   "chizzuk"
+  ],
+  "he": "חיזוק",
+  "def": "Encouragement; strengthening."
+ },
+ {
+  "id": "shalom",
+  "term": "shalom",
+  "variants": [
+   "sholom"
+  ],
+  "he": "שלום",
+  "def": "Peace."
+ },
+ {
+  "id": "sholom-bayis",
+  "term": "sholom bayis",
+  "variants": [
+   "shalom bayis",
+   "shalom bayit",
+   "sholom bayit"
+  ],
+  "he": "שלום בית",
+  "def": "Peace and harmony in the home."
+ },
+ {
+  "id": "mazel-tov",
+  "term": "mazel tov",
+  "variants": [
+   "mazal tov",
+   "mazel-tov"
+  ],
+  "he": "מזל טוב",
+  "def": "Congratulations; literally \"good fortune\"."
+ },
+ {
+  "id": "beis-medrash",
+  "term": "Beis Medrash",
+  "variants": [
+   "beis medresh",
+   "beis midrash",
+   "bais medrash",
+   "beis hamedrash"
+  ],
+  "he": "בית מדרש",
+  "def": "A study hall."
+ },
+ {
+  "id": "beis-hamikdash",
+  "term": "Beis HaMikdash",
+  "variants": [
+   "bais hamikdash",
+   "beis hamikdosh",
+   "bais hamikdosh"
+  ],
+  "he": "בית המקדש",
+  "def": "The Holy Temple in Jerusalem."
+ },
+ {
+  "id": "beis-din",
+  "term": "Beis Din",
+  "variants": [
+   "bais din"
+  ],
+  "he": "בית דין",
+  "def": "A rabbinical court."
+ },
+ {
+  "id": "chazaras-hashatz",
+  "term": "chazaras hashatz",
+  "variants": [
+   "chazaras hashat\"z",
+   "chazarat hashatz"
+  ],
+  "he": "חזרת הש״ץ",
+  "def": "The chazzan's repetition of Shemoneh Esrei."
+ },
+ {
+  "id": "krias-hatorah",
+  "term": "krias hatorah",
+  "variants": [
+   "kriat hatorah"
+  ],
+  "he": "קריאת התורה",
+  "def": "The public reading of the Torah."
+ },
+ {
+  "id": "hoshana-rabbah",
+  "term": "Hoshana Rabbah",
+  "variants": [
+   "hoshana rabba",
+   "hoshanah rabbah"
+  ],
+  "he": "הושענא רבה",
+  "def": "The seventh day of Succos."
+ },
+ {
+  "id": "simchas-torah",
+  "term": "Simchas Torah",
+  "variants": [
+   "simchat torah"
+  ],
+  "he": "שמחת תורה",
+  "def": "The festival celebrating the completion of the yearly cycle of Torah readings."
+ },
+ {
+  "id": "boruch-hashem",
+  "term": "boruch Hashem",
+  "variants": [
+   "baruch hashem"
+  ],
+  "he": "ברוך השם",
+  "def": "Thank God; blessed is God."
+ },
+ {
+  "id": "davka",
+  "term": "davka",
+  "variants": [],
+  "he": "דווקא",
+  "def": "Specifically; precisely."
+ },
+ {
+  "id": "yid",
+  "term": "yid",
+  "variants": [
+   "yidden"
+  ],
+  "he": "איד",
+  "def": "A Jew (Yiddish)."
+ },
+ {
+  "id": "tatte",
+  "term": "tatte",
+  "variants": [
+   "tate",
+   "tatti"
+  ],
+  "he": "טאַטע",
+  "def": "Father (Yiddish)."
+ },
+ {
+  "id": "shver",
+  "term": "shver",
+  "variants": [],
+  "he": "שווער",
+  "def": "Father-in-law (Yiddish)."
+ },
+ {
+  "id": "kehilla",
+  "term": "kehilla",
+  "variants": [
+   "kehillah",
+   "kehilos",
+   "kehillos"
+  ],
+  "he": "קהילה",
+  "def": "A community or congregation."
+ },
+ {
+  "id": "aron",
+  "term": "aron",
+  "variants": [
+   "aron kodesh"
+  ],
+  "he": "ארון",
+  "def": "The ark in which the Torah scrolls are kept."
+ },
+ {
+  "id": "mizbeach",
+  "term": "mizbeach",
+  "variants": [
+   "mizbeyach"
+  ],
+  "he": "מזבח",
+  "def": "The altar."
+ },
+ {
+  "id": "mishkan",
+  "term": "Mishkan",
+  "variants": [],
+  "he": "משכן",
+  "def": "The Tabernacle built by the Jews in the wilderness."
+ },
+ {
+  "id": "elul",
+  "term": "Elul",
+  "variants": [],
+  "he": "אלול",
+  "def": "The month before Rosh Hashanah, a time of preparation for the High Holidays."
+ },
+ {
+  "id": "adar",
+  "term": "Adar",
+  "variants": [],
+  "he": "אדר",
+  "def": "The month in which Purim falls."
+ },
+ {
+  "id": "kislev",
+  "term": "Kislev",
+  "variants": [],
+  "he": "כסלו",
+  "def": "The month in which Chanukah begins."
+ },
+ {
+  "id": "tishrei",
+  "term": "Tishrei",
+  "variants": [
+   "tishri"
+  ],
+  "he": "תשרי",
+  "def": "The month of the High Holidays and Succos."
+ },
+ {
+  "id": "sefiras-haomer",
+  "term": "sefiras ha'omer",
+  "variants": [
+   "sefirah",
+   "sefira",
+   "sefirat haomer"
+  ],
+  "he": "ספירת העומר",
+  "def": "The counting of the Omer, the 49 days between Pesach and Shavuos."
+ },
+ {
+  "id": "karpas",
+  "term": "karpas",
+  "variants": [],
+  "he": "כרפס",
+  "def": "The vegetable dipped in salt water at the Pesach Seder."
+ },
+ {
+  "id": "marror",
+  "term": "marror",
+  "variants": [
+   "maror"
+  ],
+  "he": "מרור",
+  "def": "The bitter herbs eaten at the Pesach Seder."
+ },
+ {
+  "id": "semicha",
+  "term": "semicha",
+  "variants": [
+   "semichah"
+  ],
+  "he": "סמיכה",
+  "def": "Rabbinic ordination."
+ },
+ {
+  "id": "drasha",
+  "term": "drasha",
+  "variants": [
+   "drashah",
+   "drosha",
+   "drashos"
+  ],
+  "he": "דרשה",
+  "def": "A sermon or Torah discourse."
+ },
+ {
+  "id": "mashal",
+  "term": "mashal",
+  "variants": [
+   "meshalim",
+   "moshol"
+  ],
+  "he": "משל",
+  "def": "A parable."
+ },
+ {
+  "id": "parnasah",
+  "term": "parnasah",
+  "variants": [
+   "parnassah",
+   "parnasa"
+  ],
+  "he": "פרנסה",
+  "def": "Livelihood."
+ },
+ {
+  "id": "emunah",
+  "term": "emunah",
+  "variants": [],
+  "he": "אמונה",
+  "def": "Faith."
+ },
+ {
+  "id": "bitachon",
+  "term": "bitachon",
+  "variants": [],
+  "he": "בטחון",
+  "def": "Trust in God."
+ },
+ {
+  "id": "tzadik",
+  "term": "tzadik",
+  "variants": [
+   "tzaddik",
+   "tzadikim",
+   "tzaddikim"
+  ],
+  "he": "צדיק",
+  "def": "A righteous person."
+ },
+ {
+  "id": "niddah",
+  "term": "niddah",
+  "variants": [
+   "nidda",
+   "nidah"
+  ],
+  "he": "נדה",
+  "def": "The status of a woman during and after her menstrual period, until immersion in a mikvah."
+ },
+ {
+  "id": "peyos",
+  "term": "peyos",
+  "variants": [
+   "pe'os",
+   "payos",
+   "peyes"
+  ],
+  "he": "פאות",
+  "def": "Sidelocks."
+ },
+ {
+  "id": "ribis",
+  "term": "ribis",
+  "variants": [
+   "ribbis",
+   "ribbit"
+  ],
+  "he": "רבית",
+  "def": "Interest on a loan, which is forbidden between Jews."
+ },
+ {
+  "id": "orlah",
+  "term": "orlah",
+  "variants": [
+   "orla"
+  ],
+  "he": "ערלה",
+  "def": "Fruit of a tree during its first three years, which may not be eaten."
+ },
+ {
+  "id": "lechem",
+  "term": "lechem",
+  "variants": [],
+  "he": "לחם",
+  "def": "Bread."
+ },
+ {
+  "id": "mayim",
+  "term": "mayim",
+  "variants": [],
+  "he": "מים",
+  "def": "Water."
+ },
+ {
+  "id": "middos",
+  "term": "middos",
+  "variants": [
+   "midot",
+   "middot"
+  ],
+  "he": "מידות",
+  "def": "Character traits."
+ },
+ {
+  "id": "shtender",
+  "term": "shtender",
+  "variants": [
+   "shtenders"
+  ],
+  "he": "שטענדער",
+  "def": "A lectern or stand used for learning (Yiddish)."
+ },
+ {
+  "id": "lamdan",
+  "term": "lamdan",
+  "variants": [
+   "lamdanim"
+  ],
+  "he": "למדן",
+  "def": "A learned Torah scholar."
+ },
+ {
+  "id": "chassidishe",
+  "term": "chassidishe",
+  "variants": [
+   "chassidish",
+   "chasidishe"
+  ],
+  "he": "חסידיש",
+  "def": "Chassidic (Yiddish)."
+ },
+ {
+  "id": "erliche",
+  "term": "erliche",
+  "variants": [
+   "ehrliche",
+   "erlich",
+   "ehrlich"
+  ],
+  "he": "ערליך",
+  "def": "Honest, upright, decent (Yiddish)."
+ },
+ {
+  "id": "shas",
+  "term": "Shas",
+  "variants": [],
+  "he": "ש״ס",
+  "def": "The Talmud as a whole."
+ },
+ {
+  "id": "amud",
+  "term": "amud",
+  "variants": [],
+  "he": "עמוד",
+  "def": "A column of a Talmud page."
+ },
+ {
+  "id": "melamed",
+  "term": "melamed",
+  "variants": [
+   "melamdim"
+  ],
+  "he": "מלמד",
+  "def": "A teacher of young children."
+ },
+ {
+  "id": "shadchanus",
+  "term": "shadchanus",
+  "variants": [],
+  "he": "שדכנות",
+  "def": "Matchmaking; a matchmaker's fee."
+ },
+ {
+  "id": "kohen-gadol",
+  "term": "kohen gadol",
+  "variants": [],
+  "he": "כהן גדול",
+  "def": "The High Priest."
+ },
+ {
+  "id": "tefillah-betzibbur",
+  "term": "tefillah betzibbur",
+  "variants": [
+   "tefillah b'tzibbur"
+  ],
+  "he": "תפילה בציבור",
+  "def": "Prayer with a minyan."
+ },
+ {
+  "id": "tzibbur",
+  "term": "tzibbur",
+  "variants": [
+   "tzibur"
+  ],
+  "he": "ציבור",
+  "def": "The congregation; the community."
+ },
+ {
+  "id": "yamim-noraim",
+  "term": "yamim noraim",
+  "variants": [],
+  "he": "ימים נוראים",
+  "def": "The High Holidays, Rosh Hashanah and Yom Kippur."
+ },
+ {
+  "id": "aseres-yemei-teshuvah",
+  "term": "Aseres Yemei Teshuvah",
+  "variants": [
+   "aseret yemei teshuvah"
+  ],
+  "he": "עשרת ימי תשובה",
+  "def": "The Ten Days of Repentance, from Rosh Hashanah through Yom Kippur."
+ },
+ {
+  "id": "korban",
+  "term": "korban",
+  "variants": [
+   "korbanos",
+   "korbonos",
+   "korbanot"
+  ],
+  "he": "קרבן",
+  "def": "A sacrifice or offering."
+ },
+ {
+  "id": "kisuy-hadam",
+  "term": "kisuy hadam",
+  "variants": [],
+  "he": "כיסוי הדם",
+  "def": "The mitzvah of covering the blood of a slaughtered bird or wild animal."
+ },
+ {
+  "id": "beheimah",
+  "term": "beheimah",
+  "variants": [
+   "beheima",
+   "beheimos"
+  ],
+  "he": "בהמה",
+  "def": "An animal, especially a domesticated animal."
+ },
+ {
+  "id": "chalif",
+  "term": "chalif",
+  "variants": [
+   "chalaf"
+  ],
+  "he": "חלף",
+  "def": "The knife used for ritual slaughter."
+ },
+ {
+  "id": "milah",
+  "term": "milah",
+  "variants": [],
+  "he": "מילה",
+  "def": "Circumcision."
+ },
+ {
+  "id": "shuckeling",
+  "term": "shuckeling",
+  "variants": [
+   "shuckling",
+   "shokeling"
+  ],
+  "he": "שאָקלען",
+  "def": "Swaying back and forth while praying or learning (Yiddish)."
+ },
+ {
+  "id": "vidui",
+  "term": "vidui",
+  "variants": [
+   "viduy"
+  ],
+  "he": "וידוי",
+  "def": "Confession of sins."
+ },
+ {
+  "id": "negel-vasser",
+  "term": "negel vasser",
+  "variants": [
+   "negel vaser",
+   "negelwasser"
+  ],
+  "he": "נעגל וואַסער",
+  "def": "Water poured over the hands upon waking (Yiddish)."
  }
 ];
