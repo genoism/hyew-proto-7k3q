@@ -15743,6 +15743,294 @@ window.HYEW = window.HYEW || {};
   "he": "מתפלל בשלומה של מלכות",
   "def": "Pray for the welfare of the government.",
   "hebrewOnly": true
+ },
+ {
+  "id": "he-omer",
+  "term": "omer",
+  "variants": [],
+  "he": "עומר",
+  "def": "The measure of barley offered on the second day of Pesach; also the 49-day counting period from Pesach to Shavuos.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-baalei-habris",
+  "term": "baalei habris",
+  "variants": [],
+  "he": "בעלי הברית",
+  "def": "The principals of a bris: the father, the sandek and the mohel.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-lichvod",
+  "term": "lichvod",
+  "variants": [],
+  "he": "לכבוד",
+  "def": "In honor of.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-neilas-hasandal",
+  "term": "ne'ilas hasandal",
+  "variants": [],
+  "he": "נעילת הסנדל",
+  "def": "Wearing leather shoes, one of the prohibitions of Tisha B'Av and Yom Kippur.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-kol-shekein-2",
+  "term": "kol shekein",
+  "variants": [],
+  "he": "כל שכן",
+  "def": "All the more so.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-hamavdil",
+  "term": "hamavdil",
+  "variants": [],
+  "he": "המבדיל",
+  "def": "The blessing of Havdalah that distinguishes the holy from the ordinary.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-pachos-mikshiur",
+  "term": "pachos mikshiur",
+  "variants": [],
+  "he": "פחות מכשיעור",
+  "def": "Less than the minimum quantity (for which one is liable).",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-peer",
+  "term": "pe'er",
+  "variants": [],
+  "he": "פאר",
+  "def": "Glory or splendor; Tefillin are called \"pe'er\".",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-aveilus-shel-yom",
+  "term": "aveilus shel yom",
+  "variants": [],
+  "he": "אבלות של יום",
+  "def": "The mourning of the day (of Tisha B'Av).",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mitzvah-kiyumis",
+  "term": "mitzvah kiyumis",
+  "variants": [],
+  "he": "מצוה קיומית",
+  "def": "A mitzvah one fulfills by doing it, but which one is not obligated to pursue.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mitzvah-chiyuvis",
+  "term": "mitzvah chiyuvis",
+  "variants": [],
+  "he": "מצוה חיובית",
+  "def": "An obligatory mitzvah, which one must actively fulfill.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-tzarich",
+  "term": "tzarich",
+  "variants": [],
+  "he": "צריך",
+  "def": "Must; one needs to.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-shetorasam-umanusam",
+  "term": "shetorasam umanusam",
+  "variants": [],
+  "he": "שתורתם אומנתם",
+  "def": "Those whose occupation is Torah study.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-roshem",
+  "term": "roshem",
+  "variants": [],
+  "he": "רושם",
+  "def": "An impression.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-shenitan-bsinai",
+  "term": "shenitan b'Sinai",
+  "variants": [],
+  "he": "שניתן בסיני",
+  "def": "That was given at Sinai.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-rishon",
+  "term": "rishon",
+  "variants": [],
+  "he": "ראשון",
+  "def": "One of the Rishonim, the early halachic authorities.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-onkelos",
+  "term": "Onkelos",
+  "variants": [],
+  "he": "אונקלוס",
+  "def": "The author of the standard Aramaic translation (Targum) of the Torah.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-al-pi-ruach-hakodesh",
+  "term": "al pi ruach hakodesh",
+  "variants": [],
+  "he": "על פי רוח הקודש",
+  "def": "By means of divine inspiration.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-targum-yerushalmi",
+  "term": "Targum Yerushalmi",
+  "variants": [],
+  "he": "תרגום ירושלמי",
+  "def": "The Jerusalem (Palestinian) Aramaic translation of the Torah.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-shelah",
+  "term": "Shelah",
+  "variants": [],
+  "he": "שלה",
+  "def": "Rabbi Yeshayah Horowitz, author of Shnei Luchos HaBris.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-bgeder-kriah",
+  "term": "b'geder kriah",
+  "variants": [],
+  "he": "בגדר קריאה",
+  "def": "In the category of reading.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-bgeder-limud",
+  "term": "b'geder limud",
+  "variants": [],
+  "he": "בגדר לימוד",
+  "def": "In the category of study.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-pesuchah-o-stumah",
+  "term": "pesuchah o stumah",
+  "variants": [],
+  "he": "פתוחה או סתומה",
+  "def": "An open or closed paragraph (of the Torah text).",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-udavid-kmar-avid",
+  "term": "ud'avid k'mar avid",
+  "variants": [],
+  "he": "ודעביד כמר עביד",
+  "def": "\"Whoever does like this master has done (properly)\" — either way is acceptable.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-laomer",
+  "term": "la'omer",
+  "variants": [],
+  "he": "לעומר",
+  "def": "\"To the Omer\" — one version of the wording in the Sefirah count.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-baomer",
+  "term": "ba'omer",
+  "variants": [],
+  "he": "בעומר",
+  "def": "\"Of the Omer\" — one version of the wording in the Sefirah count.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-nuschaos",
+  "term": "nuschaos",
+  "variants": [],
+  "he": "נוסחאות",
+  "def": "Versions or textual readings.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-btzibbur",
+  "term": "b'tzibbur",
+  "variants": [],
+  "he": "בציבור",
+  "def": "With the congregation.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-zman",
+  "term": "zman",
+  "variants": [],
+  "he": "זמן",
+  "def": "The (proper) time.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-birkas-hamapil",
+  "term": "birkas hamapil",
+  "variants": [],
+  "he": "ברכת המפיל",
+  "def": "The blessing recited before going to sleep.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-ltzorech-sheinah",
+  "term": "l'tzorech sheinah",
+  "variants": [],
+  "he": "לצורך שינה",
+  "def": "For the sake of sleep.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-shirah-bfeh",
+  "term": "shirah b'feh",
+  "variants": [],
+  "he": "שירה בפה",
+  "def": "Vocal song (singing without instruments).",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-maras-ayin",
+  "term": "mar'as ayin",
+  "variants": [],
+  "he": "מראת עין",
+  "def": "The appearance of wrongdoing in the eyes of onlookers.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-zman-sefirah",
+  "term": "zman sefirah",
+  "variants": [],
+  "he": "זמן ספירה",
+  "def": "The period of the Sefirah (mourning) days.",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-mitzvos-einam-tzrichos-kavanah",
+  "term": "mitzvos einam tzrichos kavanah",
+  "variants": [],
+  "he": "מצות אינם צריכים כוונה",
+  "def": "The view that mitzvos do not require intent (to fulfill them).",
+  "hebrewOnly": true
+ },
+ {
+  "id": "he-kavanah-lhefech",
+  "term": "kavanah l'hefech",
+  "variants": [],
+  "he": "כוונה להיפך",
+  "def": "Intent to the contrary (not to fulfill the mitzvah).",
+  "hebrewOnly": true
  }
 ];
   extra.forEach(function (e) { T.push(e); });
@@ -21932,6 +22220,117 @@ window.HYEW = window.HYEW || {};
 },
 "מתפלל בשלומה של מלכות": {
 "id": "he-mispallel-bishlomah-shel-malchus"
+},
+"עומר": {
+"id": "he-omer"
+},
+"בעלי הברית": {
+"id": "he-baalei-habris"
+},
+"לכבוד": {
+"id": "he-lichvod"
+},
+"נעילת הסנדל": {
+"id": "he-neilas-hasandal"
+},
+"כל שכן": {
+"id": "he-kol-shekein-2"
+},
+"המבדיל": {
+"id": "he-hamavdil"
+},
+"בורא מאורי האש": {
+"id": "borei-meorei-haeish"
+},
+"פחות מכשיעור": {
+"id": "he-pachos-mikshiur"
+},
+"פאר": {
+"id": "he-peer"
+},
+"אבלות של יום": {
+"id": "he-aveilus-shel-yom"
+},
+"מצוה קיומית": {
+"id": "he-mitzvah-kiyumis"
+},
+"מצוה חיובית": {
+"id": "he-mitzvah-chiyuvis"
+},
+"צריך": {
+"id": "he-tzarich"
+},
+"שתורתם אומנתם": {
+"id": "he-shetorasam-umanusam"
+},
+"רושם": {
+"id": "he-roshem"
+},
+"שניתן בסיני": {
+"id": "he-shenitan-bsinai"
+},
+"ראשון": {
+"id": "he-rishon"
+},
+"אונקלוס": {
+"id": "he-onkelos"
+},
+"על פי רוח הקודש": {
+"id": "he-al-pi-ruach-hakodesh"
+},
+"תרגום ירושלמי": {
+"id": "he-targum-yerushalmi"
+},
+"שלה": {
+"id": "he-shelah"
+},
+"בגדר קריאה": {
+"id": "he-bgeder-kriah"
+},
+"בגדר לימוד": {
+"id": "he-bgeder-limud"
+},
+"פתוחה או סתומה": {
+"id": "he-pesuchah-o-stumah"
+},
+"ודעביד כמר עביד": {
+"id": "he-udavid-kmar-avid"
+},
+"לעומר": {
+"id": "he-laomer"
+},
+"בעומר": {
+"id": "he-baomer"
+},
+"נוסחאות": {
+"id": "he-nuschaos"
+},
+"בציבור": {
+"id": "he-btzibbur"
+},
+"זמן": {
+"id": "he-zman"
+},
+"ברכת המפיל": {
+"id": "he-birkas-hamapil"
+},
+"לצורך שינה": {
+"id": "he-ltzorech-sheinah"
+},
+"שירה בפה": {
+"id": "he-shirah-bfeh"
+},
+"מראת עין": {
+"id": "he-maras-ayin"
+},
+"זמן ספירה": {
+"id": "he-zman-sefirah"
+},
+"מצות אינם צריכים כוונה": {
+"id": "he-mitzvos-einam-tzrichos-kavanah"
+},
+"כוונה להיפך": {
+"id": "he-kavanah-lhefech"
 }
 };
 })();

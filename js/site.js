@@ -118,7 +118,20 @@
   };
   /* Sheets newest first */
   H.sortedSheets = function () {
-    return (H.sheets || []).slice().sort(function (a, b) { return Number(b.number) - Number(a.number); });
+    /* Numbered sheets first, by issue number descending; sheets without a
+     * number (non-numeric id, e.g. the Sefira paper) follow, by date descending. */
+    function numbered(x) { return /^\d+$/.test(String(x.id)); }
+    return (H.sheets || []).slice().sort(function (a, b) {
+      var na = numbered(a), nb = numbered(b);
+      if (na && nb) return Number(b.number) - Number(a.number);
+      if (na !== nb) return na ? -1 : 1;
+      return String(b.date || "").localeCompare(String(a.date || ""));
+    });
+  };
+  /* Label shown in place of the issue number: "No. 142", or "Sefira" for the unnumbered Sefira paper. */
+  H.sheetNo = function (s) {
+    if (/^\d+$/.test(String(s.id))) return "No. " + s.number;
+    return s.number ? String(s.number) : String(s.id);
   };
   H.sheetText = function (s) { return s._text || (s._text = H.plain(H.sheetBody(s))); };
   /* First ~100 characters of a sheet's body, cut at a word boundary, for lists. */
@@ -147,14 +160,14 @@
       }),
       sheets: H.sortedSheets().filter(function (it) {
         var p = H.sheetParsha(it);
-        var parts = [it.title, it.excerpt || "", H.sheetText(it), it.year, "No. " + it.number];
+        var parts = [it.title, it.excerpt || "", H.sheetText(it), it.year, H.sheetNo(it)];
         if (p) parts.push(p.en, p.he);
         return hit(parts);
       })
     };
   };
   H.sheetMeta = function (s) {
-    var parts = ["No. " + s.number];
+    var parts = [H.sheetNo(s)];
     var p = H.sheetParsha(s);
     if (p) parts.push(p.en);
     var d = H.fmtSheetDate(s);
@@ -481,7 +494,7 @@
     tag = tag || "h1";
     var p = H.sheetParsha(s);
     var right = (p ? H.esc(p.en) + " · " : "") + H.esc(H.fmtSheetDate(s));
-    return '<div class="mast"><div class="row sc"><span>No. ' + s.number + "</span><span lang=\"he\">בס״ד</span><span>" +
+    return '<div class="mast"><div class="row sc"><span>' + H.sheetNo(s) + "</span><span lang=\"he\">בס״ד</span><span>" +
       right + '</span></div><div class="t">Have You Ever Wondered<span>…</span></div></div>' +
       "<" + tag + ' class="sheet-title" id="sheet-title">' + H.esc(s.title).replace(/\?$/, "<em>?</em>") + "</" + tag + ">";
   };

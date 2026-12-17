@@ -25,7 +25,7 @@
     var rows = H.sortedSheets().map(function (s) {
       var lead = H.sheetLead(s, 100);
       return '<li><a href="' + H.sheetUrl(s) + '">' +
-        '<span class="meta-col"><span class="num">No. ' + s.number + '</span><span class="when">' + esc(H.fmtSheetDate(s)) + "</span></span>" +
+        '<span class="meta-col"><span class="num">' + H.sheetNo(s) + '</span><span class="when">' + esc(H.fmtSheetDate(s)) + "</span></span>" +
         '<span class="body-col"><span class="t">' + esc(s.title) + "</span>" +
         (lead ? '<span class="ex">' + esc(lead) + "</span>" : "") +
         "</span></a></li>";
@@ -104,10 +104,10 @@
       crumbs += "<span>/</span><a href=\"parsha-sheets.html#" + bk.id + '">' + esc(bk.en) +
         '</a><span>/</span><a href="' + H.parshaUrl(ps.slug) + '">' + esc(ps.en) + "</a>";
     }
-    crumbs += '<span>/</span><span aria-current="page">No. ' + s.number + "</span></nav>";
+    crumbs += '<span>/</span><span aria-current="page">' + H.sheetNo(s) + "</span></nav>";
 
     var byline = (ps ? esc(ps.en) + " · " : "") + esc(H.fmtSheetDate(s));
-    var dateLine = (ps ? "Shabbos, " : "") + esc(H.fmtSheetDate(s)) + "<br>No. " + s.number;
+    var dateLine = (ps ? "Shabbos, " : "") + esc(H.fmtSheetDate(s)) + "<br>" + H.sheetNo(s);
     var parshaBlock = ps
       ? '<h2 class="sc">Parsha</h2><p><a href="' + H.parshaUrl(ps.slug) + '">' + esc(ps.en) + ' <span lang="he" dir="rtl">' + esc(ps.he) + "</span></a></p>"
       : "";
