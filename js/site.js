@@ -118,7 +118,7 @@
   };
   /* Sheets newest first */
   H.sortedSheets = function () {
-    return (H.sheets || []).slice().sort(function (a, b) { return a.date < b.date ? 1 : -1; });
+    return (H.sheets || []).slice().sort(function (a, b) { return Number(b.number) - Number(a.number); });
   };
   H.sheetText = function (s) { return s._text || (s._text = H.plain(H.sheetBody(s))); };
   /* First ~100 characters of a sheet's body, cut at a word boundary, for lists. */
