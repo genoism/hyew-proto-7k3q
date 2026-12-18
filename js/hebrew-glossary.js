@@ -16031,7 +16031,215 @@ window.HYEW = window.HYEW || {};
   "he": "כוונה להיפך",
   "def": "Intent to the contrary (not to fulfill the mitzvah).",
   "hebrewOnly": true
- }
+ },
+{
+ "id": "he-huktza-lmitzvaso",
+ "term": "huktza l'mitzvaso",
+ "variants": [],
+ "he": "הוקצה למצותו",
+ "def": "Designated and set aside for its mitzvah, rendering it prohibited for personal benefit.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-shiur-hadlakah",
+ "term": "shiur hadlakah",
+ "variants": [],
+ "he": "שיעור הדלקה",
+ "def": "The required minimum duration of lighting (for Chanukah candles, at least half an hour).",
+ "hebrewOnly": true
+},
+{
+ "id": "he-shelo-bderech-bizayon",
+ "term": "shelo b'derech bizayon",
+ "variants": [],
+ "he": "שלא בדרך בזיון",
+ "def": "Not in a disrespectful or disgraceful manner.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-pesulei-hamukdashin",
+ "term": "pesulei hamukdashin",
+ "variants": [],
+ "he": "פסולי המוקדשין",
+ "def": "Consecrated offerings that became disqualified and must be burned.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-zos-chanukah",
+ "term": "Zos Chanukah",
+ "variants": [],
+ "he": "זאת חנוכה",
+ "def": "The eighth and final day of Chanukah, named for the Torah reading beginning 'Zos chanukas hamizbei'ach.'",
+ "hebrewOnly": true
+},
+{
+ "id": "he-shema-yavo-lyedei-takalah",
+ "term": "shema yavo l'yedei takalah",
+ "variants": [],
+ "he": "שמא יבוא לידי תקלה",
+ "def": "Lest one inadvertently come to a halachic pitfall or transgression.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-hazmanah-lav-milsa-hi",
+ "term": "hazmanah lav milsa hi",
+ "variants": [],
+ "he": "הזמנה לאו מילתא היא",
+ "def": "Mere designation or preparation of an object for a mitzvah does not confer halachic status upon it.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-sereifas-hashemen-vhapesilos",
+ "term": "sereifas hashemen v'hapesilos",
+ "variants": [],
+ "he": "שריפת השמן והפתילות",
+ "def": "The burning of the leftover Chanukah oil and wicks.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-or-haganuz",
+ "term": "Or HaGanuz",
+ "variants": [],
+ "he": "אור הגנוז",
+ "def": "The hidden primordial spiritual light of Creation, reserved for the righteous.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-sifrei-kabbalah-vchassidus",
+ "term": "sifrei Kabbalah v'Chassidus",
+ "variants": [],
+ "he": "ספרי קבלה וחסידות",
+ "def": "Works of Jewish mysticism (Kabbalah) and Chassidic thought.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-maamad-brov-am",
+ "term": "ma'amad b'rov am",
+ "variants": [],
+ "he": "מעמד ברוב עם",
+ "def": "A public gathering or ceremony with a large crowd.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-zemiros",
+ "term": "zemiros",
+ "variants": [],
+ "he": "זמירות",
+ "def": "Liturgical songs or hymns sung on Shabbos, Yom Tov, and festive occasions.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-pirkei-tehillim",
+ "term": "pirkei Tehillim",
+ "variants": [],
+ "he": "פרקי תהילים",
+ "def": "Chapters of the Book of Psalms.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-siddur-haarizal",
+ "term": "Siddur HaArizal",
+ "variants": [],
+ "he": "סידור האריז״ל",
+ "def": "The prayer book arranged according to the kabbalistic teachings of Rabbi Yitzchak Luria (the Arizal).",
+ "hebrewOnly": true
+},
+{
+ "id": "he-shemanim-ufesilos",
+ "term": "shemanim u'fesilos",
+ "variants": [],
+ "he": "שמנים ופתילות",
+ "def": "Oils and wicks (specifically those left over from the Chanukah menorah).",
+ "hebrewOnly": true
+},
+{
+ "id": "he-hadlakas-hamenorah",
+ "term": "hadlakas hamenorah",
+ "variants": [],
+ "he": "הדלקת המנורה",
+ "def": "The lighting of the menorah.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-hachanah-lmitzvah",
+ "term": "hachanah l'mitzvah",
+ "variants": [],
+ "he": "הכנה למצוה",
+ "def": "Preparation for performing a mitzvah.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-katan-bkamus",
+ "term": "katan b'kamus",
+ "variants": [],
+ "he": "קטן בכמות",
+ "def": "Small in quantity or size.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-gadol-beichus",
+ "term": "gadol b'eichus",
+ "variants": [],
+ "he": "גדול באיכות",
+ "def": "Great in quality or significance.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-mefis-mursa",
+ "term": "mefis mursa",
+ "variants": [],
+ "he": "מפיס מורסא",
+ "def": "Lancing or opening a boil or abscess (discussed in the laws of Shabbos).",
+ "hebrewOnly": true
+},
+{
+ "id": "he-pesach-opening",
+ "term": "pesach",
+ "variants": [],
+ "he": "פתח",
+ "def": "An opening or aperture (whose deliberate creation on Shabbos can violate Makeh B'Patish).",
+ "hebrewOnly": true
+},
+{
+ "id": "he-melacha-sheeinah-tzrichah-lgufah",
+ "term": "melacha she'einah tzrichah l'gufah",
+ "variants": [],
+ "he": "מלאכה שאינה צריכה לגופה",
+ "def": "A Shabbos labor performed for a purpose other than its primary intended function, generally prohibited Rabbinically.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-bmakom-tzaar",
+ "term": "b'makom tza'ar",
+ "variants": [],
+ "he": "במקום צער",
+ "def": "In a situation involving physical pain or discomfort, where certain Rabbinic prohibitions were not imposed.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-shelo-bmakom-tzaar",
+ "term": "shelo b'makom tza'ar",
+ "variants": [],
+ "he": "שלא במקום צער",
+ "def": "Not in a situation of pain or discomfort.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-tzad-lhakel",
+ "term": "tzad l'hakel",
+ "variants": [],
+ "he": "צד להקל",
+ "def": "A halachic basis or angle for leniency.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-mishum-chovel",
+ "term": "mishum chovel",
+ "variants": [],
+ "he": "משום חובל",
+ "def": "Because of the Shabbos prohibition of wounding (drawing blood).",
+ "hebrewOnly": true
+}
 ];
   extra.forEach(function (e) { T.push(e); });
   HYEW.hebrewGlossary = {
@@ -22331,6 +22539,84 @@ window.HYEW = window.HYEW || {};
 },
 "כוונה להיפך": {
 "id": "he-kavanah-lhefech"
+},
+"הוקצה למצותו": {
+"id": "he-huktza-lmitzvaso"
+},
+"שיעור הדלקה": {
+"id": "he-shiur-hadlakah"
+},
+"שלא בדרך בזיון": {
+"id": "he-shelo-bderech-bizayon"
+},
+"פסולי המוקדשין": {
+"id": "he-pesulei-hamukdashin"
+},
+"זאת חנוכה": {
+"id": "he-zos-chanukah"
+},
+"שמא יבוא לידי תקלה": {
+"id": "he-shema-yavo-lyedei-takalah"
+},
+"הזמנה לאו מילתא היא": {
+"id": "he-hazmanah-lav-milsa-hi"
+},
+"שריפת השמן והפתילות": {
+"id": "he-sereifas-hashemen-vhapesilos"
+},
+"אור הגנוז": {
+"id": "he-or-haganuz"
+},
+"ספרי קבלה וחסידות": {
+"id": "he-sifrei-kabbalah-vchassidus"
+},
+"מעמד ברוב עם": {
+"id": "he-maamad-brov-am"
+},
+"זמירות": {
+"id": "he-zemiros"
+},
+"פרקי תהילים": {
+"id": "he-pirkei-tehillim"
+},
+"סידור האריז״ל": {
+"id": "he-siddur-haarizal"
+},
+"שמנים ופתילות": {
+"id": "he-shemanim-ufesilos"
+},
+"הדלקת המנורה": {
+"id": "he-hadlakas-hamenorah"
+},
+"הכנה למצוה": {
+"id": "he-hachanah-lmitzvah"
+},
+"קטן בכמות": {
+"id": "he-katan-bkamus"
+},
+"גדול באיכות": {
+"id": "he-gadol-beichus"
+},
+"מפיס מורסא": {
+"id": "he-mefis-mursa"
+},
+"פתח": {
+"id": "he-pesach-opening"
+},
+"מלאכה שאינה צריכה לגופה": {
+"id": "he-melacha-sheeinah-tzrichah-lgufah"
+},
+"במקום צער": {
+"id": "he-bmakom-tzaar"
+},
+"שלא במקום צער": {
+"id": "he-shelo-bmakom-tzaar"
+},
+"צד להקל": {
+"id": "he-tzad-lhakel"
+},
+"משום חובל": {
+"id": "he-mishum-chovel"
 }
 };
 })();

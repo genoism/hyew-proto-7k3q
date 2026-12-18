@@ -73,7 +73,7 @@
      (147 was the featured placeholder replaced by imported issue 139). */
   H.sheetAliases = {
     "147": "139",
-    "146": "archive", "145": "archive", "144": "archive", "143": "archive",
+    "146": "archive", "145": "archive", "144": "archive",
     "39": "archive"
   };
   H.sheetById = function (id) {
