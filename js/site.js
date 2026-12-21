@@ -151,7 +151,7 @@
     function hit(parts) { return re.test(parts.join(" \n ")); }
     return {
       qa: (H.qa || []).filter(function (it) {
-        var parts = [it.question, it.answer].concat((it.topics || []).map(H.topicName));
+        var parts = [H.qaPlain(it.question), H.qaPlain(it.answer)].concat((it.topics || []).map(H.topicName));
         (it.subtopics || []).forEach(function (sid) {
           var s = subtopicById[sid];
           if (s) parts.push(s.en, s.he);
@@ -314,7 +314,7 @@
         html += '<div class="drop-group"><h3>Questions &amp; Answers</h3>';
         results.qa.slice(0, 5).forEach(function (it) {
           html += '<a class="drop-item" href="' + H.qaUrl(it) + '">' +
-            "<span>" + H.highlight(it.question, q) + '</span><span class="meta">' + H.esc(H.topicLabelList(it.topics)) + "</span></a>";
+            "<span>" + H.highlight(H.qaPlain(it.question), q) + '</span><span class="meta">' + H.esc(H.topicLabelList(it.topics)) + "</span></a>";
         });
         html += "</div>";
       }
@@ -477,6 +477,33 @@
     return String(html || "").replace(/\{\{sefaria:([^|}]+)\|([\s\S]*?)\}\}/g, function (_, ref, label) {
       return H.sefariaAnchor(ref.trim(), label);
     });
+  };
+
+  /* Q&A text taken from a sheet keeps the sheet's HTML (<p>, <i>, <b>, Hebrew
+     spans, he-quote blocks, {{sefaria:...}} links). Plain-text answers (older
+     entries, paragraphs separated by blank lines) are escaped and split into <p>s. */
+  H.isRichText = function (str) { return /<\/?(p|div|span|i|b|br|ul|ol|li|h\d)\b/i.test(String(str || "")); };
+  H.qaHtml = function (str) {
+    str = String(str == null ? "" : str);
+    if (H.isRichText(str)) return H.expandSefaria(str);
+    return str.split(/\n\s*\n/).map(function (para) { return para.trim(); }).filter(Boolean)
+      .map(function (para) { return "<p>" + H.expandSefaria(H.esc(para)).replace(/\n/g, "<br>") + "</p>"; }).join("");
+  };
+  /* Plain text of a Q&A question or answer, without HTML or {{sefaria:...}} markup
+     (a Sefaria link keeps its visible label). */
+  H.qaPlain = function (str) {
+    var html = H.expandSefaria(String(str == null ? "" : str))
+      .replace(/<br\s*\/?>/gi, " ")
+      .replace(/<\/(p|div|li|h\d|blockquote)>/gi, " ");
+    var d = document.createElement("div"); d.innerHTML = html;
+    return (d.textContent || "").replace(/\s+/g, " ").trim();
+  };
+  H.qaSheetLink = function (it) {
+    if (!it || it.sheetId == null || it.sheetId === "") return "";
+    var s = H.sheetById(String(it.sheetId));
+    if (!s) return "";
+    var label = String(s.id) === "sefira" ? "From the Sefira Halacha Sheet" : "From Halacha Sheet " + H.sheetNo(s);
+    return '<p class="qa-from"><a class="u" href="' + H.sheetUrl(s) + '">' + H.esc(label) + "</a></p>";
   };
 
   /* Placeholder body for sheets that only have an excerpt (sample data). */

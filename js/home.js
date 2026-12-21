@@ -66,8 +66,8 @@
     else {
       html += '<ul class="result-list">';
       results.qa.forEach(function (it) {
-        html += '<li><a href="' + H.qaUrl(it) + '"><span class="q">' + H.highlight(it.question, q) +
-          '</span><span class="meta">' + esc(H.topicLabelList(it.topics)) + "</span>" + snip(it.answer, it.question, q) + "</a></li>";
+        html += '<li><a href="' + H.qaUrl(it) + '"><span class="q">' + H.highlight(H.qaPlain(it.question), q) +
+          '</span><span class="meta">' + esc(H.topicLabelList(it.topics)) + "</span>" + snip(H.qaPlain(it.answer), H.qaPlain(it.question), q) + "</a></li>";
       });
       html += "</ul>";
     }

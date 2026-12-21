@@ -15,7 +15,7 @@
       if (has) subject.value = want;
     }
     if (question && !question.value.trim()) {
-      var ref = src ? "“" + src.question + "”" : "a published question";
+      var ref = src ? "“" + (HYEW.qaPlain ? HYEW.qaPlain(src.question) : src.question) + "”" : "a published question";
       question.value = "Follow-up to " + ref + ":\n\n";
       try { question.setSelectionRange(question.value.length, question.value.length); } catch (e) {}
     }

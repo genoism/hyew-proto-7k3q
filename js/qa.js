@@ -13,7 +13,7 @@
 
   function qaRow(it) {
     var meta = subMode ? H.subtopicLabelList(it.subtopics) : H.topicLabelList(it.topics);
-    return '<li><a href="' + H.qaUrl(it) + '"><span class="q">' + esc(it.question) +
+    return '<li><a href="' + H.qaUrl(it) + '"><span class="q">' + H.qaHtml(it.question) +
       '</span><span class="meta">' + esc(meta) + "</span></a></li>";
   }
 
@@ -93,9 +93,9 @@
       location.replace(H.qaUrl(it) + keep + location.hash);
       return;
     }
-    document.title = it.question;
+    document.title = H.qaPlain(it.question);
     var url = location.origin + location.pathname + "?id=" + encodeURIComponent(it.slug);
-    var shareText = "Have You Ever Wondered: " + it.question;
+    var shareText = "Have You Ever Wondered: " + H.qaPlain(it.question);
     var seen = {};
     seen[it.slug] = true;
     var crumbs, chips, moreHtml;
@@ -143,9 +143,9 @@
       '<div class="single">' +
         '<article class="qa-article" aria-labelledby="qa-question">' +
           '<div class="topic-chips">' + chips + "</div>" +
-          '<h1 id="qa-question" class="gl-scope">' + esc(it.question) + "</h1>" +
-          '<p class="answer gl-scope" id="qa-answer">' + esc(it.answer) + "</p>" +
-          '<p class="disclaimer">Sample placeholder — not a psak. Please ask your rav for a personal ruling.</p>' +
+          '<h1 id="qa-question" class="gl-scope">' + H.qaHtml(it.question) + "</h1>" +
+          '<div class="answer cols gl-scope" id="qa-answer">' + H.qaHtml(it.answer) + "</div>" +
+          H.qaSheetLink(it) +
         "</article>" +
         '<aside class="single-side" aria-label="About this question">' +
           H.shareBoxHtml("Share this question", shareText, url) +
