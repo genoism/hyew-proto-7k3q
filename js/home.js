@@ -55,7 +55,7 @@
 
   /* Show where the word was found, unless it's already visible in the title */
   function snip(text, title, q) {
-    if (H.wordRe(q).test(title)) return "";
+    if (H.queryInText ? H.queryInText(title, q) : H.wordRe(q).test(title)) return "";
     var s = H.snippet(text, q);
     return s ? '<span class="snip">' + s + "</span>" : "";
   }

@@ -45,24 +45,6 @@
     var d = document.createElement("div"); d.innerHTML = html;
     return (d.textContent || "").replace(/\s+/g, " ").trim();
   };
-  H.highlight = function (text, q) {
-    var safe = H.esc(text);
-    if (!q || !q.trim()) return safe;
-    var re = H.wordRe(H.esc(q.trim()), "g");
-    return re ? safe.replace(re, "$1<mark>$2</mark>") : safe;
-  };
-  /* A short excerpt around the first match, for results pages */
-  H.snippet = function (text, q, len) {
-    len = len || 170;
-    var re = H.wordRe(q); if (!re) return "";
-    var m = re.exec(text); if (!m) return "";
-    var at = m.index + m[1].length;
-    var start = Math.max(0, at - Math.floor(len / 2));
-    if (start > 0) { var sp = text.indexOf(" ", start); if (sp !== -1 && sp < at) start = sp + 1; }
-    var end = Math.min(text.length, start + len);
-    if (end < text.length) { var sp2 = text.lastIndexOf(" ", end); if (sp2 > at) end = sp2; }
-    return (start > 0 ? "… " : "") + H.highlight(text.slice(start, end), q) + (end < text.length ? " …" : "");
-  };
   H.parsha = function (slug) { return (H.parshaBySlug || {})[slug] || { slug: slug, en: slug, he: "" }; };
   /* Imported Kollel papers have no parsha (the PDFs do not name one). */
   H.sheetParsha = function (s) {
@@ -144,27 +126,6 @@
     var sp = chunk.lastIndexOf(" ");
     if (sp > 0) chunk = chunk.slice(0, sp);
     return chunk.replace(/[.,;:!?…]+$/, "").trim() + "…";
-  };
-  H.searchItems = function (q) {
-    var re = H.wordRe(q);
-    if (!re) return { qa: [], sheets: [] };
-    function hit(parts) { return re.test(parts.join(" \n ")); }
-    return {
-      qa: (H.qa || []).filter(function (it) {
-        var parts = [H.qaPlain(it.question), H.qaPlain(it.answer)].concat((it.topics || []).map(H.topicName));
-        (it.subtopics || []).forEach(function (sid) {
-          var s = subtopicById[sid];
-          if (s) parts.push(s.en, s.he);
-        });
-        return hit(parts);
-      }),
-      sheets: H.sortedSheets().filter(function (it) {
-        var p = H.sheetParsha(it);
-        var parts = [it.title, it.excerpt || "", H.sheetText(it), it.year, H.sheetNo(it)];
-        if (p) parts.push(p.en, p.he);
-        return hit(parts);
-      })
-    };
   };
   H.sheetMeta = function (s) {
     var parts = [H.sheetNo(s)];
@@ -524,5 +485,325 @@
     return '<div class="mast"><div class="row sc"><span>' + H.sheetNo(s) + "</span><span lang=\"he\">בס״ד</span><span>" +
       right + '</span></div><div class="t">Have You Ever Wondered<span>…</span></div></div>' +
       "<" + tag + ' class="sheet-title" id="sheet-title">' + H.esc(s.title).replace(/\?$/, "<em>?</em>") + "</" + tag + ">";
+  };
+  /* ---------- search engine (MiniSearch) ----------
+   * Relevance-ranked search over Q&As and halacha sheets. Handles natural
+   * questions (filler words ignored, partial matches fill in), typos, English
+   * word forms, Hebrew (with or without niqqud), and Ashkenazi/Sephardi
+   * transliterations. "Quoted phrases" must appear word for word.
+   * If js/minisearch.min.js failed to load, the old exact-phrase search is used. */
+  var SEARCH_STOP = {};
+  ("a an and are as at be by can could did do does for from get had has have how i if in into is it its may me might must my of on one or our should so some that the their them there these they this to us was we were what when where which who why will with would you your")
+    .split(" ").forEach(function (w) { SEARCH_STOP[w] = 1; });
+
+  /* Transliteration variants -> one canonical key (applied at index and query time). */
+  var SEARCH_CANON = (function () {
+    var groups = {
+      shabbos: "shabbos shabbat shabos shabat sabbath shabbath shabbats",
+      chanukah: "chanukah chanuka hanukkah hanukah hanuka chanukkah chanukka hannukah",
+      pesach: "pesach passover pesah pesakh",
+      sukkos: "sukkos sukkot succos succot sukkoth succos succoth sukkah succah sukkot",
+      shavuos: "shavuos shavuot shavuous shavuoth",
+      hashanah: "hashanah hashana hashono",
+      purim: "purim",
+      bracha: "bracha brocha beracha brachos brochos berachos brachot berachot brocho brachah berachah brochos",
+      tefillah: "tefillah tefilah tefila tefilla tefillas tefilat tefillat tefillos tefilot tefillos tfillah tefillos",
+      kashrus: "kashrus kashrut kosher",
+      tzitzis: "tzitzis tzitzit tzitzith tsitsit",
+      tefillin: "tefillin tefilin tfillin",
+      mezuzah: "mezuzah mezuza mezuzos mezuzot mezuzahs",
+      daven: "daven davening davened davens davenen davnen",
+      minyan: "minyan minyanim minyon",
+      halacha: "halacha halakha halachah halachos halakhot halachot halakhah",
+      mitzvah: "mitzvah mitzva mitzvos mitzvot mitzvoth mitzvot",
+      minhag: "minhag minhagim",
+      tzedakah: "tzedakah tzedaka tsedakah charity tzedoko",
+      chametz: "chametz chometz hametz chometz chameitz",
+      matzah: "matzah matza matzo matzos matzot matzoh matzahs",
+      kiddush: "kiddush kidush kidush",
+      havdalah: "havdalah havdala havdolo",
+      muktzah: "muktzah muktza muktzeh muktze muktzo",
+      eruv: "eruv eiruv eruvin eiruvin",
+      mikvah: "mikvah mikveh mikva mikve",
+      shul: "shul synagogue shuls synagogues",
+      tallis: "tallis tallit talis talit tallit tallesim",
+      challah: "challah challa hallah challos challot",
+      seudah: "seudah seuda seudas seudat seudos seudot",
+      berurah: "berurah berura brurah brura",
+      mishnah: "mishnah mishna mishnayos mishnayot",
+      shulchan: "shulchan shulhan",
+      aruch: "aruch arukh",
+      bshishim: "bshishim beshishim bshishim bshishim",
+      yomtov: "yomtov yontev yontif"
+    };
+    var m = {};
+    Object.keys(groups).forEach(function (k) { groups[k].split(" ").forEach(function (v) { if (!(v in m)) m[v] = k; }); });
+    return m;
+  })();
+
+  var HEB_MARKS = /[\u0591-\u05C7]/g;
+  var INNER_MARKS = /['\u2018\u2019\u02BC\u05F3"\u201C\u201D\u05F4\u0060\u00B4]/g;
+  /* Lower-case, drop niqqud/cantillation and apostrophes/gershayim inside words. */
+  function searchNorm(s) {
+    return String(s == null ? "" : s).toLowerCase().normalize("NFC").replace(HEB_MARKS, "").replace(INNER_MARKS, "");
+  }
+  function searchTokens(s) {
+    return searchNorm(s).match(/[\u05D0-\u05EAa-z0-9\u05F0-\u05F2]+/g) || [];
+  }
+  var VOWEL = /[aeiouy]/;
+  /* Light English stemmer: plurals and -ing/-ed, silent -e, doubled consonants. */
+  function searchStem(w) {
+    if (w.length <= 3 || !/^[a-z]+$/.test(w)) return w;
+    var b;
+    if (/ies$/.test(w) && w.length > 4) w = w.slice(0, -3) + "y";
+    else if (/(ches|shes|sses|xes|zes)$/.test(w)) w = w.slice(0, -2);
+    else if (/[^s]s$/.test(w) && !/us$/.test(w)) w = w.slice(0, -1);
+    else if (/ing$/.test(w) && w.length > 5) {
+      b = w.slice(0, -3);
+      if (b.length >= 3 && /[^aeiou][aeiou][^aeiouwxy]$/.test(b)) b += "e"; /* making -> make */
+      w = b;
+    } else if (/ied$/.test(w) && w.length > 4) w = w.slice(0, -3) + "y";
+    else if (/ed$/.test(w) && w.length > 4 && !/(eed)$/.test(w)) {
+      b = w.slice(0, -2);
+      if (b.length >= 3 && /[^aeiou][aeiou][^aeiouwxy]$/.test(b)) b += "e"; /* saved -> save */
+      w = b;
+    }
+    if (/([b-df-hj-np-tv-z])\1$/.test(w) && w.length > 3) w = w.slice(0, -1); /* squeezing -> squeezz */
+    if (/e$/.test(w) && w.length > 3 && VOWEL.test(w.slice(0, -1))) w = w.slice(0, -1); /* squeeze -> squeez */
+    if (/([b-df-hj-np-tv-z])\1$/.test(w) && w.length > 3) w = w.slice(0, -1);
+    if (/i$/.test(w) && w.length > 3) w = w.slice(0, -1) + "y"; /* parties -> parti -> party */
+    return w;
+  }
+  function searchProcess(tok) {
+    tok = searchNorm(tok);
+    if (!tok) return null;
+    if (SEARCH_CANON[tok]) return SEARCH_CANON[tok];
+    var s = searchStem(tok);
+    return SEARCH_CANON[s] || s;
+  }
+  H.searchProcess = searchProcess;
+  H.searchTokens = searchTokens;
+
+  /* Split a raw query into "quoted phrases" and the remaining free text. */
+  function parseQuery(q) {
+    var phrases = [], rest = String(q || "");
+    rest = rest.replace(/["\u201C\u201D]([^"\u201C\u201D]+)["\u201C\u201D]/g, function (_, p) { if (p.trim()) phrases.push(p.trim()); return " "; });
+    /* an unmatched opening quote: treat the rest as a phrase being typed */
+    var open = rest.search(/["\u201C]/);
+    if (open !== -1) { var tail = rest.slice(open + 1).trim(); if (tail) phrases.push(tail); rest = rest.slice(0, open); }
+    return { phrases: phrases, text: rest };
+  }
+  /* Processed, de-duplicated query terms; stop words dropped unless nothing else is left. */
+  function queryTerms(text) {
+    var raw = searchTokens(text), keep = raw.filter(function (t) { return !SEARCH_STOP[t]; });
+    if (!keep.length) keep = raw;
+    var out = [];
+    keep.forEach(function (t) { var p = searchProcess(t); if (p && out.indexOf(p) === -1) out.push(p); });
+    return out;
+  }
+  /* Phrase comparison form: normalized, punctuation -> spaces, apostrophes removed. */
+  function phraseForm(s) {
+    return " " + searchNorm(s).replace(/[^a-z0-9\u05D0-\u05EA\u05F0-\u05F2]+/g, " ").trim() + " ";
+  }
+
+  var qaIndex = null, sheetIndex = null, qaDocs = {}, sheetDocs = {};
+  function buildIndexes() {
+    if (qaIndex || !window.MiniSearch) return;
+    var MS = window.MiniSearch;
+    var opts = { tokenize: searchTokens, processTerm: searchProcess };
+    qaIndex = new MS({ fields: ["question", "topics", "answer"], tokenize: opts.tokenize, processTerm: opts.processTerm });
+    (H.qa || []).forEach(function (it) {
+      var topics = (it.topics || []).map(H.topicName);
+      (it.subtopics || []).forEach(function (sid) { var s = subtopicById[sid]; if (s) topics.push(s.en, s.he); });
+      var d = { id: it.id, question: H.qaPlain(it.question), topics: topics.join(" "), answer: H.qaPlain(it.answer) };
+      /* the slug spells out the question in transliteration (e.g. bitul-bshishim) */
+      d._phrase = phraseForm(d.question + " " + d.topics + " " + d.answer + " " + String(it.slug || "").replace(/-/g, " "));
+      qaDocs[it.id] = { item: it, doc: d };
+      qaIndex.add(d);
+    });
+    sheetIndex = new MS({ fields: ["title", "excerpt", "body", "meta"], tokenize: opts.tokenize, processTerm: opts.processTerm });
+    H.sortedSheets().forEach(function (it) {
+      var p = H.sheetParsha(it);
+      var meta = [it.year, H.sheetNo(it), "No. " + it.number];
+      if (p) meta.push(p.en, p.he);
+      var d = { id: String(it.id), title: it.title || "", excerpt: H.plain(H.expandSefaria ? H.expandSefaria(it.excerpt || "") : (it.excerpt || "")), body: H.sheetText(it), meta: meta.join(" ") };
+      d._phrase = phraseForm(d.title + " " + d.excerpt + " " + d.body + " " + d.meta);
+      sheetDocs[String(it.id)] = { item: it, doc: d };
+      sheetIndex.add(d);
+    });
+  }
+
+  function runIndex(index, docs, terms, phrases, boosts, phraseText) {
+    var sopts = { prefix: true, fuzzy: function (t) { return t.length > 4 ? 0.2 : false; }, boost: boosts };
+    var primary = [], secondary = [];
+    if (terms.length) {
+      var q = terms.join(" ");
+      primary = index.search(q, Object.assign({ combineWith: "AND" }, sopts));
+      if (primary.length < 5) secondary = index.search(q, Object.assign({ combineWith: "OR" }, sopts));
+    } else {
+      /* only quoted phrases: every document is a candidate, filtered below */
+      primary = Object.keys(docs).map(function (id) { return { id: id, score: 0 }; });
+    }
+    var seen = {}, list = [];
+    primary.concat(secondary).forEach(function (r) {
+      var id = String(r.id);
+      if (seen[id]) return;
+      var d = docs[id].doc;
+      for (var i = 0; i < phrases.length; i++) if (d._phrase.indexOf(phraseForm(phrases[i])) === -1) return;
+      seen[id] = 1;
+      list.push({ id: id, item: docs[id].item, exact: phraseText ? d._phrase.indexOf(phraseText) !== -1 : false });
+    });
+    /* Stable: exact full-phrase matches first, otherwise MiniSearch order (AND hits, then OR hits). */
+    var exact = list.filter(function (x) { return x.exact; }), rest = list.filter(function (x) { return !x.exact; });
+    return exact.concat(rest).map(function (x) { return x.item; });
+  }
+
+  function legacySearchItems(q) {
+    var re = H.wordRe(q);
+    if (!re) return { qa: [], sheets: [] };
+    function hit(parts) { return re.test(parts.join(" \n ")); }
+    return {
+      qa: (H.qa || []).filter(function (it) {
+        var parts = [H.qaPlain(it.question), H.qaPlain(it.answer)].concat((it.topics || []).map(H.topicName));
+        (it.subtopics || []).forEach(function (sid) {
+          var s = subtopicById[sid];
+          if (s) parts.push(s.en, s.he);
+        });
+        return hit(parts);
+      }),
+      sheets: H.sortedSheets().filter(function (it) {
+        var p = H.sheetParsha(it);
+        var parts = [it.title, it.excerpt || "", H.sheetText(it), it.year, H.sheetNo(it)];
+        if (p) parts.push(p.en, p.he);
+        return hit(parts);
+      })
+    };
+  }
+  H.searchItems = function (q) {
+    if (!q || !String(q).trim()) return { qa: [], sheets: [] };
+    if (!window.MiniSearch) return legacySearchItems(q);
+    buildIndexes();
+    var pq = parseQuery(q);
+    var terms = queryTerms(pq.text);
+    var phraseText = pq.phrases.length ? null : phraseForm(q);
+    if (phraseText === "  ") phraseText = null;
+    /* a phrase of only stop words ("the") is still a useful verbatim signal */
+    return {
+      qa: runIndex(qaIndex, qaDocs, terms, pq.phrases, { question: 4, topics: 3, answer: 1 }, phraseText),
+      sheets: runIndex(sheetIndex, sheetDocs, terms, pq.phrases, { title: 4, excerpt: 2.5, meta: 2, body: 1 }, phraseText)
+    };
+  };
+
+  /* ---------- highlighting for search results ----------
+   * Marks each query word (and quoted phrase) where it appears as a whole word,
+   * ignoring case, niqqud and apostrophe style; falls back to words that share
+   * the query word's stem or canonical transliteration. */
+  function hlNeedles(q) {
+    var pq = parseQuery(q), out = [];
+    pq.phrases.forEach(function (p) {
+      out.push({ text: p, phrase: true });
+      /* also mark the phrase's words (and their Hebrew / transliterated forms) */
+      searchTokens(p).forEach(function (t) { if (!SEARCH_STOP[t]) out.push({ text: t, phrase: false }); });
+    });
+    var raw = searchTokens(pq.text), keep = raw.filter(function (t) { return !SEARCH_STOP[t]; });
+    if (!keep.length) keep = raw;
+    keep.forEach(function (t) { out.push({ text: t, phrase: false }); });
+    return out;
+  }
+  function wordPattern(w) {
+    /* allow niqqud and apostrophes between the letters */
+    var chars = Array.from(searchNorm(w)).filter(function (c) { return /[a-z0-9\u05D0-\u05EA\u05F0-\u05F2]/.test(c); });
+    if (!chars.length) return "";
+    return chars.map(reEsc).join("[\\u0591-\\u05C7'\\u2019\\u05F3\"\\u05F4]*");
+  }
+  function phrasePattern(p) {
+    return searchTokens(p).map(wordPattern).filter(Boolean).join("[^\\p{L}\\p{N}]+");
+  }
+  var HL_WORD = /[\u0591-\u05C7\u05D0-\u05EA\u05F0-\u05F2a-zA-Z0-9'\u2019\u05F3]+/g;
+  function matchRanges(text, q) {
+    var needles = hlNeedles(q), ranges = [], missing = [];
+    needles.forEach(function (n) {
+      var pat = n.phrase ? phrasePattern(n.text) : wordPattern(n.text);
+      if (!pat) return;
+      var re, found = false;
+      try { re = new RegExp("(^|[^\\p{L}\\p{N}])(" + pat + ")(?![\\p{L}\\p{N}])", "giu"); } catch (e) { return; }
+      var m;
+      while ((m = re.exec(text))) {
+        var s = m.index + m[1].length;
+        ranges.push([s, s + m[2].length]); found = true;
+        if (m[2].length === 0) re.lastIndex++;
+      }
+      var p = searchProcess(n.text);
+      if (p) missing.push({ p: p, found: found });
+    });
+    /* Words that didn't appear literally (typo, other word form, other
+       transliteration, or the Hebrew word): mark words with the same processed
+       form, a close spelling, or a Hebrew spelling of the same term. */
+    var todo = missing.filter(function (x) { return !x.found || HEB_EQUIV[x.p]; });
+    if (todo.length) {
+      var m2;
+      HL_WORD.lastIndex = 0;
+      while ((m2 = HL_WORD.exec(text))) {
+        var w = m2[0], pw = searchProcess(w);
+        if (!pw) continue;
+        var heb = /[\u05D0-\u05EA]/.test(w);
+        var hit = todo.some(function (x) {
+          var t = x.p;
+          if (pw === t) return true;
+          if (heb && HEB_EQUIV[t] && HEB_EQUIV[t].test(searchNorm(w))) return true;
+          if (x.found) return false;
+          if (t.length >= 3 && pw.indexOf(t) === 0) return true; /* prefix while typing */
+          if (t.length > 4 && !heb) { var d = editDistance(t, pw); return d <= Math.max(1, Math.floor(t.length * 0.2)) && pw[0] === t[0]; }
+          return false;
+        });
+        if (hit) ranges.push([m2.index, m2.index + w.length]);
+      }
+    }
+    ranges.sort(function (a, b) { return a[0] - b[0]; });
+    var merged = [];
+    ranges.forEach(function (r) {
+      var last = merged[merged.length - 1];
+      if (last && r[0] <= last[1]) last[1] = Math.max(last[1], r[1]); else merged.push([r[0], r[1]]);
+    });
+    return merged;
+  }
+  /* Hebrew spellings that correspond to canonical transliterations (highlighting only). */
+  var HEB_EQUIV = {
+    shabbos: /^שבת$/, chanukah: /^חנ[ו]?כה$/, bshishim: /^ב?ש[י]?ש[י]?ם$/, pesach: /^פסח$/, sukkos: /^ס[ו]?כ[ו]?ת$/,
+    shavuos: /^שבע[ו]?ת$/, purim: /^פ[ו]רים$/, bracha: /^ברכ[הו]ת?$/, tefillah: /^[ה]?תפ[י]?ל[הת]$/, tefillin: /^תפ[י]?ל[י]?ן$/,
+    tzitzis: /^צ[י]?צ[י]?ת$/, mezuzah: /^מז[ו]ז[הת]$/, minyan: /^מנ[י]?ן$/, halacha: /^הלכ[הת]$/, mitzvah: /^מצ[ו][הת]$/,
+    tzedakah: /^צדקה$/, chametz: /^חמץ$/, matzah: /^מצ[הו]ת$/, kiddush: /^ק[י]?ד[ו]ש$/, havdalah: /^הבדלה$/,
+    mikvah: /^מק[ו]ה$/, tallis: /^טל[י]?ת$/, challah: /^חלה$/, seudah: /^סע[ו]ד[הת]$/, mishnah: /^משנ[הי]/, daven: /^מתפלל/
+  };
+  function editDistance(a, b) {
+    var m = a.length, n = b.length, prev = [], cur = [], i, j;
+    for (j = 0; j <= n; j++) prev[j] = j;
+    for (i = 1; i <= m; i++) {
+      cur[0] = i;
+      for (j = 1; j <= n; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      for (j = 0; j <= n; j++) prev[j] = cur[j];
+    }
+    return prev[n];
+  }
+  H.highlight = function (text, q) {
+    text = String(text == null ? "" : text);
+    if (!q || !q.trim()) return H.esc(text);
+    var ranges = matchRanges(text, q), out = "", pos = 0;
+    ranges.forEach(function (r) { out += H.esc(text.slice(pos, r[0])) + "<mark>" + H.esc(text.slice(r[0], r[1])) + "</mark>"; pos = r[1]; });
+    return out + H.esc(text.slice(pos));
+  };
+  H.queryInText = function (text, q) { return !!q && !!q.trim() && matchRanges(String(text || ""), q).length > 0; };
+  /* A short excerpt around the first matched query word, for results pages */
+  H.snippet = function (text, q, len) {
+    len = len || 170;
+    text = String(text || "");
+    if (!q || !q.trim()) return "";
+    var ranges = matchRanges(text, q); if (!ranges.length) return "";
+    var at = ranges[0][0];
+    var start = Math.max(0, at - Math.floor(len / 2));
+    if (start > 0) { var sp = text.indexOf(" ", start); if (sp !== -1 && sp < at) start = sp + 1; }
+    var end = Math.min(text.length, start + len);
+    if (end < text.length) { var sp2 = text.lastIndexOf(" ", end); if (sp2 > at) end = sp2; }
+    return (start > 0 ? "\u2026 " : "") + H.highlight(text.slice(start, end), q) + (end < text.length ? " \u2026" : "");
   };
 })();
