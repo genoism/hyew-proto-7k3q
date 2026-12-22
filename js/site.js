@@ -633,19 +633,17 @@
     });
   }
 
-  function runIndex(index, docs, terms, phrases, boosts, phraseText) {
-    var sopts = { prefix: true, fuzzy: function (t) { return t.length > 4 ? 0.2 : false; }, boost: boosts };
-    var primary = [], secondary = [];
-    if (terms.length) {
-      var q = terms.join(" ");
-      primary = index.search(q, Object.assign({ combineWith: "AND" }, sopts));
-      if (primary.length < 5) secondary = index.search(q, Object.assign({ combineWith: "OR" }, sopts));
-    } else {
-      /* only quoted phrases: every document is a candidate, filtered below */
-      primary = Object.keys(docs).map(function (id) { return { id: id, score: 0 }; });
-    }
+  var SEARCH_OPTS_FUZZY = function (t) { return t.length > 4 ? 0.2 : false; };
+  /* Run one index with combineWith "AND" or "OR" (or, when the query is only
+     quoted phrases, every document), apply quoted-phrase filters, and put
+     documents containing the whole query word for word first. */
+  function runIndex(index, docs, terms, phrases, boosts, phraseText, combine) {
+    var sopts = { prefix: true, fuzzy: SEARCH_OPTS_FUZZY, boost: boosts };
+    var hits;
+    if (terms.length) hits = index.search(terms.join(" "), Object.assign({ combineWith: combine || "AND" }, sopts));
+    else hits = Object.keys(docs).map(function (id) { return { id: id, score: 0 }; });
     var seen = {}, list = [];
-    primary.concat(secondary).forEach(function (r) {
+    hits.forEach(function (r) {
       var id = String(r.id);
       if (seen[id]) return;
       var d = docs[id].doc;
@@ -653,7 +651,7 @@
       seen[id] = 1;
       list.push({ id: id, item: docs[id].item, exact: phraseText ? d._phrase.indexOf(phraseText) !== -1 : false });
     });
-    /* Stable: exact full-phrase matches first, otherwise MiniSearch order (AND hits, then OR hits). */
+    /* Stable: exact full-phrase matches first, otherwise MiniSearch relevance order. */
     var exact = list.filter(function (x) { return x.exact; }), rest = list.filter(function (x) { return !x.exact; });
     return exact.concat(rest).map(function (x) { return x.item; });
   }
@@ -688,10 +686,17 @@
     var phraseText = pq.phrases.length ? null : phraseForm(q);
     if (phraseText === "  ") phraseText = null;
     /* a phrase of only stop words ("the") is still a useful verbatim signal */
-    return {
-      qa: runIndex(qaIndex, qaDocs, terms, pq.phrases, { question: 4, topics: 3, answer: 1 }, phraseText),
-      sheets: runIndex(sheetIndex, sheetDocs, terms, pq.phrases, { title: 4, excerpt: 2.5, meta: 2, body: 1 }, phraseText)
-    };
+    var qaBoost = { question: 4, topics: 3, answer: 1 }, sheetBoost = { title: 4, excerpt: 2.5, meta: 2, body: 1 };
+    /* AND first: if anything matches every meaningful word, show only those.
+       Only when nothing matches all the words, fall back to OR partial matches
+       (top 10 Q&As and top 10 sheets). */
+    var qa = runIndex(qaIndex, qaDocs, terms, pq.phrases, qaBoost, phraseText, "AND");
+    var sheets = runIndex(sheetIndex, sheetDocs, terms, pq.phrases, sheetBoost, phraseText, "AND");
+    if (terms.length && qa.length + sheets.length === 0) {
+      qa = runIndex(qaIndex, qaDocs, terms, pq.phrases, qaBoost, phraseText, "OR").slice(0, 10);
+      sheets = runIndex(sheetIndex, sheetDocs, terms, pq.phrases, sheetBoost, phraseText, "OR").slice(0, 10);
+    }
+    return { qa: qa, sheets: sheets };
   };
 
   /* ---------- highlighting for search results ----------
