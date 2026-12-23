@@ -453,6 +453,15 @@ HYEW.qa = [
     topics: ["jewish-calendar", "mourning"],
     subtopics: [],
     sheetId: "43"
+  },
+  {
+    id: "qa-37-1",
+    slug: "separate-ketchup-and-salt-shakers-for-meat-and-dairy",
+    question: "Should one have separate ketchup bottles or salt shakers for both <span lang=\"he\" dir=\"rtl\">בשר</span> and <span lang=\"he\" dir=\"rtl\">חלב</span>?",
+    answer: "<p>A: There is a lot of discussion in the <i>Poskim</i> whether the <span lang=\"he\" dir=\"rtl\">זיעה</span> / steam which rises from a <i>fleishig</i> chicken soup is considered <i>fleishig</i> to make a salt shaker <i>fleishig</i>. The <i>Shulchan Aruch</i> {{sefaria:Shulchan_Arukh,_Yoreh_De'ah.92.8|(<i>YD</i> 92:8)}} seems to imply that it would be an issue so long as the steam is <span lang=\"he\" dir=\"rtl\">יד סולדת</span>. One can argue that most often the ketchup bottles / salt shakers / spice containers are held at a safe distance beyond <i>yad soledes</i>, since it is more comfortable for the hand. However, Rav Moshe Heinemann, <i>shlita</i>, shared with me that there is another consideration here. Sometimes when one is cooking <i>fleishigs</i> in the kitchen, one’s hands may be greasy. Even at the table, there is a <i>machlokos</i> in etiquette whether you can eat a <i>pulka</i> / drumstick with your hands or not. Now when you touch the bottle of ketchup or the salt shaker, you will put <i>fleishig</i> oil on it, which can pose a problem when you handle it during a <i>milchig seuda</i>. Therefore, either make sure that you clean it after every meal / food prep, or get separate ones!</p><p>If there are little children around who commonly stick the actual container or shaker into the food itself, then it is definitely strongly recommended to have separate ones for meat and dairy.</p><p>It is almost a given that after a <i>bris</i> I am invited by the parents to take a seat and partake in the meal. On one occasion, the well-meaning but non-observant family member in Louisville turned to me and said, “Rabbi, please grab something to eat from the buffet table and take a seat on the family table. You have nothing to worry about, I made sure that the meat is kosher and the cheese right next to it is also kosher!” I responded jokingly, “you see what I look like without eating at every bris…..! I’ll just take a drink of orange juice and share some <i>bris milah</i> related Torah thoughts with the family.” I may have been the first Orthodox rabbi that many in the crowd have encountered, but I am pretty certain that this was the first Torah <i>shiur</i> they participated in!</p>",
+    topics: ["kashrus"],
+    subtopics: [],
+    sheetId: "37"
   }
 ];
 
