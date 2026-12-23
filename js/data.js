@@ -480,6 +480,42 @@ HYEW.qa = [
     topics: ["kashrus"],
     subtopics: [],
     sheetId: "23"
+  },
+  {
+    id: "qa-5-4",
+    slug: "drawing-the-letter-t-with-a-curve",
+    question: "Should one be careful to draw his “t’s” with a curve so as not to look like a cross?",
+    answer: "<p>A: It is not necessary to draw the “t” with a curve since when you are writing something it is clear that it is not a cross. (RMH) However, it is definitely nicer to put a curve on the bottom or draw the horizontal line on only one side and not make a cross. (RSK)</p>",
+    topics: ["hashkafa", "commandments"],
+    subtopics: [],
+    sheetId: "5"
+  },
+  {
+    id: "qa-5-8",
+    slug: "holiday-sale-and-selling-non-jewish-holiday-decorations",
+    question: "May a Jewish business owner make a holiday sale? Also, may one sell decorations, lights, or Santa costumes for the non-Jewish holidays?",
+    answer: "<p>A: Hard to see why it should be a problem. It is clear to everybody that the discounted prices are not an honor for the holiday or <i>Avodah Zarah</i>. Rather, it is just a time when people spend money, so all the businesses want to take advantage of it. Although it is not forbidden according to the letter of the law, it is not a Jewish thing to do. Similarly, it is technically not a problem to sell trees, lights, or Santa costumes since they don’t worship them; it is, however, <span lang=\"he\" dir=\"rtl\">דבר מכוער</span> that a person should stay away from. (RMH)</p>",
+    topics: ["hashkafa", "monetary"],
+    subtopics: [],
+    sheetId: "5"
+  },
+  {
+    id: "qa-4-4",
+    slug: "coming-back-to-a-skipped-pasuk-in-shnayim-mikra",
+    question: "What happens if one by mistake skips a <i>pasuk</i> or <i>aliya</i> and comes back to it afterwards?",
+    answer: "<p>A: Even though the <span lang=\"he\" dir=\"rtl\">אחרונים</span> speak out that <span lang=\"he\" dir=\"rtl\">שמו״ת</span> should be done in order (see {{sefaria:Mishnah_Berurah.285.6|<i>MB</i> 285:6}}), that is only <span lang=\"he\" dir=\"rtl\">לכתחילה</span>. However, after the fact, one is <span lang=\"he\" dir=\"rtl\">יוצא</span>, even if done out of order. The rationale behind this is that it should not be worse than <span lang=\"he\" dir=\"rtl\">קריאת התורה</span> which was done <span lang=\"he\" dir=\"rtl\">שלא כסדרן</span>, in which you are <span lang=\"he\" dir=\"rtl\">יוצא</span> (RSK in the name of the <span lang=\"he\" dir=\"rtl\">אמת ליעקב</span>).</p>",
+    topics: ["shabbos", "commandments"],
+    subtopics: [],
+    sheetId: "4"
+  },
+  {
+    id: "qa-4-8",
+    slug: "pasuk-with-no-rashi-in-shnayim-mikra",
+    question: "What should be done with a <span lang=\"he\" dir=\"rtl\">פסוק</span> that has no Rashi?",
+    answer: "<p>A: On the <span lang=\"he\" dir=\"rtl\">פסוקים</span> which don’t have Rashi, one should recite the <i>pasuk</i> a third time {{sefaria:Mishnah_Berurah.285.5|(<i>MB</i> 285:5)}} or even better would be to learn the <i>Targum</i> on that <i>pasuk</i> (RSK).</p>",
+    topics: ["shabbos", "commandments"],
+    subtopics: [],
+    sheetId: "4"
   }
 ];
 
