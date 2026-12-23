@@ -309,6 +309,15 @@ HYEW.qa = [
     topics: ["shabbos", "life-cycle"],
     subtopics: [],
     sheetId: "93"
+  },
+  {
+    id: "qa-89-2",
+    slug: "bending-or-folding-paper-on-shabbos",
+    question: "Is there any concern with bending or folding paper on Shabbos?",
+    answer: "<p>If one is trying to make a <span lang=\"he\" dir=\"rtl\">צורה מיוחדת</span>, such as a paper boat or airplane, Rav S Z Auerbach, <i>zt”l</i> (<i>SS”K</i> 16:19) holds that it is included in <span lang=\"he\" dir=\"rtl\">תיקון מנא</span>.</p><p>However, folding the paper normally so that it fits in the pocket or even if carefully bent to be placed in an envelope is permitted since you are not trying to be <span lang=\"he\" dir=\"rtl\">מתקן</span> / fix up the paper; rather, you are doing it so it can take up less room or to protect it.</p>",
+    topics: ["shabbos"],
+    subtopics: [],
+    sheetId: "89"
   }
 ];
 
