@@ -264,6 +264,15 @@ HYEW.qa = [
     topics: ["shabbos", "yom-tov"],
     subtopics: [],
     sheetId: "118"
+  },
+  {
+    id: "qa-110-2",
+    slug: "reading-megillah-alone-without-knowing-how",
+    question: "What should one do if one is alone on Purim with a kosher <i>Megillah</i> but doesn’t know how to read it?",
+    answer: "<p>A: Rav Moshe Heinemann, <i>shlit”a</i>, makes a novel simple suggestion. One should record himself reading the <i>Megillah</i> from a <i>Chumash</i> before Purim. This way, on Purim itself, he can play the recording and read along from a kosher <i>klaf</i>! I recently saw online that there are recordings out there which were recited slowly, designed to help people who find themselves stuck in this exact situation listen and read along simultaneously.</p>",
+    topics: ["jewish-calendar", "yom-tov"],
+    subtopics: [],
+    sheetId: "110"
   }
 ];
 
