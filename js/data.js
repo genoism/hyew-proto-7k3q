@@ -462,6 +462,15 @@ HYEW.qa = [
     topics: ["kashrus"],
     subtopics: [],
     sheetId: "37"
+  },
+  {
+    id: "qa-32-2",
+    slug: "checking-matzah-for-kefulos-before-pesach",
+    question: "Must one check his matzah before Pesach for <span lang=\"he\" dir=\"rtl\">כפולות</span>?",
+    answer: "<p>A: A <span lang=\"he\" dir=\"rtl\">מצה כפולה</span> is a doubled-over matzah in which there is a concern that the dough inside did not bake properly. If the matzah comes with a <i>hechsher</i>, then you have no reason to check them, since each one was already inspected. You may find a <span lang=\"he\" dir=\"rtl\">חשש כפולה</span> occasionally, but even then you only need to remove and discard the folded area together with a one-inch margin of regular matzah and the rest of the matzah is completely <span lang=\"he\" dir=\"rtl\">כשר</span> ({{sefaria:Shulchan_Arukh,_Orach_Chayim.461.5|<i>Ramo</i> 461:5}} &amp; {{sefaria:Mishnah_Berurah.461.32|<i>MB</i> 32}}). The real <span lang=\"he\" dir=\"rtl\">כפולות</span> would not have made it into your box of matzos (RMH).</p>",
+    topics: ["yom-tov", "kashrus"],
+    subtopics: [],
+    sheetId: "32"
   }
 ];
 
