@@ -336,6 +336,33 @@ HYEW.qa = [
     topics: ["tefillah", "shabbos"],
     subtopics: [],
     sheetId: "82"
+  },
+  {
+    id: "qa-76-1",
+    slug: "kiddush-at-a-shabbos-bris-after-the-bris",
+    question: "If there is a <span lang=\"he\" dir=\"rtl\">ברית מילה</span> on <span lang=\"he\" dir=\"rtl\">שבת</span>, can the <span lang=\"he\" dir=\"rtl\">מברך</span> be <span lang=\"he\" dir=\"rtl\">מוציא</span> the <span lang=\"he\" dir=\"rtl\">ציבור</span> with <span lang=\"he\" dir=\"rtl\">קידוש</span> when reciting <span lang=\"he\" dir=\"rtl\">בורא פרי הגפן</span> after the <i>bris</i>?",
+    answer: "<p>A: Typically at a Shabbos <i>bris</i>, nobody has eaten yet. Therefore the one who makes the <span lang=\"he\" dir=\"rtl\">ברכות</span> {{sefaria:Shulchan_Arukh,_Yoreh_De'ah.265.11|(see <i>YD</i> 265:11)}} cannot drink the wine before <span lang=\"he\" dir=\"rtl\">קידוש</span>. The simple solution is to have in mind to be <span lang=\"he\" dir=\"rtl\">יוצא</span> with the <span lang=\"he\" dir=\"rtl\">הגפן</span> since the <span lang=\"he\" dir=\"rtl\">פסוקים</span> that we normally recite for <i>Kiddush</i> are only customary and not <span lang=\"he\" dir=\"rtl\">מעיקר הדין</span>.</p><p>Preferably, the one making the <span lang=\"he\" dir=\"rtl\">ברכות</span> should eat a <span lang=\"he\" dir=\"rtl\">כזית</span> of <span lang=\"he\" dir=\"rtl\">מזונות</span> in order to fulfill <span lang=\"he\" dir=\"rtl\">קידוש במקום סעודה</span> {{sefaria:Shulchan_Arukh,_Orach_Chayim.273.5|(<i>OC</i> 273:5)}}; however, <span lang=\"he\" dir=\"rtl\">בדיעבד</span>, it is sufficient if one drinks an additional <span lang=\"he\" dir=\"rtl\">רביעית</span> (approx. 3 ounces) of wine or grape juice to fulfill this condition {{sefaria:Mishnah_Berurah.273.5|(<i>MB</i> 273:5)}}.</p><p>The <span lang=\"he\" dir=\"rtl\">מנהג</span> seems not to be concerned with <span lang=\"he\" dir=\"rtl\">אין עושים מצות חבילות חבילות</span> {{sefaria:Pesachim.102b|(<i>Meseches Pesachim</i> 102b)}}, despite doubling up and using the <span lang=\"he\" dir=\"rtl\">כוס של יין</span> for dual purposes. I have seen places where the <span lang=\"he\" dir=\"rtl\">פסוקים</span> of <span lang=\"he\" dir=\"rtl\">קידוש</span> starting with <span lang=\"he\" dir=\"rtl\">ושמרו</span> or <span lang=\"he\" dir=\"rtl\">על כן ברך</span> are said prior to the <span lang=\"he\" dir=\"rtl\">הגפן</span>, and then the person continues to the next <span lang=\"he\" dir=\"rtl\">ברכה</span> of <span lang=\"he\" dir=\"rtl\">אשר קידש ידיד מבטן</span>.</p><p><i>Kiddush</i> can work for the congregation as well, providing that the food is in front of them. If the food is on a different floor or outdoors, it becomes more complex whether it constitutes <span lang=\"he\" dir=\"rtl\">קידוש במקום סעודה</span> or not. In these situations, it is best for <i>Kiddush</i> to be made again in front of the food.</p><p>As the witty one-liner goes, How do you decide how much wine to drink? Take it on case by case!</p>",
+    topics: ["shabbos", "brachos", "life-cycle"],
+    subtopics: [],
+    sheetId: "76"
+  },
+  {
+    id: "qa-74-1",
+    slug: "removing-tefillin-before-mussaf-on-rosh-chodesh",
+    question: "Why do we take off our <span lang=\"he\" dir=\"rtl\">תפילין</span> before <span lang=\"he\" dir=\"rtl\">תפילת מוסף</span> on <span lang=\"he\" dir=\"rtl\">ראש חודש</span>?",
+    answer: "<p>A: The <span lang=\"he\" dir=\"rtl\">לבוש</span> (brought by the <i>Mishnah Berurah OC</i> 423) says that since the <i>tefillah</i> of <span lang=\"he\" dir=\"rtl\">מוסף</span> is instead of the <span lang=\"he\" dir=\"rtl\">קרבן מוסף</span> and when we give the <i>korban</i> it is like a <span lang=\"he\" dir=\"rtl\">יום טוב</span>; therefore, we remove our <span lang=\"he\" dir=\"rtl\">תפילין</span> since <span lang=\"he\" dir=\"rtl\">אותה זכירה</span> is also <span lang=\"he\" dir=\"rtl\">כעין אות</span>.</p><p>The <i>Mishna Berurah</i> earlier {{sefaria:Mishnah_Berurah.25.61|(<i>OC</i> 25:61)}} brings another <span lang=\"he\" dir=\"rtl\">טעם</span> for this <span lang=\"he\" dir=\"rtl\">מנהג</span>. Since by <span lang=\"he\" dir=\"rtl\">קדושה</span> of <span lang=\"he\" dir=\"rtl\">מוסף</span> many begin with <span lang=\"he\" dir=\"rtl\">כתר יתנו לך וכו׳</span>, it is not proper for the <span lang=\"he\" dir=\"rtl\">כתר של תפילין</span> to be on him. This <i>minhag</i> has been accepted in all places, even those that daven <span lang=\"he\" dir=\"rtl\">נוסח אשכנז</span> and don’t say <span lang=\"he\" dir=\"rtl\">כתר</span> (see Rama and Taz 16 there).</p><p>The <i>sefer</i> <span lang=\"he\" dir=\"rtl\">שם דרך</span>, by Reb Simcha Zissel Broide, <i>zt”l</i>, compares this to when all of the <span lang=\"he\" dir=\"rtl\">מלכים</span> at Yaakov Avinu’s <span lang=\"he\" dir=\"rtl\">לויה</span> took off their own crowns and placed them on Yaakov’s <span lang=\"he\" dir=\"rtl\">ארון</span>, showing his superiority. So too, we remove our crowns to demonstrate Hashem’s superiority over ourselves.</p>",
+    topics: ["tefillah", "jewish-calendar"],
+    subtopics: [],
+    sheetId: "74"
+  },
+  {
+    id: "qa-72-4",
+    slug: "keeping-tzedakah-donations-anonymous",
+    question: "Should people therefore try to keep their donations anonymous?",
+    answer: "<p>A: There is a <span lang=\"he\" dir=\"rtl\">תשובת הרשב״א</span> which is codified by the <span lang=\"he\" dir=\"rtl\">רמ״א</span> {{sefaria:Shulchan_Arukh,_Yoreh_De'ah.249.13|(<i>YD</i> 249:13)}}:</p><p class=\"he-quote\" lang=\"he\" dir=\"rtl\">מי שמקדיש דבר לצדקה, מותר לו שיכתוב שמו עליו, שיהא לו לזכרון. וראוי<br>לעשות כן.</p><p>If someone donates something to a <span lang=\"he\" dir=\"rtl\">בית הכנסת</span> it is <span lang=\"he\" dir=\"rtl\">ראוי</span> / proper for him to put his name on it.</p><p>The world explains that when one gives a large sum to a <span lang=\"he\" dir=\"rtl\">מוסד</span>, they make a big deal out of it and even honor him at their next dinner and that inspires others to do the same! It is an interesting balance though, since the <span lang=\"he\" dir=\"rtl\">רמ״א</span> writes right before that:</p><p class=\"he-quote\" lang=\"he\" dir=\"rtl\">לא יתפאר האדם בצדקה שנותן, ואם מתפאר לא די שאינו מקבל שכר, אלא<br>מענישים אותו עליה</p><p>That is, one should not go around bragging about his generous contributions to <span lang=\"he\" dir=\"rtl\">צדקה</span>; nevertheless, says the <span lang=\"he\" dir=\"rtl\">רשב״א</span>, the right thing is to put your name on a donation!</p>",
+    topics: ["tzedakah"],
+    subtopics: [],
+    sheetId: "72"
   }
 ];
 
