@@ -327,6 +327,15 @@ HYEW.qa = [
     topics: ["tefillah", "life-cycle"],
     subtopics: [],
     sheetId: "86"
+  },
+  {
+    id: "qa-82-1",
+    slug: "finishing-pesukei-dezimra-before-the-tzibbur-on-shabbos",
+    question: "On <span lang=\"he\" dir=\"rtl\">שבת</span> or <span lang=\"he\" dir=\"rtl\">יום טוב</span>, if someone finishes <span lang=\"he\" dir=\"rtl\">פסוקי דזמרה</span> before the <span lang=\"he\" dir=\"rtl\">ציבור</span>, should he stop at <span lang=\"he\" dir=\"rtl\">שוכן עד</span> or can/should he read ahead until <span lang=\"he\" dir=\"rtl\">ישתבח</span>?",
+    answer: "<p>A: Most people would stop and wait for the <span lang=\"he\" dir=\"rtl\">חזן</span> at <span lang=\"he\" dir=\"rtl\">שוכן עד</span>. There may even be a small <span lang=\"he\" dir=\"rtl\">ענין</span> of <span lang=\"he\" dir=\"rtl\">תפלה בצבור</span>, to say it together with the congregation. However, if someone wants to learn or prefers to conclude the <span lang=\"he\" dir=\"rtl\">ברכה</span> by reciting <i>Yishtabach</i>, he definitely can do so since it is not really considered <i>davening</i>, rather <span lang=\"he\" dir=\"rtl\">שירות ותשבחות</span>. The <i>chazzan</i>, though, should <span lang=\"he\" dir=\"rtl\">דווקא</span> wait in order <span lang=\"he\" dir=\"rtl\">להסמיך ישתבח לקדיש</span>, not to interrupt and break before <i>Kaddish</i> {{sefaria:Mishnah_Berurah.53.9|(<i>MB OC</i> 53:9)}}.</p>",
+    topics: ["tefillah", "shabbos"],
+    subtopics: [],
+    sheetId: "82"
   }
 ];
 
