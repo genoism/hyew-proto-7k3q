@@ -516,6 +516,42 @@ HYEW.qa = [
     topics: ["shabbos", "commandments"],
     subtopics: [],
     sheetId: "4"
+  },
+  {
+    id: "qa-3-5",
+    slug: "sitting-on-a-bed-to-get-dressed-on-tisha-bav",
+    question: "May one sit on a bed that is three <i>tefachim</i> high to get dressed?",
+    answer: "<p>A: Although the <i>Shulchan Aruch</i> {{sefaria:Shulchan_Arukh,_Orach_Chayim.559.3|(<i>OC</i> 559:3)}} is <span lang=\"he\" dir=\"rtl\">משמע</span> that we only sit low in <i>shul</i>, the <span lang=\"he\" dir=\"rtl\">מנהג</span> is to sit low at home as well until <span lang=\"he\" dir=\"rtl\">חצות היום</span> {{sefaria:Shulchan_Arukh,_Orach_Chayim.559.3|(<i>Rama</i> 559:3)}}. When it is impossible to sit beneath three <i>tefachim</i>, for example when one is driving a car, then it is permitted, since you are not sitting in such a seat for the comfort of sitting (RMH). Included in this would be sitting normally on a bus, despite the fact that some stand while riding on the bus (RSK). It follows that anybody who has an exceptionally difficult time sitting low down (such as the elderly or a new or pregnant mother) can sit in a regular chair. Based on the above, if one can get dressed without sitting on the bed, then he should do so. If he can’t, then it is permitted (RMH).</p>",
+    topics: ["jewish-calendar"],
+    subtopics: [],
+    sheetId: "3"
+  },
+  {
+    id: "qa-3-8",
+    slug: "falling-behind-in-kinnos",
+    question: "If someone falls behind in <span lang=\"he\" dir=\"rtl\">קינות</span>, should he skip to catch up to the <i>tzibbur</i> or continue at his own pace?",
+    answer: "<p>A: A lot of <i>Kinnos</i> start out with the woes of <i>Klal Yisroel</i> but conclude on a positive note. If you never say each <i>Kinna</i> until its end, then you will never end up saying the positive notes. Therefore, it is advisable to say the last two <span lang=\"he\" dir=\"rtl\">פסוקים</span> to catch up to the <span lang=\"he\" dir=\"rtl\">ציבור</span> (RMH).</p>",
+    topics: ["jewish-calendar", "tefillah"],
+    subtopics: [],
+    sheetId: "3"
+  },
+  {
+    id: "qa-3-9",
+    slug: "havdalah-when-tisha-bav-is-observed-on-sunday",
+    question: "When is <span lang=\"he\" dir=\"rtl\">הבדלה</span> recited when Tisha B’Av falls out on Shabbos and therefore is observed on Sunday?",
+    answer: "<p>A: In a normal situation <i>Havdala</i> is recited after the <i>Taanis</i>, Sunday evening. Only the <i>brachos</i> of <span lang=\"he\" dir=\"rtl\">בורא פרי הגפן</span> and <span lang=\"he\" dir=\"rtl\">המבדיל</span> are recited. <i><span lang=\"he\" dir=\"rtl\">בורא מאורי האש</span></i> is not said, even if one forgot to make the blessing the previous night. However, if one is a <i>choleh</i> and does not plan on fasting (even if he will be eating little bits at a time – <span lang=\"he\" dir=\"rtl\">פחות מכשיעור</span>), <i>Havdala</i> should then be made <i>Motzei</i> Shabbos (preferably on beer, coffee, or orange juice) before eating. A <i>choleh</i> who makes <i>Havdala</i> for himself can absolve the entire family of their <span lang=\"he\" dir=\"rtl\">חיוב</span> at the same time, if they are present and have in mind to join (RSK). One who starts off fasting and needs to break his fast in the middle should recite <i>Havdala</i> before eating.</p>",
+    topics: ["jewish-calendar"],
+    subtopics: [],
+    sheetId: "3"
+  },
+  {
+    id: "qa-sefira-4",
+    slug: "counting-sefira-after-hamapil",
+    question: "What should one do if he recited <span lang=\"he\" dir=\"rtl\">ברכת המפיל</span> and then remembered that he did not count?",
+    answer: "<p>A: An <i>ehrliche</i> Yid can definitely count after reciting <i>Hamapil</i> because you can do anything which is <span lang=\"he\" dir=\"rtl\">לצורך שינה</span>, such as asking for salt after washing for a <span lang=\"he\" dir=\"rtl\">סעודה</span> despite the <span lang=\"he\" dir=\"rtl\">הפסק</span> of speaking because it is <i>l’tzorech ha’seuda</i> {{sefaria:Shulchan_Arukh,_Orach_Chayim.167.6|(<i>OC</i> 167:6)}} since <span lang=\"he\" dir=\"rtl\">לכתחילה</span> one should have salt on the table {{sefaria:Shulchan_Arukh,_Orach_Chayim.167.5|(Rama 167:5)}}. Therefore, if one remembers that he didn’t count <i>Sefirah</i>, how can he possibly fall asleep without counting? Hence, it is <i>l’tzorach sheina</i> because he needs to do so in order to fall asleep (RMH).</p>",
+    topics: ["jewish-calendar"],
+    subtopics: [],
+    sheetId: "sefira"
   }
 ];
 
