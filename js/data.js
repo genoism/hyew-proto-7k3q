@@ -426,6 +426,33 @@ HYEW.qa = [
     topics: ["shabbos", "commandments"],
     subtopics: [],
     sheetId: "52"
+  },
+  {
+    id: "qa-45-1",
+    slug: "sitting-on-a-bed-three-tefachim-high-on-tisha-bav",
+    question: "May one sit on a bed that is three <i>tefachim</i> high to get dressed on <span lang=\"he\" dir=\"rtl\">ט׳ באב</span>?",
+    answer: "<p>A: Although the <i>Shulchan Aruch</i> {{sefaria:Shulchan_Arukh,_Orach_Chayim.559.3|(<i>OC</i> 559:3)}} is <span lang=\"he\" dir=\"rtl\">משמע</span> that we sit low only in the <span lang=\"he\" dir=\"rtl\">בית הכנסת</span>, the <span lang=\"he\" dir=\"rtl\">מנהג</span> is to sit low at home as well until <span lang=\"he\" dir=\"rtl\">חצות היום</span> {{sefaria:Shulchan_Arukh,_Orach_Chayim.559.3|(<i>Rama</i> 559:3)}}. When it is impossible to sit beneath <span lang=\"he\" dir=\"rtl\">ג׳ טפחים</span>, for example, when one is driving a car, then it is permitted, since you are not sitting in such a seat for the comfort of sitting.</p><p>Rav Shmuel Kamenetzky, <i>shlita</i>, adds that included in this would be sitting normally on a bus, despite the fact that some stand while riding on the bus.</p><p>It follows that anybody who has an exceptionally difficult time sitting low down (such as the elderly, someone obese, or a new/pregnant mother) can sit in a regular chair.</p><p>Based on the above, says Rav Moshe Heinemann, <i>shlita</i>, if one can get dressed without sitting on the bed, then he should do so. If he can’t, then it is <span lang=\"he\" dir=\"rtl\">מותר</span> for him to do as necessary.</p><p>Rav Moshe Bick, <i>zt”l</i>, was a massive <i>Talmid Chochom</i>, well known <span lang=\"he\" dir=\"rtl\">פוסק</span>, and especially sharp/witty. When asked if it is permitted for one to go to the bathroom, which entails sitting above three Tefachim on <span lang=\"he\" dir=\"rtl\">ט׳ באב</span>, he responded, “yes, it’s fine, but try to go <span lang=\"he\" dir=\"rtl\">בצנעה</span> – in private.”</p>",
+    topics: ["jewish-calendar", "mourning"],
+    subtopics: [],
+    sheetId: "45"
+  },
+  {
+    id: "qa-44-2",
+    slug: "onion-cut-with-a-meat-knife-during-the-nine-days",
+    question: "We all know that short of Shabbos and a <span lang=\"he\" dir=\"rtl\">סעודת מצוה</span>, meat and chicken are customarily not eaten during the nine days. May one eat an onion that was cut with a meat knife?",
+    answer: "<p>A: Just like peeling an onion, this <span lang=\"he\" dir=\"rtl\">שאלה</span> has a few layers to it! Though this <span lang=\"he\" dir=\"rtl\">מנהג</span> has been extended to include even a <span lang=\"he\" dir=\"rtl\">תבשיל של בשר</span> (for example, cholent from which the meat has been removed, or even chicken soup without the chicken, etc), the <span lang=\"he\" dir=\"rtl\">פרי מגדים</span> permits eating parve foods that were cooked in a meat <i>ben yomo</i> pot {{sefaria:Mishnah_Berurah.551.63|(<i>MB</i> 551:63)}}. Therefore, says Rav Moshe Heinemann, <i>shlita</i>, it follows that an onion that was cut with a meat knife is no worse than food cooked in a <span lang=\"he\" dir=\"rtl\">קדירה של בשר</span> and is permitted. However, kugel that was wrapped in foil and placed in the cholent, since it was sitting inside the pot and does absorb <span lang=\"he\" dir=\"rtl\">טעם הבשר</span>, should be avoided during the nine days (<i>Kovetz Halachos</i> p 111).</p>",
+    topics: ["jewish-calendar", "mourning", "kashrus"],
+    subtopics: [],
+    sheetId: "44"
+  },
+  {
+    id: "qa-43-3",
+    slug: "gardening-and-yard-work-during-the-nine-days",
+    question: "What type of gardening or front yard work can be done during the nine days?",
+    answer: "<p>A: It is <span lang=\"he\" dir=\"rtl\">אסור</span> to plant trees or flowers to beautify one’s house or property from <span lang=\"he\" dir=\"rtl\">ראש חודש</span> until after <span lang=\"he\" dir=\"rtl\">תשעה באב</span> since it is included in <span lang=\"he\" dir=\"rtl\">נטיעה של שמחה</span> {{sefaria:Shulchan_Arukh,_Orach_Chayim.551.2|(<i>OC</i> 551:2)}}. However, says Rav Shmuel Kamenetzky (<i>Kovetz Halachos</i> p 110), general care, especially if it is in order to not experience a loss, would be permitted. Therefore, one can water existing plants or flowers and have one’s lawn mowed during this time frame. Even trimming or pruning one’s garden or trees would be <span lang=\"he\" dir=\"rtl\">מותר</span> since 1) it is considered maintenance, and 2) there is no real <span lang=\"he\" dir=\"rtl\">שמחה</span> involved.</p><p>The general <span lang=\"he\" dir=\"rtl\">השקפה</span> and objective during these days is to focus less on ourselves and our personal comforts and more on the fact that we no longer have the <span lang=\"he\" dir=\"rtl\">בית המקדש</span> and what we can do to have it rebuilt again.</p><p>Among the German Jews (<i>Yekkishe Kehillos</i>), the <span lang=\"he\" dir=\"rtl\">חזן</span> uses the <span lang=\"he\" dir=\"rtl\">ניגון</span> of <span lang=\"he\" dir=\"rtl\">קינות</span> while reciting the <span lang=\"he\" dir=\"rtl\">ברכה</span> of <span lang=\"he\" dir=\"rtl\">ולירושלים עירך</span> by <span lang=\"he\" dir=\"rtl\">חזרת הש״ץ</span> the entire three weeks of <span lang=\"he\" dir=\"rtl\">בין המצרים</span>. This forces everybody to remember at least two times a day that we are holding in a different <span lang=\"he\" dir=\"rtl\">תקופה</span> and not to conduct ourselves as if it’s business as usual.</p><p>As Rav Shach famously commented, “I never was asked so many <span lang=\"he\" dir=\"rtl\">שאלות</span> and found people looking for <span lang=\"he\" dir=\"rtl\">היתרים</span> or loopholes, by someone who experienced a real loss of a close relative!”</p><p>I will never forget the time that my Rosh Yeshivah, Rav Dovid Soloveitchik, <i>zt”l</i>, walked into <span lang=\"he\" dir=\"rtl\">שיעור</span> with a look of shock on his face and asked in amazement “<span lang=\"he\" dir=\"rtl\">מזגן</span> (air conditioning) in middle of the nine days? What are you planning for tomorrow, to give out <span lang=\"he\" dir=\"rtl\">גלידה</span> (ice cream)?!”</p>",
+    topics: ["jewish-calendar", "mourning"],
+    subtopics: [],
+    sheetId: "43"
   }
 ];
 
