@@ -273,6 +273,42 @@ HYEW.qa = [
     topics: ["jewish-calendar", "yom-tov"],
     subtopics: [],
     sheetId: "110"
+  },
+  {
+    id: "qa-97-2",
+    slug: "kiddush-levana-on-shabbos",
+    question: "Can one say <i>Kiddush Levana</i> on <span lang=\"he\" dir=\"rtl\">שבת</span>?",
+    answer: "<p>A: The Rama {{sefaria:Shulchan_Arukh,_Orach_Chayim_426.2|(<i>OC</i> 426:2)}} writes</p><p class=\"he-quote\" lang=\"he\" dir=\"rtl\">ואין מקדשין אותה במוצאי שבת שחל בו יו״ט</p><p>The <i>MB</i> {{sefaria:Mishnah_Berurah_426.12|(426:12)}} points out that <span lang=\"he\" dir=\"rtl\">כ״ש</span> that <span lang=\"he\" dir=\"rtl\">ברכת הלבנה</span> should not be said on <span lang=\"he\" dir=\"rtl\">ליל שבת</span>.</p><p>- The basis for this seems to be due to Kabbalistic reasons, <span lang=\"he\" dir=\"rtl\">על פי המקובלים</span> (<i>MB</i> ibid.).</p><p>- Another reason brought down is that this prayer is supposed to be <span lang=\"he\" dir=\"rtl\">מעורר בה שמחה</span>, but on <span lang=\"he\" dir=\"rtl\">שבת</span> we are joyous anyways and therefore not <span lang=\"he\" dir=\"rtl\">ניכר</span> the <span lang=\"he\" dir=\"rtl\">כבוד הלבנה בזה</span> (<i>Ben Ish Chai Vayeira</i> 2:26).</p><p>- Others say that it was customary (and for some still today) to dance after the recital of <i>Kiddush Levana</i>, which is forbidden on Shabbos as per <i>Shulchan Aruch</i> <i>OC</i> 339:3 (<i>Sha’ar Hatziyon</i> 426:12).</p><p>At the end of the day, writes the <i>Aruch Hashulchan</i> {{sefaria:Arukh_HaShulchan,_Orach_Chaim_426.10|(426:10)}}, all of these reasons are <span lang=\"he\" dir=\"rtl\">אינם מתקבלים על הלב</span>. Therefore, since <span lang=\"he\" dir=\"rtl\">על פי דין</span> it’s <span lang=\"he\" dir=\"rtl\">מותר</span>, if this is the last day one can make the <i>brocha</i>, or one has a <span lang=\"he\" dir=\"rtl\">חשש</span> that it will be cloudy on the remaining days, then <span lang=\"he\" dir=\"rtl\">בודאי מותר לקדש בשבת ויו״ט ואפילו ביחידי</span>, one should definitely go ahead. This is the final verdict of the <i>MB</i> (ibid.) as well.</p><p>In these cases though, just the <span lang=\"he\" dir=\"rtl\">ברכה</span> of <span lang=\"he\" dir=\"rtl\">מחדש חדשים</span> is articulated, while the additional <span lang=\"he\" dir=\"rtl\">מזמורים</span> and <span lang=\"he\" dir=\"rtl\">בקשות</span> should be omitted.</p>",
+    topics: ["tefillah", "shabbos"],
+    subtopics: [],
+    sheetId: "97"
+  },
+  {
+    id: "qa-93-4",
+    slug: "skipping-a-pasuk-in-shnayim-mikra",
+    question: "What happens if one by mistake skips a <span lang=\"he\" dir=\"rtl\">פסוק</span> or <span lang=\"he\" dir=\"rtl\">עליה</span> and comes back to it afterwards?",
+    answer: "<p>A: Even though the <span lang=\"he\" dir=\"rtl\">אחרונים</span> speak out that <span lang=\"he\" dir=\"rtl\">שמו״ת</span> should be done in order {{sefaria:Mishnah_Berurah_285.6|(see <i>MB</i> 285:6)}}, says Rav Shmuel Kamenetsky (pg 666 in the name of his father, the <span lang=\"he\" dir=\"rtl\">אמת ליעקב</span>), that is only <span lang=\"he\" dir=\"rtl\">לכתחילה</span>. However, after the fact, one is <span lang=\"he\" dir=\"rtl\">יוצא</span>, even if done out of order. The rationale behind this is that it should not be worse than <span lang=\"he\" dir=\"rtl\">קריאת התורה</span> which was done <span lang=\"he\" dir=\"rtl\">שלא כסדרן</span>, in which you are <span lang=\"he\" dir=\"rtl\">יוצא</span>.</p>",
+    topics: ["shabbos", "commandments"],
+    subtopics: [],
+    sheetId: "93"
+  },
+  {
+    id: "qa-93-5",
+    slug: "shnayim-mikra-when-sick",
+    question: "Does a <span lang=\"he\" dir=\"rtl\">חולה</span> need to push himself to do his <span lang=\"he\" dir=\"rtl\">שמו”ת</span>?",
+    answer: "<p>A: Someone who is not feeling well and will suffer if he does his <span lang=\"he\" dir=\"rtl\">שמו״ת</span> is considered an <span lang=\"he\" dir=\"rtl\">אונס</span> and is exempt. However, Rav Moshe Heinemann says that even in such a situation, it needs to be made up whenever he feels better.</p>",
+    topics: ["shabbos", "medical"],
+    subtopics: [],
+    sheetId: "93"
+  },
+  {
+    id: "qa-93-6",
+    slug: "convert-making-up-shnayim-mikra",
+    question: "Should a <i>ger</i> who was <span lang=\"he\" dir=\"rtl\">נתגייר</span> in middle of the year make up all the <i>parshiyos</i> from the beginning?",
+    answer: "<p>A: I heard a <span lang=\"he\" dir=\"rtl\">שיעור</span> from Rav Moshe Heinemann where he suggests that it may very well depend on the different aforementioned opinions as to when <span lang=\"he\" dir=\"rtl\">שמו״ת</span> needs to be completed by. He ended by saying “that <span lang=\"he\" dir=\"rtl\">למעשה</span> the <i>minhag</i> is that they just pick it up from when they become Jewish.”</p><p>For sure when it comes to a boy who has become <span lang=\"he\" dir=\"rtl\">בר מצוה</span>, there is no making up to be done, since the primary objective of <span lang=\"he\" dir=\"rtl\">חז״ל</span> is the <span lang=\"he\" dir=\"rtl\">לימוד</span> and that one should be a <span lang=\"he\" dir=\"rtl\">בקי במקרא</span> and perhaps it suffices what was learned <span lang=\"he\" dir=\"rtl\">בקטנותו</span>, as a minor.</p><p>However, Rav Shmuel Kamenetsky brings in the name of his father, the <span lang=\"he\" dir=\"rtl\">בעל אמת ליעקב</span>, that all things being equal, it’s preferable that the Bar Mitzvah boy hold off that week from doing <span lang=\"he\" dir=\"rtl\">שמו״ת</span> until he is actually a <span lang=\"he\" dir=\"rtl\">גדול</span>! Though I cannot pinpoint exactly when and with whom, I am confident that many a time this has been the topic of a Bar Mitzvah boy’s <i>pshetel</i>!</p>",
+    topics: ["shabbos", "life-cycle"],
+    subtopics: [],
+    sheetId: "93"
   }
 ];
 
