@@ -255,6 +255,15 @@ HYEW.qa = [
     topics: ["tefillah"],
     subtopics: [],
     sheetId: "121"
+  },
+  {
+    id: "qa-118-2",
+    slug: "adding-water-to-flowers-on-shabbos-or-yom-tov",
+    question: "If the flower vase falls and spills, is there anything that can be done about it on Shabbos or Yom Tov?",
+    answer: "<p>A: What to do when the floral arrangement quickly turned into a floor-al arrangement?!</p><p>Regardless of whether the flowers have already opened or are still closed, one cannot add water on Shabbos. There are several reasons brought for this in the Rishonim:</p><p>1) It appears as if one is watering plants and causing them to grow (<span lang=\"he\" dir=\"rtl\">רבינו חננאל</span>).</p><p>2) It involves <i>tircha</i> / bother or hassle (Rashi).</p><p>On Yom Tov though, writes Rav Shmuel Kamenetsky, <i>shlit”a</i> (<i>Kovetz Halachos</i> pg.124, based on the {{sefaria:Arukh_HaShulchan,_Orach_Chaim_654.2|<i>Aruch Hashulchan OC</i> 654:2}}) if not all the water emptied, it is permitted to add up to 50% of fresh water to flowers that have already opened.</p>",
+    topics: ["shabbos", "yom-tov"],
+    subtopics: [],
+    sheetId: "118"
   }
 ];
 
