@@ -7,24 +7,64 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Frank+Ruhl+Libre:wght@400;500;700;900&family=IBM+Plex+Sans+Condensed:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/styles.css?v=20261223b">
+  <link rel="stylesheet" href="../css/styles.css?v=20261223c">
 </head>
 <body data-page="subscribe" data-base="../" data-search="below">
   <div id="site-header"></div>
   <main id="main">
-    <div class="wrap">
-      <div class="soon">
-      <p class="sc red" style="margin-bottom:10px">Coming soon</p>
-      <h1>Subscribe</h1>
-      <p>The weekly email signup will live on this page.</p>
-      <a class="btn sc" href="../index.html">Back to the homepage</a>
-    </div>
+    <div class="wrap ask-page sub-page">
+      <header class="page-head">
+        <h1>Subscribe</h1>
+        <p class="lede">Get each new weekly Halacha sheet by email as soon as it is added to the site.</p>
+      </header>
+
+      <div class="ask-grid">
+        <form class="ask-form" id="subscribe-form" data-source="Subscribe page" novalidate>
+          <div class="f-row two">
+            <div class="f">
+              <label for="s-email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input id="s-email" name="email" type="email" autocomplete="email" required>
+              <p class="f-err" id="e-email" hidden>Please enter a valid email address.</p>
+            </div>
+            <div class="f">
+              <label for="s-name">Name <span class="opt">optional</span></label>
+              <input id="s-name" name="name" type="text" autocomplete="name">
+            </div>
+          </div>
+          <div class="sub-hp" aria-hidden="true">
+            <label for="s-website">Leave this field empty</label>
+            <input id="s-website" name="_honey" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="f-actions">
+            <button type="submit" class="btn r sc">Subscribe</button>
+            <p class="f-req"><span class="req" aria-hidden="true">*</span> Required</p>
+          </div>
+          <p class="sub-note">One email a week. Unsubscribe anytime.</p>
+          <p class="f-status" id="s-status" role="status" aria-live="polite" hidden></p>
+        </form>
+
+        <aside class="ask-side" aria-label="About subscribing">
+          <section>
+            <h2 class="sc">What you’ll receive</h2>
+            <p>When a new Halacha sheet is added to the site, we’ll send you an email with a link to read it.</p>
+          </section>
+          <section>
+            <h2 class="sc">Privacy</h2>
+            <p>Your email address is used only to send the weekly Halacha sheet. It is never published or shared.</p>
+          </section>
+          <section>
+            <h2 class="sc">Unsubscribing</h2>
+            <p>You can unsubscribe anytime by replying to any weekly email or through the <a class="u" href="ask.html">Ask a Question</a> page.</p>
+          </section>
+        </aside>
+      </div>
     </div>
   </main>
   <div id="site-footer"></div>
-  <script src="../js/data.js?v=20261223b"></script>
-  <script src="../js/glossary.js?v=20261223b"></script>
-  <script src="../js/minisearch.min.js?v=20261223b"></script>
-  <script src="../js/site.js?v=20261223b"></script>
+  <script src="../js/data.js?v=20261223c"></script>
+  <script src="../js/glossary.js?v=20261223c"></script>
+  <script src="../js/minisearch.min.js?v=20261223c"></script>
+  <script src="../js/site.js?v=20261223c"></script>
+  <script src="../js/subscribe.js?v=20261223c"></script>
 </body>
 </html>

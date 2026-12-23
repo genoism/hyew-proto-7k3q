@@ -1701,3 +1701,11 @@ html.hk-modal-open, html.hk-modal-open body { overflow: hidden; }
   .hk-modal-img { max-width: calc(100vw - 30px); max-height: calc(100dvh - 84px); }
   .hk-modal-close { top: 6px; right: 6px; width: 46px; height: 46px; }
 }
+
+/* ---------- Subscribe page ---------- */
+@media (min-width: 901px) { .sub-page .ask-grid { grid-template-columns: minmax(0, 1fr) 300px; } }
+.sub-note { font: italic 500 17px/1.4 "Cormorant Garamond", serif; color: var(--mut); margin: 18px 0 0; }
+.sub-hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.f-status.err, .note.err, .newsletter .note.err { color: var(--red); }
+.newsletter .note.ok { color: var(--ink); }
+.f-actions .btn[disabled], .newsletter .btn[disabled] { opacity: .6; cursor: default; }

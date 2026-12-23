@@ -172,10 +172,7 @@
     proto.classList.add("is-min"); protoTog.textContent = "Show"; protoTog.setAttribute("aria-expanded", "false");
   }
 
-  document.getElementById("sub-form").addEventListener("submit", function (e) {
-    e.preventDefault();
-    document.getElementById("sub-note").textContent = "Thank you — this is a prototype, so no email was stored.";
-  });
+  /* Newsletter box (#sub-form) is handled by js/subscribe.js. */
   document.getElementById("donate-chips").addEventListener("click", function (e) {
     var btn = e.target.closest("button");
     if (!btn) return;
