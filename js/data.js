@@ -471,6 +471,15 @@ HYEW.qa = [
     topics: ["yom-tov", "kashrus"],
     subtopics: [],
     sheetId: "32"
+  },
+  {
+    id: "qa-23-1",
+    slug: "drinking-coffee-in-a-non-kosher-hotel",
+    question: "We were just on vacation and we were wondering if it is <span lang=\"he\" dir=\"rtl\">מותר</span> to drink coffee in a non-kosher hotel?",
+    answer: "<p>A: The good news is that the primary ingredients in coffee (water, sugar and coffee) are what we call group 1, acceptable from any source. Therefore, when it comes to making and drinking coffee in a hotel, the kashrus agencies often differentiate where in the hotel it originates from. Most hotel rooms have a coffee maker and a few pouches of ground coffee on the counter or table. If the varieties being offered are all pure unflavored coffee or are certified kosher, then you can assume that the coffee maker has always been used for those flavors offered by the hotel and one can enjoy a cup of coffee. The concern that perhaps some non-kosher traveler cooked something forbidden in the urn is highly unlikely and only seems to be a kosher traveler phenomenon. If one or a variety of the pouches are not kosher, then one should refrain from using the coffee maker.</p><p>However, when it comes to drinking coffee or hot water from the hotel kitchen or lobby (that also serves or sells <i>treif</i> items), there is a real fear that perhaps the containers were previously used with non-kosher hot drinks or washed together with non-kosher dishes allowing <span lang=\"he\" dir=\"rtl\">בליעות</span> / absorbed tastes from the non-kosher utensil to enter the coffee equipment. Here, already, you will find all different opinions amongst the <span lang=\"he\" dir=\"rtl\">פוסקים</span>.</p><p>Rav Moshe Heinemann, <i>shlita</i>, based on a <span lang=\"he\" dir=\"rtl\">נודע ביהודה</span>, suggests (and subsequently the Star-K policy is) that when one is traveling, one can be lenient to drink hot black coffee/water in a hotel, rest stop, gas station, Dunkin Donuts, or Starbucks. However, as soon as one is home again and one is no longer in a <span lang=\"he\" dir=\"rtl\">בדיעבד</span> situation, non-kosher coffee places should be avoided, unless you are absolutely sure that no <i>treif</i> utensils are washed with the coffee equipment. (For a more detailed explanation behind the reasoning of this <span lang=\"he\" dir=\"rtl\">פסק</span>, see Star-K <i>Kashrus Kurrents</i> titled: <i>When You Can Drink and Drive</i>.)</p>",
+    topics: ["kashrus"],
+    subtopics: [],
+    sheetId: "23"
   }
 ];
 
