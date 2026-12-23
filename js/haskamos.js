@@ -11,7 +11,9 @@
   dlg.setAttribute("aria-label", "Enlarged image");
   dlg.innerHTML =
     '<div class="hk-modal-inner">' +
-      '<button type="button" class="hk-modal-close" aria-label="Close enlarged image"><span aria-hidden="true">\u00d7</span></button>' +
+      '<button type="button" class="hk-modal-close" aria-label="Close enlarged image">' +
+        '<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>' +
+      '</button>' +
       '<img class="hk-modal-img" alt="">' +
     '</div>';
   document.body.appendChild(dlg);
