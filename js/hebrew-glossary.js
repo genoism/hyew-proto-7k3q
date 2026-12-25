@@ -16239,6 +16239,222 @@ window.HYEW = window.HYEW || {};
  "he": "משום חובל",
  "def": "Because of the Shabbos prohibition of wounding (drawing blood).",
  "hebrewOnly": true
+},
+{
+ "id": "he-shalom-zachor",
+ "term": "Shalom Zachor",
+ "variants": [],
+ "he": "שלום זכר",
+ "def": "The traditional Friday night gathering following the birth of a baby boy to welcome the newborn and console him.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-yeshua-haben",
+ "term": "Yeshua HaBen",
+ "variants": [],
+ "he": "ישוע הבן",
+ "def": "A celebratory meal mentioned in the Talmud upon the birth of a son, thanking Hashem for his safe delivery.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-derishah",
+ "term": "Derishah",
+ "variants": [],
+ "he": "דרישה",
+ "def": "Classic commentary on the Arba'ah Turim by Rabbi Yehoshua Falk (the Sema).",
+ "hebrewOnly": true
+},
+{
+ "id": "he-zechirah",
+ "term": "zechirah",
+ "variants": [],
+ "he": "זכירה",
+ "def": "Remembering or remembrance.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-mashal",
+ "term": "mashal",
+ "variants": [],
+ "he": "משל",
+ "def": "A parable or allegory used to illustrate a Torah concept.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-matronah",
+ "term": "matronah",
+ "variants": [],
+ "he": "מטרונה",
+ "def": "A queen or noblewoman, used in Midrashic parables.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-briso-shel-avraham-avinu",
+ "term": "briso shel Avraham Avinu",
+ "variants": [],
+ "he": "בריתו של אברהם אבינו",
+ "def": "The covenant of Avraham our forefather, referring to circumcision (bris milah).",
+ "hebrewOnly": true
+},
+{
+ "id": "he-tzaddik",
+ "term": "tzaddik",
+ "variants": [],
+ "he": "צדיק",
+ "def": "A righteous person.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-achdus",
+ "term": "achdus",
+ "variants": [],
+ "he": "אחדות",
+ "def": "Unity and harmony among people.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-hodaah-lahakbh",
+ "term": "hoda'ah laKadosh Baruch Hu",
+ "variants": [],
+ "he": "הודאה להקב״ה",
+ "def": "Gratitude and thanksgiving to Hashem (the Holy One, Blessed be He).",
+ "hebrewOnly": true
+},
+{
+ "id": "he-terumas-hadeshen",
+ "term": "Terumas HaDeshen",
+ "variants": [],
+ "he": "תרומת הדשן",
+ "def": "Classic 15th-century halachic responsa by Rabbi Yisrael Isserlein.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-nafka-minah",
+ "term": "nafka minah",
+ "variants": [],
+ "he": "נפקא מינה",
+ "def": "A practical halachic difference resulting from two explanations or opinions.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-arbes",
+ "term": "arbes",
+ "variants": [],
+ "he": "ארבעס",
+ "def": "Chickpeas (originally peas in Yiddish), traditionally served at a Shalom Zachor.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-olam-hagashmi",
+ "term": "olam hagashmi",
+ "variants": [],
+ "he": "עולם הגשמי",
+ "def": "The physical, material world.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-kitniyos",
+ "term": "kitniyos",
+ "variants": [],
+ "he": "קטניות",
+ "def": "Legumes, such as peas, beans, and chickpeas.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-otzar-dinim-uminhagim",
+ "term": "Otzar Dinim uMinhagim",
+ "variants": [],
+ "he": "אוצר דינים ומנהגים",
+ "def": "Encyclopedic reference work on Jewish laws and customs by Judah David Eisenstein.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-peh",
+ "term": "peh",
+ "variants": [],
+ "he": "פה",
+ "def": "Mouth (numerical value 85).",
+ "hebrewOnly": true
+},
+{
+ "id": "he-os-bris-kodesh",
+ "term": "os bris kodesh",
+ "variants": [],
+ "he": "אות ברית קודש",
+ "def": "The sign of the holy covenant (circumcision).",
+ "hebrewOnly": true
+},
+{
+ "id": "he-bderech-tzachus",
+ "term": "b'derech tzachus",
+ "variants": [],
+ "he": "בדרך צחות",
+ "def": "In a clever, witty, or playful vein.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-chumus",
+ "term": "chumus",
+ "variants": [],
+ "he": "חומוס",
+ "def": "Chickpeas (numerical value 120).",
+ "hebrewOnly": true
+},
+{
+ "id": "he-kuf-chaf",
+ "term": "120 (kuf-chaf)",
+ "variants": [],
+ "he": "ק״כ",
+ "def": "The Hebrew numerical value 120.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-arichus-yamim",
+ "term": "arichus yamim",
+ "variants": [],
+ "he": "אריכות ימים",
+ "def": "Long life; longevity.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-zal",
+ "term": "z\"l",
+ "variants": [],
+ "he": "ז״ל",
+ "def": "Zichrono livrachah ('of blessed memory'), an honorific for a deceased person.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-vaad-arba-aratzos",
+ "term": "Va'ad Arba Aratzos",
+ "variants": [],
+ "he": "ועד ארבע ארצות",
+ "def": "The Council of Four Lands, the central governing body of Polish-Lithuanian Jewry (16th–18th centuries).",
+ "hebrewOnly": true
+},
+{
+ "id": "he-rema",
+ "term": "Rema",
+ "variants": [],
+ "he": "רמ״א",
+ "def": "Rabbi Moshe Isserles (1530–1572), author of the Ashkenazic glosses on the Shulchan Aruch.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-lchatchilah-ulmehadrin",
+ "term": "l'chatchilah u'l'mehadrin",
+ "variants": [],
+ "he": "לכתחילה ולמהדרין",
+ "def": "In the ideal and most meticulous manner.",
+ "hebrewOnly": true
+},
+{
+ "id": "he-shevach-vhodaah",
+ "term": "shevach v'hoda'ah",
+ "variants": [],
+ "he": "שבח והודאה",
+ "def": "Praise and gratitude.",
+ "hebrewOnly": true
 }
 ];
   extra.forEach(function (e) { T.push(e); });
@@ -22617,6 +22833,87 @@ window.HYEW = window.HYEW || {};
 },
 "משום חובל": {
 "id": "he-mishum-chovel"
+},
+"שלום זכר": {
+"id": "he-shalom-zachor"
+},
+"ישוע הבן": {
+"id": "he-yeshua-haben"
+},
+"דרישה": {
+"id": "he-derishah"
+},
+"זכירה": {
+"id": "he-zechirah"
+},
+"משל": {
+"id": "he-mashal"
+},
+"מטרונה": {
+"id": "he-matronah"
+},
+"בריתו של אברהם אבינו": {
+"id": "he-briso-shel-avraham-avinu"
+},
+"צדיק": {
+"id": "he-tzaddik"
+},
+"אחדות": {
+"id": "he-achdus"
+},
+"הודאה להקב״ה": {
+"id": "he-hodaah-lahakbh"
+},
+"תרומת הדשן": {
+"id": "he-terumas-hadeshen"
+},
+"נפקא מינה": {
+"id": "he-nafka-minah"
+},
+"ארבעס": {
+"id": "he-arbes"
+},
+"עולם הגשמי": {
+"id": "he-olam-hagashmi"
+},
+"קטניות": {
+"id": "he-kitniyos"
+},
+"אוצר דינים ומנהגים": {
+"id": "he-otzar-dinim-uminhagim"
+},
+"פה": {
+"id": "he-peh"
+},
+"אות ברית קודש": {
+"id": "he-os-bris-kodesh"
+},
+"בדרך צחות": {
+"id": "he-bderech-tzachus"
+},
+"חומוס": {
+"id": "he-chumus"
+},
+"ק״כ": {
+"id": "he-kuf-chaf"
+},
+"אריכות ימים": {
+"id": "he-arichus-yamim"
+},
+"ז״ל": {
+"id": "he-zal"
+},
+"ועד ארבע ארצות": {
+"id": "he-vaad-arba-aratzos"
+},
+"רמ״א": {
+"id": "he-rema"
+},
+"לכתחילה ולמהדרין": {
+"id": "he-lchatchilah-ulmehadrin"
+},
+"שבח והודאה": {
+"id": "he-shevach-vhodaah"
 }
 };
 })();
